@@ -1,0 +1,4698 @@
+{
+ "id": "E-L02-S04-phonics-plus-review-d",
+ "kind": "phonics",
+ "seq": 4,
+ "title": "Phonics Plus Review D",
+ "levels": [
+  "L2"
+ ],
+ "pack": "L02_Seq04_Phonics_Plus_Set_Review_D.zip",
+ "copyright": "© State of Victoria (Department of Education) 2025",
+ "codes": [
+  "VC2E2LY03",
+  "VC2E2LY04",
+  "VC2E2LY05",
+  "VC2E2LY06",
+  "VC2E2LY07",
+  "VC2E2LY13"
+ ],
+ "mentorText": null,
+ "overview": {
+  "gpcs": [
+   "Review Sets 27–28 Lesson overview Activation of prior knowledge Handwriting Phonic and word knowledge"
+  ],
+  "file": "KeyResource2_Overview_P_L2_SetReviewD.docx",
+  "fluencyFile": "KeyResource3_Fluency_Text_P_L2_SetReviewD.docx"
+ },
+ "resources": [
+  {
+   "file": "KeyResource1_GPCWT_P_L2_SetReviewD.docx",
+   "title": "Key resource 1: GPCWT P L2 SetReviewD",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource2_Overview_P_L2_SetReviewD.docx",
+   "title": "Key resource 2: Overview P L2 SetReviewD",
+   "kind": "overview"
+  },
+  {
+   "file": "KeyResource3_Fluency_Text_P_L2_SetReviewD.docx",
+   "title": "Key resource 3: Fluency Text P L2 SetReviewD",
+   "kind": "fluency text"
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "of": 5,
+   "title": "Phonics Plus Set Review D: Lesson 1",
+   "meta": {
+    "Level": "2",
+    "Curriculum area": "English",
+    "Sub-strands": "Phonic and word knowledge, Building fluency and making meaning, Creating texts",
+    "Sequence title": "Phonics Plus Set Review D",
+    "Lesson number": "Lesson 1 of 5"
+   },
+   "objectives": [
+    "We will learn to read the sounds and letters ‘eigh’, ‘ea’, ‘ey’, ‘y’ and spell the words ‘eighty’, ‘steak’, ‘bread’, ‘valley’, ‘bilby’.",
+    "We will learn to read, spell and explain the meaning of the suffix ‘-ment’ with the words ‘excitement’, ‘agreement’, ‘payment’, ‘movement’.",
+    "We will learn to read text to build fluency and make meaning."
+   ],
+   "success": {},
+   "vocabulary": [],
+   "codes": [
+    "VC2E2LY03",
+    "VC2E2LY04",
+    "VC2E2LY05",
+    "VC2E2LY06",
+    "VC2E2LY07",
+    "VC2E2LY13"
+   ],
+   "contentDescriptions": [
+    "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06",
+    "Building fluency and making meaning: VC2E2LY07",
+    "Creating texts: VC2E2LY13"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Students apply knowledge of GPCs to read, spell and handwrite the words ‘eighty’, ‘steak’, ‘bread’, ‘valley’, ‘bilby’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students learn the meaning and spelling of the suffix ‘-ment’ with the words ‘excitement’, ‘agreement’, ‘payment’, ‘movement’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students practise handwriting anti-clockwise letters within words and revise formation of previously taught GPCs in a sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students read aloud to develop accuracy, apply emerging grammar knowledge, build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06"
+      },
+      {
+       "t": "p",
+       "text": "Building fluency and making meaning: VC2E2LY07"
+      },
+      {
+       "t": "p",
+       "text": "Creating texts: VC2E2LY13"
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Letter tiles for the whiteboard from Sets 1–28.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards, markers and whiteboard erasers or workbooks and pencils for each student.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Fluency Text for each student. Partners A and B have the same text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Timer.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objectives",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We will learn to read the sounds and letters ‘eigh’, ‘ea’, ‘ey’, ‘y’ and spell the words ‘eighty’, ‘steak’, ‘bread’, ‘valley’, ‘bilby’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read, spell and explain the meaning of the suffix ‘-ment’ with the words ‘excitement’, ‘agreement’, ‘payment’, ‘movement’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read text to build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "For students who require more practice, provide more repetitions using the same set at a different time. This is in addition to these students participating in the whole class lesson.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "In the Building fluency and making meaning stage, teachers use professional judgement to select authentic texts. For students who require further support with their decoding skills, [Phonics Plus Set Review D decodable Fluency Texts](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR3) are provided. Please note, partners have the same fluency text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "For students who require extension, increase the number of words and/or the complexity of words during the spelling component. Use the extend option in the dictation component.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may refer to the [Phonics Plus Set Review C: GPCs, words and text](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR1) resource for additional word options using the taught GPCs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Lesson stage"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Timing"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Description of explicit teaching, learning activities and formative assessment"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Activation of prior knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Read words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught words."
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘sunburnt’ on the whiteboard. Students choral read the word ‘sunburnt’."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘copy’, ‘enter’, ‘further’, ‘sleigh’, ‘thirst’, ‘louder’, ‘energy’, ‘neighbour’, ‘family’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spell words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught words."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘twenty’. Ask students to say ‘twenty’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘twenty’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Remind students to ‘say each sound’ as they spell the word ‘twenty’ and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘hurt’, ‘eight’, ‘newest’, ‘greedy’, ‘weight’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Handwriting"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Tell students we are writing the word ‘safe’. Ask students to say ‘safe’."
+           },
+           {
+            "t": "p",
+            "text": "Model the letter formation while writing the word twice on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the word ‘safe’ as many times as they can in 1 minute, focusing on formation, spacing and baseline placement."
+           },
+           {
+            "t": "p",
+            "text": "Check the formation, spacing and baseline placement, and give feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘cogs’, ‘dig’, ‘spark’, ‘adapt’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Phonic and word knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "25 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Oral component – multisyllabic words"
+           },
+           {
+            "t": "p",
+            "text": "Explain we are going to read and spell a word with 2 syllables and the word is ‘eighty’."
+           },
+           {
+            "t": "p",
+            "text": "Say the word and model segmenting it into its syllables ‘eighty’ – ‘eight y’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to repeat the word and practise segmenting it into its syllables ‘eighty’ – ‘eight y’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Reading component – multisyllabic words"
+           },
+           {
+            "t": "p",
+            "text": "Place letter tiles for the word ‘eighty’ on the whiteboard in mixed order e.g. ‘y’, ‘eigh’, ‘t’."
+           },
+           {
+            "t": "p",
+            "text": "Draw 2 horizontal blank lines on the whiteboard to represent each syllable in the word."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the word ‘eighty’. Students say ‘eight’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles for the first syllable ‘eight’ to the corresponding syllable line, saying each sound as you move each tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /ae/-/t/ and read the first syllable ‘eight’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable and read the syllable ‘eight’. As students read the syllable, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the word ‘eighty’. Students say ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tile for the second syllable ‘y’ to the corresponding syllable line, saying the sound as you move the tile."
+           },
+           {
+            "t": "p",
+            "text": "Read the syllable ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the second syllable ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sound /ee/ and read the second syllable ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the word ‘eight y’ – ‘eighty’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say ‘eight y’ – ‘eighty’."
+           },
+           {
+            "t": "p",
+            "text": "Select 2 students for individual responses and ask them to say each syllable and read the word."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spelling component – multisyllabic words"
+           },
+           {
+            "t": "p",
+            "text": "Remove the letter tiles from the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘eighty’. Ask students to say ‘eighty’."
+           },
+           {
+            "t": "p",
+            "text": "Explain when we spell the word ‘eighty’ we ‘break it into syllables’. Say /aet/ /ee/. Ask students to say /aet/ /ee/. Students say /aet/ /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the word ‘eighty’. Students say /aet/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable as you write each GPC. As students say /ae/, write ‘eigh’. As students say /t/, write ‘t’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /ae/-/t/ and read the first syllable /aet/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the first syllable /aet/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the word ‘eighty’. Students say /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sound in the second syllable as you write the GPC. As students say /ee/, write ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Read the syllable /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the second syllable /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say /aet/ /ee/ – ‘eighty’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘eighty’ on their mini whiteboards or in their workbooks and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat the oral, reading and spelling components for ‘steak’ (ETS1, ‘steak’ as in a steak I ate), ‘bread’ (ETS1, ‘bread’ as in bread we eat), ‘valley’, ‘bilby’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Morphology component"
+           },
+           {
+            "t": "p",
+            "text": "Introduce the suffix ‘-ment’"
+           },
+           {
+            "t": "p",
+            "text": "Write ‘ment’ on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Explain we are going to learn about the suffix ‘-ment’. ‘-ment’ means ‘the idea of’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the suffix ‘-ment’ means. Students say ‘the idea of’."
+           },
+           {
+            "t": "p",
+            "text": "Explain ‘-ment’ is a suffix. We put a suffix at the end of a word."
+           },
+           {
+            "t": "p",
+            "text": "Introduce the word ‘excitement’"
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘excitement’ on the whiteboard. As you write ‘excitement’, say ‘excitement’. Underline the suffix ‘-ment’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the word ‘excitement’. Students read ‘excitement’."
+           },
+           {
+            "t": "p",
+            "text": "Use the word ‘excitement’ in a sentence e.g. There was a lot of excitement at the party."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the base word is in the word ‘excitement’. Students say ‘excite’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the suffix is in the word ‘excitement’. Students say ‘-ment’."
+           },
+           {
+            "t": "p",
+            "text": "Explain to students the suffix ‘-ment’ means ‘the idea of’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to explain what the suffix ‘-ment’ means. Students say ‘the idea of’."
+           },
+           {
+            "t": "p",
+            "text": "Explain to students the word ‘excitement’ means ‘the idea of being excited’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to explain what the word ‘excitement’ means. Students say ‘the idea of being excited’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the word ‘excitement’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Remind students to ‘spell the base word and spell the suffix’ as they spell the word ‘excitement’ and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘agreement’ (the idea of agreeing), ‘payment’ (the idea of paying), ‘movement’ (the idea of moving)."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Dictation"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "5 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Read the dictation sentence and have students echo the sentence."
+           },
+           {
+            "t": "p",
+            "text": "Dictate the sentence below for students to write on their mini whiteboards or in their workbooks:"
+           },
+           {
+            "t": "p",
+            "text": "Daisy observed twelve interesting bugs under a rock."
+           },
+           {
+            "t": "p",
+            "text": "Extend: Daisy observed twelve interesting tiny bugs under a heavy rock."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Building fluency and making meaning"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Prepare fluency texts for each student. Partners A and B have the same text."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Choral reading"
+           },
+           {
+            "t": "p",
+            "text": "Display a fluency text on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Read the first sentence and have students track the fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Choral read the first sentence."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for 4–6 sentences."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Partner reading"
+           },
+           {
+            "t": "p",
+            "text": "Provide each student with a printed copy of a fluency text. Partner A and Partner B have the same fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner A reads while Partner B tracks. If needed, Partner A re-reads until the timer goes off."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to swap roles."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner B reads while Partner A tracks. If needed, Partner B re-reads until the timer goes off."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-phonics-plus-review-d/LP01",
+   "folder": "LP01_Lesson_1_Phonics_Plus_Set_Review_D",
+   "resources": [
+    {
+     "file": "Phonics Plus Level 2 Set Review D Lesson 01 Slides.pptx",
+     "title": "Lesson 1 slides",
+     "kind": "slides"
+    }
+   ],
+   "slides": [
+    {
+     "word": "sunburnt",
+     "slide": 13,
+     "kind": "readWord"
+    },
+    {
+     "word": "copy",
+     "slide": 14,
+     "kind": "readWord"
+    },
+    {
+     "word": "enter",
+     "slide": 15,
+     "kind": "readWord"
+    },
+    {
+     "word": "further",
+     "slide": 16,
+     "kind": "readWord"
+    },
+    {
+     "word": "sleigh",
+     "slide": 17,
+     "kind": "readWord"
+    },
+    {
+     "word": "thirst",
+     "slide": 18,
+     "kind": "readWord"
+    },
+    {
+     "word": "louder",
+     "slide": 19,
+     "kind": "readWord"
+    },
+    {
+     "word": "energy",
+     "slide": 20,
+     "kind": "readWord"
+    },
+    {
+     "word": "neighbour",
+     "slide": 21,
+     "kind": "readWord"
+    },
+    {
+     "word": "family",
+     "slide": 22,
+     "kind": "readWord"
+    },
+    {
+     "word": "eighty",
+     "graphemes": [
+      "eigh",
+      "t",
+      "y"
+     ],
+     "sounds": [
+      "/ae/",
+      "/t/"
+     ],
+     "slide": 39,
+     "kind": "word"
+    },
+    {
+     "word": "steak",
+     "graphemes": [
+      "s",
+      "t",
+      "ea",
+      "k"
+     ],
+     "sounds": [
+      "/s/",
+      "/t/",
+      "/ae/",
+      "/k/"
+     ],
+     "slide": 45,
+     "kind": "word"
+    },
+    {
+     "word": "bread",
+     "graphemes": [
+      "b",
+      "r",
+      "ea",
+      "d"
+     ],
+     "sounds": [
+      "/b/",
+      "/r/",
+      "/e/",
+      "/d/"
+     ],
+     "slide": 49,
+     "kind": "word"
+    },
+    {
+     "word": "valley",
+     "graphemes": [
+      "v",
+      "a",
+      "l",
+      "l",
+      "ey"
+     ],
+     "sounds": [
+      "/v/",
+      "/a/",
+      "/l/"
+     ],
+     "slide": 52,
+     "kind": "word"
+    },
+    {
+     "word": "bilby",
+     "graphemes": [
+      "b",
+      "i",
+      "l",
+      "b",
+      "y"
+     ],
+     "sounds": [
+      "/b/",
+      "/i/",
+      "/l/"
+     ],
+     "slide": 55,
+     "kind": "word"
+    },
+    {
+     "sentence": "Daisy observed twelve interesting bugs under a rock.",
+     "extend": "Daisy observed twelve interesting tiny bugs under a heavy rock.",
+     "slide": 66,
+     "kind": "dictation"
+    },
+    {
+     "lines": [
+      "A galactic journey (part one)",
+      "Abby landed the space buggy in a sunny valley on the deserted planet. “We’ve made it!” she said to her crew proudly.",
+      "As they disembarked from the buggy, they looked around at the landscape before them. Izzy led the way down a narrow alley between two large rock faces. “There is an eerie feeling to this place. It feels like a forgotten city,” she said.",
+      "“We need to be alert,” Suzy reminded them. “We can’t tell what might be around the corner.” But Abby and Izzy ploughed ahead as they always did."
+     ],
+     "slide": 69,
+     "kind": "fluency"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "of": 5,
+   "title": "Phonics Plus Set Review D: Lesson 2",
+   "meta": {
+    "Level": "2",
+    "Curriculum area": "English",
+    "Sub-strands": "Phonic and word knowledge, Building fluency and making meaning, Creating texts",
+    "Sequence title": "Phonics Plus Set Review D",
+    "Lesson number": "Lesson 2 of 5"
+   },
+   "objectives": [
+    "We will learn to read the sounds and letters ‘ea’, ‘eigh’, ‘y’, ‘ey’ and spell the words ‘factories’, ‘break’, ‘sleigh’, ‘heavy’, ‘donkey’.",
+    "We will learn to write sentences using known GPCs and high-frequency words.",
+    "We will learn to read text to build fluency and make meaning."
+   ],
+   "success": {},
+   "vocabulary": [],
+   "codes": [
+    "VC2E2LY03",
+    "VC2E2LY04",
+    "VC2E2LY05",
+    "VC2E2LY06",
+    "VC2E2LY07",
+    "VC2E2LY13"
+   ],
+   "contentDescriptions": [
+    "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06",
+    "Building fluency and making meaning: VC2E2LY07",
+    "Creating texts: VC2E2LY13"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Students apply knowledge of GPCs to read, spell and handwrite the words ‘factories’, ‘break’, ‘sleigh’, ‘heavy’, ‘donkey’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The teacher models writing sentences using known GPCs which students read and write.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students practise handwriting left-to-right letters within words and revise GPC formation in a dictated sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students read aloud to develop accuracy, apply emerging grammar knowledge, build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06"
+      },
+      {
+       "t": "p",
+       "text": "Building fluency and making meaning: VC2E2LY07"
+      },
+      {
+       "t": "p",
+       "text": "Creating texts: VC2E2LY13"
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Letter tiles for the whiteboard from Sets 1–28 and the affix tile ‘es’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards, markers and whiteboard erasers or workbooks and pencils for each student.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Fluency Text for each student. Partners A and B have the same text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Timer.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objectives",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We will learn to read the sounds and letters ‘ea’, ‘eigh’, ‘y’, ‘ey’ and spell the words ‘factories’, ‘break’, ‘sleigh’, ‘heavy’, ‘donkey’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to write sentences using known GPCs and high-frequency words.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read text to build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "In the Activation of prior knowledge stage, when asking students to read a GPC with more than one learned sound, teachers prompt students to say all the sounds (e.g. ‘y’ – students say ‘/y/ /ie/ /ee/’).",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "For students who require more practice, provide more repetitions using the same set at a different time. This is in addition to these students participating in the whole class lesson.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "In the Building fluency and making meaning stage, teachers use professional judgement to select authentic texts. For students who require further support with their decoding skills, [Phonics Plus Set Review D decodable Fluency Texts](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR3) are provided. Please note, partners have the same fluency text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "For students who require extension, increase the number of words and/or the complexity of words during the spelling component. Use the extend option in the dictation component and in the modelled sentences component.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may refer to the [Phonics Plus Set Review D: GPCs, words and text](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR1) resource for additional word options using the taught GPCs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Lesson stage"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Timing"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Description of explicit teaching, learning activities and formative assessment"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Activation of prior knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Read GPCs"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught GPCs using letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Explain you will say the sound and name of each letter for students to repeat."
+           },
+           {
+            "t": "p",
+            "text": "Point to the letters ‘eigh’ and tell students the sound is /ae/. Ask students to say the sound. Students say /ae/."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the letters are ‘eigh’. Ask students to say the letters ‘eigh’. Students say ‘eigh’."
+           },
+           {
+            "t": "p",
+            "text": "Explain students will say the sounds and name of each letter without you modelling first."
+           },
+           {
+            "t": "p",
+            "text": "Point to the letter ‘y’ and ask students to say the sounds (/y/ /ie/ /ee/)."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the letter."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘ey’, ‘oo’ (/oo/ /oo/), ‘a’ (/a/ /ae/), ‘u’ (/u/ /oo/ /yoo/), ‘ir’, ‘or’, ‘s’ (/s/ /z/), ‘ee’, ‘ore’, ‘ou’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spell GPCs"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of some previously taught GPCs."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the sound is /ae/ (as in the number eight), and students spell the letters ‘eigh’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘ey’ (as in key), ‘o’ (as in bone), ‘ir’ (as in girl), ‘t’, ‘a’ (as in bake)."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Read high-frequency words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught high-frequency words."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to choral read ‘other’ as you write it on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘twelve’, ‘also’, ‘would’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spell high-frequency words"
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘because’. Ask students to say ‘because’."
+           },
+           {
+            "t": "p",
+            "text": "Use the word ‘because’ in a sentence e.g. I feel hungry because it is nearly lunchtime."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘because’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘should’, ‘their’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Handwriting"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Tell students we are writing the word ‘deep’. Ask students to say ‘deep’."
+           },
+           {
+            "t": "p",
+            "text": "Model the letter formation while writing the word twice on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the word ‘deep’ as many times as they can in 1 minute, focusing on formation, spacing and baseline placement."
+           },
+           {
+            "t": "p",
+            "text": "Check the formation, spacing and baseline placement, and give feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘zoom’, ‘size’, ‘feet’, ‘zip’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Phonic and word knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "25 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Review the ‘y’ to ‘i’ suffix rule"
+           },
+           {
+            "t": "p",
+            "text": "Remind students when adding a suffix to a base word ending with ‘y’, change the ‘y’ to ‘i’, then add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the ‘y’ to word ‘i’ suffix rule means for base words ending in ‘y’. Students say 'change the y to i then add the suffix’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Oral component – multisyllabic words and affix, y to i spelling rule"
+           },
+           {
+            "t": "p",
+            "text": "Explain we are going to read and spell a word with 3 syllables and the word is ‘factories’."
+           },
+           {
+            "t": "p",
+            "text": "Say the word and model segmenting it into its syllables ‘factories’ – ‘fac tor ies’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to repeat the word and practise segmenting it into its syllables ‘factories’ – ‘fac tor ies’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Reading component – multisyllabic words and affix, y to i spelling rule"
+           },
+           {
+            "t": "p",
+            "text": "Place letter and affix tiles for the word ‘factories’ on the whiteboard in mixed order e.g. ‘c’, ‘t’, ‘es’, ‘i’, ‘f’, ‘a’, ‘or’. Add an additional letter tile 'y' for the base word ‘factory’."
+           },
+           {
+            "t": "p",
+            "text": "Draw 3 horizontal blank lines on the whiteboard to represent each syllable in the base word."
+           },
+           {
+            "t": "p",
+            "text": "Explain ‘factories’ has a base word and a suffix. Explain we will read the base word first."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the base word is in the word ‘factories’. Students say ‘factory’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the base word ‘factory’. Students say ‘fac’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles for the first syllable ‘fac’ to the corresponding syllable line, saying each sound as you move each tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /f/-/a/-/k/ and read the first syllable ‘fac’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable and read the syllable ‘fac’. As students read the syllable, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the base word ‘factory’. Students say ‘tor’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles for the second syllable ‘tor’ to the corresponding syllable line, saying each sound as you move each tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /t/-/or/ and read the second syllable ‘tor’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say each sound in the second syllable and read the syllable ‘tor’. As students read the syllable, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the third syllable in the base word ‘factory’. Students say ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tile for the third syllable ‘y’ to the corresponding syllable line, saying the sound as you move the tile."
+           },
+           {
+            "t": "p",
+            "text": "Read the syllable ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the third syllable ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the base word ‘fac tor y’ – ‘factory’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the base word. Students say ‘fac tor y’ – ‘factory’."
+           },
+           {
+            "t": "p",
+            "text": "Explain this is the base word ‘factory’. To make the word ‘factories’, we need to add the ‘suffix’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students which ‘suffix’ we need to spell ‘factories’. Students say ‘-es’."
+           },
+           {
+            "t": "p",
+            "text": "Explain to students when adding a suffix to a base word ending with ‘y’, change the ‘y’ to ‘i’ then add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tile ‘y’ to the top of the whiteboard and bring the ‘i’ letter tile to the corresponding syllable line, saying the sound /ee/ as you move the tile."
+           },
+           {
+            "t": "p",
+            "text": "Move the affix tile ‘es’ to the corresponding syllable line, saying the sound /z/ as you move the tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the word ‘fac tor ies’ – ‘factories’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say ‘fac tor ies’ – ‘factories’."
+           },
+           {
+            "t": "p",
+            "text": "Select 2 students for individual responses and ask them to say each syllable and read the word."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spelling component – multisyllabic words and affix, y to i spelling rule"
+           },
+           {
+            "t": "p",
+            "text": "Remove the letter tiles from the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘factories’. Ask students to say ‘factories’."
+           },
+           {
+            "t": "p",
+            "text": "Explain the word ‘factories’ has a base word and a suffix. Explain we will spell the base word first and then spell the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the base word is in the word ‘factories’. Students say ‘factory’."
+           },
+           {
+            "t": "p",
+            "text": "Explain when we spell the base word ‘factory’ we ‘say it for spelling’. Say /fak/ /tor/ /ee/. Ask students to say /fak/ /tor/ /ee/. Students say /fak/ /tor/ /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the base word ‘factory’. Students say /fak/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable as you write each GPC. As students say /f/, write ‘f’. As students say /a/, write ‘a’. As students say /k/, write ‘c’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /f/-/a/-/k/ and read the first syllable /fak/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the first syllable /fak/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the base word ‘factory’. Students say /tor/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the second syllable as you write each GPC. As students say /t/, write ‘t’. As students say /or/, write ‘or’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /t/-/or/ and read the second syllable /tor/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the second syllable /tor/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the third syllable in the base word ‘factory’. Students say /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sound in the third syllable as you write the GPC. As students say /ee/, write ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Read the syllable /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the third syllable /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the base word /fak/ /tor/ /ee/ – ‘factory’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the base word. Students say /fak/ /tor/ /ee/ – ‘factory’."
+           },
+           {
+            "t": "p",
+            "text": "Explain we have spelled the base word ‘factory’. Explain when we spell the word ‘factories’, we need to add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the suffix is in the word ‘factories’. Students say ‘-es’."
+           },
+           {
+            "t": "p",
+            "text": "Explain when adding a suffix to a base word ending with ‘y’, change the ‘y’ to ‘i’ then add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Say the sound /ee/ as you rub out the letter ‘y’ and write ‘i’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sound /z/ as you write the suffix ‘-es’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /ee/-/z/ and read the third syllable /eez/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the third syllable /eez/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say /fak/ /tor/ /eez/ – ‘factories’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘factories’ on their mini whiteboards or in their workbooks. Remind students to ‘spell the base word, change the ‘y’ to ‘i’ and spell the suffix’."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat the oral, reading and spelling components for ‘break’ (ETS1, break as in break something), ‘sleigh’ (ETS1, sleigh as in Santa’s sleigh), ‘heavy’ (ETS2, /he/ /vee/), ‘donkey’ (ETS2)."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelled sentences"
+           },
+           {
+            "t": "p",
+            "text": "Introduce the high-frequency word ‘they’re’"
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word we are learning today is a contraction. A contraction is when two words are shortened into one word."
+           },
+           {
+            "t": "p",
+            "text": "Write ‘they are’ on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word we are learning is ‘they’re’."
+           },
+           {
+            "t": "p",
+            "text": "Use the word ‘they’re’ in a sentence e.g. They’re going to be late if they don’t hurry."
+           },
+           {
+            "t": "p",
+            "text": "Explain the word ‘they’re’ is made up of the words ‘they are’. It is spelled differently to the words ‘their’ as in they own something or ‘there’ as in a place."
+           },
+           {
+            "t": "p",
+            "text": "Explain the ‘a’ in the word ‘are’ is replaced with an apostrophe."
+           },
+           {
+            "t": "p",
+            "text": "Rub off the ‘a’ in the word ‘are’ and replace it with an apostrophe, leaving the word ‘they’re’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read ‘they’re’."
+           },
+           {
+            "t": "p",
+            "text": "Tell students when we spell ‘they're’ as in ‘they are’ we spell ‘they’ then we write the ‘apostrophe, r, e’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘they’re’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Remind students to ‘spell they, then write the apostrophe, r, e’ as they spell the word ‘they’re’ and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Read the sentence to students: They’re ready to watch the charity hockey game."
+           },
+           {
+            "t": "p",
+            "text": "Model writing the sentence on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Say the first word, ‘They’re’, and students segment the sounds orally as you write the word."
+           },
+           {
+            "t": "p",
+            "text": "Choral read ‘They’re’."
+           },
+           {
+            "t": "p",
+            "text": "Say the next word, ‘ready’, and students break it into its syllables (read y) orally as you write the word."
+           },
+           {
+            "t": "p",
+            "text": "Choral read ‘They’re ready’."
+           },
+           {
+            "t": "p",
+            "text": "Say the next word, ‘to’, and students segment the sounds orally as you write the word."
+           },
+           {
+            "t": "p",
+            "text": "Choral read ‘They’re ready to’."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for the remaining words in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "Choral read the complete sentence 3 times."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the sentence on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Extend: They’re ready to watch the charity hockey game to support the community."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for: The old sleigh sat in the dusty barn."
+           },
+           {
+            "t": "p",
+            "text": "Extend: The old sleigh, a family relic, sat in the dusty barn."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Dictation"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "5 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Read the dictation sentence and have students echo the sentence."
+           },
+           {
+            "t": "p",
+            "text": "Dictate the sentence below for students to write on their mini whiteboards or in their workbooks:"
+           },
+           {
+            "t": "p",
+            "text": "Paisley ate two slices of bread for breakfast."
+           },
+           {
+            "t": "p",
+            "text": "Extend: Paisley ate two slices of bread with a fried egg for breakfast."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Building fluency and making meaning"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Prepare fluency texts for each student. Partners A and B have the same text."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Echo reading"
+           },
+           {
+            "t": "p",
+            "text": "Display a fluency text on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Read 4–6 sentences, modelling fluent and expressive reading."
+           },
+           {
+            "t": "p",
+            "text": "Re-read the first sentence and have students track the fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to echo read the first sentence."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for 4–6 sentences."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Partner reading"
+           },
+           {
+            "t": "p",
+            "text": "Provide each student with a printed copy of a fluency text. Partner A and Partner B have the same fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner A reads while Partner B tracks. If needed, Partner A re-reads until the timer goes off."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to swap roles."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner B reads while Partner A tracks. If needed, Partner B re-reads until the timer goes off."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-phonics-plus-review-d/LP02",
+   "folder": "LP02_Lesson_2_Phonics_Plus_Set_Review_D",
+   "resources": [
+    {
+     "file": "Phonics Plus Level 2 Set Review D Lesson 02 Slides.pptx",
+     "title": "Lesson 2 slides",
+     "kind": "slides"
+    }
+   ],
+   "slides": [
+    {
+     "gpc": "eigh",
+     "sounds": [
+      "/ae/",
+      "/ae/"
+     ],
+     "slide": 12,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "y",
+     "sounds": [
+      "/y/",
+      "/ie/"
+     ],
+     "slide": 13,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ey",
+     "sounds": [
+      "/ee/"
+     ],
+     "slide": 14,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "oo",
+     "sounds": [
+      "/oo/",
+      "/oo/"
+     ],
+     "slide": 15,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "a",
+     "sounds": [
+      "/a/",
+      "/ae/"
+     ],
+     "slide": 16,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "u",
+     "sounds": [
+      "/u/",
+      "/oo/"
+     ],
+     "slide": 17,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ir",
+     "sounds": [
+      "/er/"
+     ],
+     "slide": 18,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "or",
+     "sounds": [
+      "/or/"
+     ],
+     "slide": 19,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "s",
+     "sounds": [
+      "/s/",
+      "/z/"
+     ],
+     "slide": 20,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ee",
+     "sounds": [
+      "/ee/"
+     ],
+     "slide": 21,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ore",
+     "sounds": [
+      "/or/"
+     ],
+     "slide": 22,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ou",
+     "sounds": [
+      "/ou/"
+     ],
+     "slide": 23,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "eigh",
+     "sounds": [
+      "/ae/",
+      "/ae/"
+     ],
+     "slide": 26,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "ey",
+     "sounds": [
+      "/ee/",
+      "/ee/"
+     ],
+     "slide": 27,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "o",
+     "sounds": [
+      "/oe/",
+      "/oe/"
+     ],
+     "slide": 28,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "ir",
+     "sounds": [
+      "/er/",
+      "/er/"
+     ],
+     "slide": 29,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "t",
+     "sounds": [
+      "/t/",
+      "/t/"
+     ],
+     "slide": 30,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "a",
+     "sounds": [
+      "/ae/",
+      "/ae/"
+     ],
+     "slide": 31,
+     "kind": "spellGpc"
+    },
+    {
+     "word": "other",
+     "slide": 34,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "twelve",
+     "slide": 35,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "also",
+     "slide": 36,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "would",
+     "slide": 37,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "break",
+     "graphemes": [
+      "b",
+      "r",
+      "ea",
+      "k"
+     ],
+     "sounds": [
+      "/b/",
+      "/r/",
+      "/ae/",
+      "/k/"
+     ],
+     "slide": 51,
+     "kind": "word"
+    },
+    {
+     "word": "sleigh",
+     "graphemes": [
+      "s",
+      "l",
+      "eigh"
+     ],
+     "sounds": [
+      "/s/",
+      "/l/",
+      "/ae/"
+     ],
+     "slide": 54,
+     "kind": "word"
+    },
+    {
+     "word": "heavy",
+     "graphemes": [
+      "h",
+      "ea",
+      "v",
+      "y"
+     ],
+     "sounds": [
+      "/h/",
+      "/e/",
+      "/v/"
+     ],
+     "slide": 57,
+     "kind": "word"
+    },
+    {
+     "word": "donkey",
+     "graphemes": [
+      "d",
+      "o",
+      "n",
+      "k",
+      "ey"
+     ],
+     "sounds": [
+      "/d/",
+      "/o/",
+      "/n/"
+     ],
+     "slide": 60,
+     "kind": "word"
+    },
+    {
+     "word": "they’re",
+     "slide": 64,
+     "kind": "hfwNew"
+    },
+    {
+     "sentence": "Paisley ate two slices of bread for breakfast.",
+     "extend": "Paisley ate two slices of bread with a fried egg for breakfast.",
+     "slide": 70,
+     "kind": "dictation"
+    },
+    {
+     "lines": [
+      "A galactic journey (part one) (continued)",
+      "Abby, Izzy and Suzy were renowned astronauts who bravely explored the galaxy. Abby was the pilot. Izzy maintained the ship. And Suzy was their wise leader. Their latest journey took them to the planet Zorax, an unexplored land of fantasy and hidden secrets. No one had ever set foot there.",
+      "“This gap is getting a little tight,” Suzy said, squeezing her chest.",
+      "“Just a bit left,” replied Izzy.",
+      "Their search led to a fantastic discovery. At the end of the rock walls was a hidden field."
+     ],
+     "slide": 73,
+     "kind": "fluency"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "of": 5,
+   "title": "Phonics Plus Set Review D: Lesson 3",
+   "meta": {
+    "Level": "2",
+    "Curriculum area": "English",
+    "Sub-strands": "Phonic and word knowledge, Building fluency and making meaning, Creating texts",
+    "Sequence title": "Phonics Plus Set Review D",
+    "Lesson number": "Lesson 3 of 5"
+   },
+   "objectives": [
+    "We will learn to read the sounds and letters ‘eigh’, ‘ea’, ‘ey’, ‘y’ and spell the words ‘weigh’, ‘great’, ‘stealth’, ‘hockey’, ‘galaxy’.",
+    "We will learn to read, spell and explain the meaning of the suffix ‘-ment’ with the words ‘treatment’, ‘entertainment’, ‘announcement’, ‘punishment’.",
+    "We will learn to read text to build fluency and make meaning."
+   ],
+   "success": {},
+   "vocabulary": [],
+   "codes": [
+    "VC2E2LY03",
+    "VC2E2LY04",
+    "VC2E2LY05",
+    "VC2E2LY06",
+    "VC2E2LY07",
+    "VC2E2LY13"
+   ],
+   "contentDescriptions": [
+    "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06",
+    "Building fluency and making meaning: VC2E2LY07",
+    "Creating texts: VC2E2LY13"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Students apply knowledge of GPCs to read, spell and handwrite the words ‘weigh’, ‘great’, ‘stealth’, ‘hockey’, ‘galaxy’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students learn the meaning and spelling of the suffix ‘-ment’ with the words ‘treatment’, ‘entertainment’, ‘announcement’, ‘punishment’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students practise handwriting long straight letters within words and revise formation of previously taught GPCs in a dictated sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students read aloud to develop accuracy, apply emerging grammar knowledge, build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06"
+      },
+      {
+       "t": "p",
+       "text": "Building fluency and making meaning: VC2E2LY07"
+      },
+      {
+       "t": "p",
+       "text": "Creating texts: VC2E2LY13"
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Letter tiles for the whiteboard from Sets 1–28.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards, markers and whiteboard erasers or workbooks and pencils for each student.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Fluency Text for each student. Partners A and B have the same text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Timer.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objectives",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We will learn to read the sounds and letters ‘eigh’, ‘ea’, ‘ey’, ‘y’ and spell the words ‘weigh’, ‘great’, ‘stealth’, ‘hockey’, ‘galaxy’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read, spell and explain the meaning of the suffix ‘-ment’ with the words ‘treatment’, ‘entertainment’, ‘announcement’, ‘punishment’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read text to build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "For students who require more practice, provide more repetitions using the same set at a different time. This is in addition to these students participating in the whole class lesson.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "In the Building fluency and making meaning stage, teachers use professional judgement to select authentic texts. For students who require further support with their decoding skills, [Phonics Plus Set Review D decodable Fluency Texts](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR3) are provided. Please note, partners have the same fluency text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "For students who require extension, increase the number of words and/or the complexity of words during the spelling component. Use the extend option in the dictation component.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may refer to the [Phonics Plus Set Review D: GPCs, words and text](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR1) resource for additional word options using the taught GPCs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Lesson stage"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Timing"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Description of explicit teaching, learning activities and formative assessment"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Activation of prior knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Read words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught words."
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘skirt’ on the whiteboard. Students choral read the word ‘skirt’."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘close’, ‘burnt’, ‘haunted’, ‘joey’, ‘sketching’, ‘steak’, ‘bread’, ‘dirt’, ‘chimney’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spell words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught words."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘head’. Ask students to say ‘head’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘head’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Remind students to ‘say each sound’ as they spell the word ‘head’ and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘flower’, ‘third’, ‘greatest’, ‘trolley’, ‘donkey’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Handwriting"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Tell students we are writing the word ‘light’. Ask students to say ‘light’."
+           },
+           {
+            "t": "p",
+            "text": "Model the letter formation while writing the word twice on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the word ‘light’ as many times as they can in 1 minute, focusing on formation, spacing and baseline placement."
+           },
+           {
+            "t": "p",
+            "text": "Check the formation, spacing and baseline placement, and give feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘backpack’, ‘hilltop’, ‘bight’, ‘blot’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Phonic and word knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "25 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Oral component – one syllable"
+           },
+           {
+            "t": "p",
+            "text": "Explain we are going to read and spell some words and the first word is ‘weigh’."
+           },
+           {
+            "t": "p",
+            "text": "Use the word ‘weigh’ in a sentence e.g. I will weigh the carrots."
+           },
+           {
+            "t": "p",
+            "text": "Say the word and model segmenting it into its sounds ‘weigh’ – /w/ /ae/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to repeat the word and practise segmenting ‘weigh’ – /w/ /ae/."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Reading component – one syllable"
+           },
+           {
+            "t": "p",
+            "text": "Place letter tiles for the word ‘weigh’ on the whiteboard in mixed order e.g. ‘eigh’, ‘w’."
+           },
+           {
+            "t": "p",
+            "text": "Draw 2 horizontal blank lines on the whiteboard to represent each sound in the word."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles to the corresponding blank lines, saying each sound as you move each tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /w/-/ae/ and read the word ‘weigh’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the word ‘weigh’. As students read the word, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Select 2 students for individual responses and ask them to say each sound and read the word."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spelling component – one syllable"
+           },
+           {
+            "t": "p",
+            "text": "Remove the letter tiles from the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘weigh’. Ask students to say ‘weigh’."
+           },
+           {
+            "t": "p",
+            "text": "Explain the word ‘weigh’, as in measure something, is spelled differently from the word ‘way’, as in which way did she go."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say each sound as you write each GPC. As students say /w/, write ‘w’. As students say /ae/, write ‘eigh’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /w/-/ae/ and read the word ‘weigh’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the word ‘weigh’. As students read the word, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘weigh’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Remind students to ‘say each sound’ as they spell the word ‘weigh’ and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat the oral, reading and spelling components for ‘great’ (‘great’ as in very good), ‘stealth’, ‘hockey’ (ETS2), ‘galaxy’ (ETS2, /gal/ /aks/ /ee/)."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Morphology component"
+           },
+           {
+            "t": "p",
+            "text": "Review the suffix ‘-ment’"
+           },
+           {
+            "t": "p",
+            "text": "Write ‘-ment’ on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Explain we know the suffix ‘-ment’ means ‘the idea of’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the suffix ‘-ment’ means. Students say ‘the idea of’."
+           },
+           {
+            "t": "p",
+            "text": "Word sum teacher activity"
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘treatment’ on the whiteboard. As you write ‘treatment’, say ‘treatment’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the word ‘treatment’. Students read ‘treatment’."
+           },
+           {
+            "t": "p",
+            "text": "Use the word ‘treatment’ in a sentence e.g. The animal shelter is known for its kind treatment of all rescued pets."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the base word is in the word ‘treatment’. Students say ‘treat’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the suffix is in the word ‘treatment’. Students say ‘-ment’."
+           },
+           {
+            "t": "p",
+            "text": "Explain we will write a word sum for the word ‘treatment’. A word sum is writing a word in its prefixes, base word and suffixes."
+           },
+           {
+            "t": "p",
+            "text": "Write the word sum for the word ‘treatment’ on the board (‘treat + ment, treatment’)."
+           },
+           {
+            "t": "p",
+            "text": "Read the word sum for the word ‘treatment’ (‘treat plus ment, treatment’) for the students. Ask students to read the word sum. Students read the word sum."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to explain what the word ‘treatment’ means, and students say ‘the idea of being treated’."
+           },
+           {
+            "t": "p",
+            "text": "Word sum student activity"
+           },
+           {
+            "t": "p",
+            "text": "Write the words ‘entertainment’, ‘announcement’ and ‘punishment’ on the whiteboard. As you write the words, say them aloud for students."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the words ‘entertainment’, ‘announcement’ and ‘punishment’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the word sum for each word."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "(‘entertain + ment, entertainment’), (‘announce + ment, announcement’), (‘punish + ment, punishment’)."
+           },
+           {
+            "t": "p",
+            "text": "Explain the suffix ‘-ment’ means ‘the idea of’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘entertainment’ means. Students say ‘the idea of being entertained’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘announcement’ means. Students say ‘the idea of announcing’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘punishment’ means. Students say ‘the idea of being punished’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Dictation"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "5 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Read the dictation sentence and have students echo the sentence."
+           },
+           {
+            "t": "p",
+            "text": "Dictate the sentence below for students to write on their mini whiteboards or in their workbooks:"
+           },
+           {
+            "t": "p",
+            "text": "How much does that heavy box weigh, exactly?"
+           },
+           {
+            "t": "p",
+            "text": "Extend: How much does that heavy box full of laundry weigh, exactly?"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Building fluency and making meaning"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Prepare fluency texts for each student. Partners A and B have the same text."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Choral reading"
+           },
+           {
+            "t": "p",
+            "text": "Display a fluency text on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Read the first sentence and have students track the fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Choral read the first sentence."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for 4–6 sentences."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Partner reading"
+           },
+           {
+            "t": "p",
+            "text": "Provide each student with a printed copy of a fluency text. Partner A and Partner B have the same fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner A reads while Partner B tracks. If needed, Partner A re-reads until the timer goes off."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to swap roles."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner B reads while Partner A tracks. If needed, Partner B re-reads until the timer goes off."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-phonics-plus-review-d/LP03",
+   "folder": "LP03_Lesson_3_Phonics_Plus_Set_Review_D",
+   "resources": [
+    {
+     "file": "Phonics Plus Level 2 Set Review D Lesson 03 Slides.pptx",
+     "title": "Lesson 3 slides",
+     "kind": "slides"
+    }
+   ],
+   "slides": [
+    {
+     "word": "skirt",
+     "slide": 11,
+     "kind": "readWord"
+    },
+    {
+     "word": "close",
+     "slide": 12,
+     "kind": "readWord"
+    },
+    {
+     "word": "burnt",
+     "slide": 13,
+     "kind": "readWord"
+    },
+    {
+     "word": "haunted",
+     "slide": 14,
+     "kind": "readWord"
+    },
+    {
+     "word": "joey",
+     "slide": 15,
+     "kind": "readWord"
+    },
+    {
+     "word": "sketching",
+     "slide": 16,
+     "kind": "readWord"
+    },
+    {
+     "word": "steak",
+     "slide": 17,
+     "kind": "readWord"
+    },
+    {
+     "word": "bread",
+     "slide": 18,
+     "kind": "readWord"
+    },
+    {
+     "word": "dirt",
+     "slide": 19,
+     "kind": "readWord"
+    },
+    {
+     "word": "chimney",
+     "slide": 20,
+     "kind": "readWord"
+    },
+    {
+     "word": "weigh",
+     "graphemes": [
+      "w",
+      "eigh"
+     ],
+     "sounds": [
+      "/w/",
+      "/ae/"
+     ],
+     "slide": 32,
+     "kind": "word"
+    },
+    {
+     "word": "great",
+     "graphemes": [
+      "g",
+      "r",
+      "ea",
+      "t"
+     ],
+     "sounds": [
+      "/g/",
+      "/r/",
+      "/ae/",
+      "/t/"
+     ],
+     "slide": 35,
+     "kind": "word"
+    },
+    {
+     "word": "stealth",
+     "graphemes": [
+      "s",
+      "t",
+      "ea",
+      "l",
+      "th"
+     ],
+     "sounds": [
+      "/s/",
+      "/t/",
+      "/e/",
+      "/l/",
+      "/th/"
+     ],
+     "slide": 38,
+     "kind": "word"
+    },
+    {
+     "word": "hockey",
+     "graphemes": [
+      "h",
+      "o",
+      "ck",
+      "ey"
+     ],
+     "sounds": [
+      "/h/",
+      "/o/",
+      "/k/"
+     ],
+     "slide": 41,
+     "kind": "word"
+    },
+    {
+     "word": "galaxy",
+     "graphemes": [
+      "g",
+      "a",
+      "l",
+      "a",
+      "x",
+      "y"
+     ],
+     "sounds": [
+      "/g/",
+      "/a/",
+      "/l/"
+     ],
+     "slide": 44,
+     "kind": "word"
+    },
+    {
+     "sentence": "How much does that heavy box weigh, exactly?",
+     "extend": "How much does that heavy box full of laundry weigh, exactly?",
+     "slide": 52,
+     "kind": "dictation"
+    },
+    {
+     "lines": [
+      "A galactic journey (part one) (continued)",
+      "Their search led to a fantastic discovery. At the end of the rock walls was a hidden field. Old artefacts and money were strewn across it. As they sifted among the objects, they spotted a golden key glowing faintly in the distance.",
+      "“How is there a key here?” pondered Abby. “This planet has no history!”",
+      "“Well, there is a door for every key,” smiled Izzy. “So, what are we waiting for? Let’s go find that door!”"
+     ],
+     "slide": 54,
+     "kind": "fluency"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "of": 5,
+   "title": "Phonics Plus Set Review D: Lesson 4",
+   "meta": {
+    "Level": "2",
+    "Curriculum area": "English",
+    "Sub-strands": "Phonic and word knowledge, Building fluency and making meaning, Creating texts",
+    "Sequence title": "Phonics Plus Set Review D",
+    "Lesson number": "Lesson 4 of 5"
+   },
+   "objectives": [
+    "We will learn to read the sounds and letters ‘eigh’, ‘ea’, ‘y’ and spell the words ‘neighbourhood’, ‘weather’, ‘ready’, ‘laundry’, ‘ninety’.",
+    "We will learn to write sentences using known GPCs and high-frequency words.",
+    "We will learn to read text to build fluency and make meaning."
+   ],
+   "success": {},
+   "vocabulary": [],
+   "codes": [
+    "VC2E2LY03",
+    "VC2E2LY04",
+    "VC2E2LY05",
+    "VC2E2LY06",
+    "VC2E2LY07",
+    "VC2E2LY13"
+   ],
+   "contentDescriptions": [
+    "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06",
+    "Building fluency and making meaning: VC2E2LY07",
+    "Creating texts: VC2E2LY13"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Students apply knowledge of GPCs to read, spell and handwrite the words ‘neighbourhood’, ‘weather’, ‘ready’, ‘laundry’, ‘ninety’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The teacher models writing sentences using known GPCs which students read and write.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students practise handwriting short straight letters within words and revise formation of previously taught GPCs in a dictated sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students read aloud to develop accuracy, apply emerging grammar knowledge, build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06"
+      },
+      {
+       "t": "p",
+       "text": "Building fluency and making meaning: VC2E2LY07"
+      },
+      {
+       "t": "p",
+       "text": "Creating texts: VC2E2LY13"
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Letter tiles for the whiteboard from Sets 1–28.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards, markers and whiteboard erasers or workbooks and pencils for each student.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Fluency Text for each student. Partners A and B have the same text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Timer.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objectives",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We will learn to read the sounds and letters ‘eigh’, ‘ea’, ‘y’ and spell the words ‘neighbourhood’, ‘weather’, ‘ready’, ‘laundry’, ‘ninety’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to write sentences using known GPCs and high-frequency words.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read text to build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "In the Activation of prior knowledge stage, when asking students to read a GPC with more than one learned sound, teachers prompt students to say all the sounds (e.g. ‘u’ – students say ‘/u/ /oo/ /yoo/’).",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "For students who require more practice, provide more repetitions using the same set at a different time. This is in addition to these students participating in the whole class lesson.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "In the Building fluency and making meaning stage, teachers use professional judgement to select authentic texts. For students who require further support with their decoding skills, [Phonics Plus Set Review D decodable Fluency Texts](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR3) are provided. Please note, partners have the same fluency text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "For students who require extension, increase the number of words and/or the complexity of words during the spelling component. Use the extend option in the dictation component and in the modelled sentences component.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may refer to the [Phonics Plus Set Review D: GPCs, words and text](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR1) resource for additional word options using the taught GPCs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Lesson stage"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Timing"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Description of explicit teaching, learning activities and formative assessment"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Activation of prior knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Read GPCs"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught GPCs using letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Explain you will say the sound and name of each letter for students to repeat."
+           },
+           {
+            "t": "p",
+            "text": "Point to the letter ‘u’ and tell students the sounds are /u/ /oo/ /yoo/. Ask students to say the sounds. Students say /u/ /oo/ /yoo/."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the letter is ‘u’. Ask students to say the letter ‘u’. Students say ‘u’."
+           },
+           {
+            "t": "p",
+            "text": "Explain students will say the sound and name of each letter without you modelling first."
+           },
+           {
+            "t": "p",
+            "text": "Point to the letters ‘er’ and ask students to say the sound."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the letters."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘ch’, ‘s’ (/s/ /z/), ‘ow’ (/oe/ /ou/), ‘y’ (/y/ /ie/ /ee/), ‘au’, ‘ey’, ‘ew’ (/oo/ /yoo/), ‘ie’ (/ee/ /ie/), ‘ur’, ‘ue’ (/oo/ /yoo/)."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spell GPCs"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of some previously taught GPCs."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the sound is /ae/ (as in great), and students spell the letters ‘ea’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘e’ (as in eve), ‘ue’ (as in blue), ‘ur’ (as in turn), ‘oo’ (as in boot), ‘ay’ (as in day)."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Read high-frequency words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught high-frequency words."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to choral read ‘above’ as you write it on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘any’, ‘they’re’, ‘two’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spell high-frequency words"
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘they’re’. Ask students to say ‘they’re’."
+           },
+           {
+            "t": "p",
+            "text": "Use the word ‘they’re’ in a sentence e.g. They’re playing basketball today."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘they’re’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘twelve’, ‘there’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Handwriting"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Tell students we are writing the word ‘marine’. Ask students to say ‘marine’."
+           },
+           {
+            "t": "p",
+            "text": "Model the letter formation while writing the word twice on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the word ‘marine’ as many times as they can in 1 minute, focusing on formation, spacing and baseline placement."
+           },
+           {
+            "t": "p",
+            "text": "Check the formation, spacing and baseline placement, and give feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘rejoin’, ‘inch’, ‘must’, ‘risk’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Phonic and word knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "25 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Oral component – multisyllabic words"
+           },
+           {
+            "t": "p",
+            "text": "Explain we are going to read and spell a word with 3 syllables and the word is ‘neighbourhood’."
+           },
+           {
+            "t": "p",
+            "text": "Say the word and model segmenting it into its syllables ‘neighbourhood’ – ‘neigh bour hood’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to repeat the word and practise segmenting it into its syllables ‘neighbourhood’ – ‘neigh bour hood’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Reading component – multisyllabic words"
+           },
+           {
+            "t": "p",
+            "text": "Place letter tiles for the word ‘neighbourhood’ on the whiteboard in mixed order e.g. ‘o’, ‘u’, ‘r’, ‘eigh’, ‘n’, ‘oo’, ‘d’, ‘b’, ‘h’."
+           },
+           {
+            "t": "p",
+            "text": "Draw 3 horizontal blank lines on the whiteboard to represent each syllable in the word."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the word ‘neighbourhood’. Students say ‘neigh’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles for the first syllable ‘neigh’ to the corresponding syllable line, saying each sound as you move each tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /n/-/ae/ and read the first syllable ‘neigh’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable and read the syllable ‘neigh’. As students read the syllable, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the word ‘neighbourhood’. Students say ‘bour’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles for the second syllable ‘bour’ to the corresponding syllable line, saying each sound as you move each tile. Explain in this word the letters ‘our’ make the sound /or/."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /b/-/or/ and read the second syllable ‘bour’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say each sound in the second syllable and read the syllable ‘bour’. As students read the syllable, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the third syllable in the word ‘neighbourhood’. Students say ‘hood’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles for the third syllable ‘hood’ to the corresponding syllable line, saying each sound as you move each tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /h/-/oo/-/d/ and read the third syllable ‘hood’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say each sound in the third syllable and read the syllable ‘hood’. As students read the syllable, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the word ‘neigh bour hood’ – ‘neighbourhood’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say ‘neigh bour hood’ – ‘neighbourhood’."
+           },
+           {
+            "t": "p",
+            "text": "Select 2 students for individual responses and ask them to say each syllable and read the word."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spelling component – multisyllabic words"
+           },
+           {
+            "t": "p",
+            "text": "Remove the letter tiles from the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘neighbourhood’. Ask students to say ‘neighbourhood’."
+           },
+           {
+            "t": "p",
+            "text": "Explain when we spell the word ‘neighbourhood’ we ‘say it for spelling’. Say /nae/ /bor/ /hood/. Ask students to say /nae/ /bor/ /hood/. Students say /nae/ /bor/ /hood/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the word ‘neighbourhood’. Students say /nae/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable as you write each GPC. As students say /n/, write ‘n’. As students say /ae/, write ‘eigh’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /n/-/ae/ and read the first syllable /nae/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the first syllable /nae/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the word ‘neighbourhood’. Students say /bor/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the second syllable as you write each GPC. As students say /b/, write ‘b’. As students say /or/, write ‘our’. Explain in this word the letters ‘our’ make the sound /or/."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /b/-/or/ and read the second syllable /bor/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the second syllable /bor/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the third syllable in the word ‘neighbourhood’. Students say /hood/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the third syllable as you write each GPC. As students say /h/, write ‘h’. As students say /oo/, write ‘oo’. As students say /d/, write ‘d’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /h/-/oo/-/d/ and read the third syllable /hood/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the third syllable /hood/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say /nae/ /bor/ /hood/ – ‘neighbourhood’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘neighbourhood’ on their mini whiteboards or in their workbooks and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat the oral, reading and spelling components for ‘weather’ (/weth/ /er/, ‘ready’ (/red/ /ee/), ‘laundry’ (/lorn/ /dree/), ‘ninety’ (/nien/ /tee/)."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelled sentences"
+           },
+           {
+            "t": "p",
+            "text": "Introduce the high-frequency word ‘four’"
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘four’. Ask students to say ‘four’."
+           },
+           {
+            "t": "p",
+            "text": "Use the word ‘four’ in a sentence e.g. I ate four lollies."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say each sound as you write each GPC. As students say /f/, write ‘f’. As students say /or/, write ‘our’."
+           },
+           {
+            "t": "p",
+            "text": "Explain in this word the letters ‘our’ make the sound /or/."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /f/-/or/ and read the word ‘four’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the word ‘four’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘four’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Remind students to ‘say each sound’ as they spell the word ‘four’ and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Read the sentence to students: The telescope showed four bright stars in the galaxy."
+           },
+           {
+            "t": "p",
+            "text": "Model writing the sentence on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Say the first word, ‘The’, and students segment the sounds orally as you write the word."
+           },
+           {
+            "t": "p",
+            "text": "Choral read ‘The’."
+           },
+           {
+            "t": "p",
+            "text": "Say the next word, ‘telescope’, and students break it into its syllables (tel e scope) orally as you write the word."
+           },
+           {
+            "t": "p",
+            "text": "Choral read ‘The telescope’."
+           },
+           {
+            "t": "p",
+            "text": "Say the next word, ‘showed’, and students segment the sounds orally as you write the word."
+           },
+           {
+            "t": "p",
+            "text": "Choral read ‘The telescope showed’."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for the remaining words in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "Choral read the complete sentence 3 times."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the sentence on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Extend: The large telescope showed four bright stars in the Milky Way galaxy."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for: Heather saw four cheeky monkeys at the city zoo."
+           },
+           {
+            "t": "p",
+            "text": "Extend: Heather saw four cheeky monkeys and the giraffes at the city zoo."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Dictation"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "5 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Read the dictation sentence and have students echo the sentence."
+           },
+           {
+            "t": "p",
+            "text": "Dictate the sentence below for students to write on their mini whiteboards or in their workbooks:"
+           },
+           {
+            "t": "p",
+            "text": "Amy helped her friend with her tricky homework."
+           },
+           {
+            "t": "p",
+            "text": "Extend: Amy helped her friend with her tricky homework about weather and geography."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Building fluency and making meaning"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Prepare fluency texts for each student. Partners A and B have the same text."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Echo reading"
+           },
+           {
+            "t": "p",
+            "text": "Display a fluency text on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Read 4–6 sentences, modelling fluent and expressive reading."
+           },
+           {
+            "t": "p",
+            "text": "Re-read the first sentence and have students track the fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to echo read the first sentence."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for 4–6 sentences."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Partner reading"
+           },
+           {
+            "t": "p",
+            "text": "Provide each student with a printed copy of a fluency text. Partner A and Partner B have the same fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner A reads while Partner B tracks. If needed, Partner A re-reads until the timer goes off."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to swap roles."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for 4 minutes. Partner B reads while Partner A tracks. If needed, Partner B re-reads until the timer goes off."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-phonics-plus-review-d/LP04",
+   "folder": "LP04_Lesson_4_Phonics_Plus_Set_Review_D",
+   "resources": [
+    {
+     "file": "Phonics Plus Level 2 Set Review D Lesson 04 Slides.pptx",
+     "title": "Lesson 4 slides",
+     "kind": "slides"
+    }
+   ],
+   "slides": [
+    {
+     "gpc": "u",
+     "sounds": [
+      "/u/",
+      "/oo/"
+     ],
+     "slide": 11,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "er",
+     "sounds": [
+      "/er/"
+     ],
+     "slide": 12,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ch",
+     "sounds": [
+      "/ch/"
+     ],
+     "slide": 13,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "s",
+     "sounds": [
+      "/s/",
+      "/z/"
+     ],
+     "slide": 14,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ow",
+     "sounds": [
+      "/oe/",
+      "/ou/"
+     ],
+     "slide": 15,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "y",
+     "sounds": [
+      "/y/",
+      "/ie/"
+     ],
+     "slide": 16,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "au",
+     "sounds": [
+      "/or/"
+     ],
+     "slide": 17,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ey",
+     "sounds": [
+      "/ee/"
+     ],
+     "slide": 18,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ew",
+     "sounds": [
+      "/oo/",
+      "/yoo/"
+     ],
+     "slide": 19,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ie",
+     "sounds": [
+      "/ee/",
+      "/ie/"
+     ],
+     "slide": 20,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ur",
+     "sounds": [
+      "/er/"
+     ],
+     "slide": 21,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ue",
+     "sounds": [
+      "/oo/",
+      "/yoo/"
+     ],
+     "slide": 22,
+     "kind": "readGpc"
+    },
+    {
+     "gpc": "ea",
+     "sounds": [
+      "/ae/",
+      "/ae/"
+     ],
+     "slide": 24,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "e",
+     "sounds": [
+      "/ee/",
+      "/ee/"
+     ],
+     "slide": 25,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "ue",
+     "sounds": [
+      "/oo/",
+      "/oo/"
+     ],
+     "slide": 26,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "ur",
+     "sounds": [
+      "/er/",
+      "/er/"
+     ],
+     "slide": 27,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "oo",
+     "sounds": [
+      "/oo/",
+      "/oo/"
+     ],
+     "slide": 28,
+     "kind": "spellGpc"
+    },
+    {
+     "gpc": "ay",
+     "sounds": [
+      "/ae/",
+      "/ae/"
+     ],
+     "slide": 29,
+     "kind": "spellGpc"
+    },
+    {
+     "word": "above",
+     "slide": 31,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "any",
+     "slide": 32,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "they’re",
+     "slide": 33,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "two",
+     "slide": 34,
+     "kind": "hfwRead"
+    },
+    {
+     "word": "neighbourhood",
+     "graphemes": [
+      "n",
+      "eigh",
+      "b",
+      "our",
+      "h",
+      "oo",
+      "d"
+     ],
+     "sounds": [
+      "/n/",
+      "/ae/"
+     ],
+     "slide": 43,
+     "kind": "word"
+    },
+    {
+     "word": "weather",
+     "graphemes": [
+      "w",
+      "ea",
+      "th",
+      "er"
+     ],
+     "sounds": [
+      "/w/",
+      "/e/",
+      "/th/"
+     ],
+     "slide": 46,
+     "kind": "word"
+    },
+    {
+     "word": "ready",
+     "graphemes": [
+      "r",
+      "ea",
+      "d",
+      "y"
+     ],
+     "sounds": [
+      "/r/",
+      "/e/",
+      "/d/"
+     ],
+     "slide": 49,
+     "kind": "word"
+    },
+    {
+     "word": "laundry",
+     "graphemes": [
+      "l",
+      "au",
+      "n",
+      "d",
+      "r",
+      "y"
+     ],
+     "sounds": [
+      "/l/",
+      "/or/",
+      "/n/"
+     ],
+     "slide": 52,
+     "kind": "word"
+    },
+    {
+     "word": "four",
+     "slide": 58,
+     "kind": "hfwNew"
+    },
+    {
+     "sentence": "Amy helped her friend with her tricky homework.",
+     "extend": "Amy helped her friend with her tricky homework about weather and geography.",
+     "slide": 63,
+     "kind": "dictation"
+    },
+    {
+     "lines": [
+      "A galactic journey (part two)",
+      "“How is there a key here?” pondered Abby. “This planet has no history!”",
+      "“Well, there is a door for every key,” smiled Izzy. “So, what are we waiting for? Let’s go find that door!”",
+      "But her excitement was short-lived as the planet began to shake. Gravity shifted wildly. Everything lifted from the field, including the three astronauts.",
+      "“Emergency! We need to get out of here!” Suzy shouted. Suddenly, they saw their buggy flying towards them.",
+      "“Grab on to the buggy!” yelled Abby above the noise of the wind and shaking.",
+      "All three women clutched the buggy and clawed their way to the door. Safe at last, Abby flew the buggy back to the spaceship."
+     ],
+     "slide": 65,
+     "kind": "fluency"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "of": 5,
+   "title": "Phonics Plus Set Review D: Lesson 5",
+   "meta": {
+    "Level": "2",
+    "Curriculum area": "English",
+    "Sub-strands": "Phonic and word knowledge, Building fluency and making meaning, Creating texts",
+    "Sequence title": "Phonics Plus Set Review D",
+    "Lesson number": "Lesson 5 of 5"
+   },
+   "objectives": [
+    "We will learn to read the sounds and letters ‘y’, ‘ey’, ‘ea’, ‘eigh’ and spell the words ‘babies’, ‘treadmill’, ‘greatest’, ‘monkey’, ‘eighteen’.",
+    "We will learn to read, spell and explain the meaning of the suffixes ‘-ly’, ‘-ness’, ‘comparative -er’, ‘superlative -est’ and the prefix ‘un-’ through a base word study.",
+    "We will learn to read text to build fluency and make meaning."
+   ],
+   "success": {},
+   "vocabulary": [],
+   "codes": [
+    "VC2E2LY03",
+    "VC2E2LY04",
+    "VC2E2LY05",
+    "VC2E2LY06",
+    "VC2E2LY07",
+    "VC2E2LY13"
+   ],
+   "contentDescriptions": [
+    "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06",
+    "Building fluency and making meaning: VC2E2LY07",
+    "Creating texts: VC2E2LY13"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Students apply knowledge of GPCs to read, spell and handwrite the words ‘babies’, ‘treadmill’, ‘greatest’, ‘monkey’, ‘eighteen’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students learn the meaning and spelling of the suffixes ‘-ly’, ‘-ness’, ‘comparative -er’, ‘superlative -est’ and the prefix ‘un-’ through a base word study",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students practise handwriting ‘u’ and ‘y’ family letters and diagonal letters within words and revise formation of previously taught GPCs in a dictated sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Students read aloud to develop accuracy, apply emerging grammar knowledge, build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Phonic and word knowledge: VC2E2LY03, VC2E2LY04, VC2E2LY05, VC2E2LY06"
+      },
+      {
+       "t": "p",
+       "text": "Building fluency and making meaning: VC2E2LY07"
+      },
+      {
+       "t": "p",
+       "text": "Creating texts: VC2E2LY13"
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Letter tiles for the whiteboard from Sets 1–28 and affix tiles ‘es’, ‘est’,",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards, markers and whiteboard erasers or workbooks and pencils for each student.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Fluency Text for each student. Partners A and B have the same text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Timer.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objectives",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We will learn to read the sounds and letters ‘y’, ‘ey’, ‘ea’, ‘eigh’ and spell the words ‘babies’, ‘treadmill’, ‘greatest’, ‘monkey’, ‘eighteen’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read, spell and explain the meaning of the suffixes ‘-ly’, ‘-ness’, ‘comparative -er’, ‘superlative -est’ and the prefix ‘un-’ through a base word study.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "We will learn to read text to build fluency and make meaning.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "For students who require more practice, provide more repetitions using the same set at a different time. This is in addition to these students participating in the whole class lesson.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "In the Building fluency and making meaning stage, teachers use professional judgement to select authentic texts. For students who require further support with their decoding skills, [Phonics Plus Review D decodable Fluency Texts](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR3) are provided. Please note, partners have the same fluency text.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "For students who require extension, increase the number of words and/or the complexity of words during the spelling component. Use the extend option in the dictation component.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may refer to the [Phonics Plus Review D: GPCs, words and text](https://arc.educationapps.vic.gov.au/learning/resource/alias/P-L2-SRD-KR1) resource for additional word options using the taught GPCs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Lesson stage"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Timing"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Description of explicit teaching, learning activities and formative assessment"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Activation of prior knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Read words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught words."
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘switch’ on the whiteboard. Students choral read the word ‘switch’."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘deaf’, ‘dodge’, ‘zoomed’, ‘launch’, ‘spread’, ‘weather’, ‘fancy’, ‘grumpy’, ‘neighbourhood’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spell words"
+           },
+           {
+            "t": "p",
+            "text": "Undertake a rapid review of previously taught words."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘match’. Ask students to say ‘match’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘match’ on their mini whiteboards or in their workbooks."
+           },
+           {
+            "t": "p",
+            "text": "Remind students to ‘say each sound’ as they spell the word ‘match’ and read it back to themselves."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘shook’, ‘feather’, ‘party’, ‘happy’, ‘herbivore’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Handwriting"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Tell students we are writing the word ‘heavy’. Ask students to say ‘heavy’."
+           },
+           {
+            "t": "p",
+            "text": "Model the letter formation while writing the word twice on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to write the word ‘heavy’ as many times as they can in 1 minute, focusing on formation, spacing and baseline placement."
+           },
+           {
+            "t": "p",
+            "text": "Check the formation, spacing and baseline placement, and give feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘unwound’, ‘grumpy’, ‘yummy’, ‘unwind’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Phonic and word knowledge"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "25 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Oral component – multisyllabic words and affix, y to i spelling rule"
+           },
+           {
+            "t": "p",
+            "text": "Explain we are going to read and spell a word with 2 syllables and the word is ‘babies’."
+           },
+           {
+            "t": "p",
+            "text": "Say the word and model segmenting it into its syllables ‘babies’ – ‘bab ies’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to repeat the word and practise segmenting it into its syllables ‘babies’ – ‘bab ies’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Reading component – multisyllabic words and affix, y to i spelling rule"
+           },
+           {
+            "t": "p",
+            "text": "Place letter and affix tiles for the word ‘babies’ on the whiteboard in mixed order e.g. ‘b’, ‘a’, ‘es’, ‘b’, ‘i’. Add an additional letter tile 'y' for the base word ‘baby’."
+           },
+           {
+            "t": "p",
+            "text": "Draw 2 horizontal blank lines on the whiteboard to represent each syllable in the base word."
+           },
+           {
+            "t": "p",
+            "text": "Explain ‘babies’ has a base word and a suffix. Explain we will read the base word first."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the base word is in the word ‘babies’. Students say ‘baby’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the base word ‘baby’. Students say ‘bab’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tiles for the first syllable ‘bab’ to the corresponding syllable line, saying each sound as you move each tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /b/-/ae/-/b/ and read the first syllable ‘bab’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable and read the syllable ‘bab’. As students read the syllable, finger swipe underneath the letter tiles."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the base word ‘baby’. Students say ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Move the letter tile for the second syllable ‘y’ to the corresponding syllable line, saying the sound as you move the tile."
+           },
+           {
+            "t": "p",
+            "text": "Read the syllable ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the second syllable ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the word ‘bab y’ – ‘baby’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say ‘bab y’ – ‘baby’."
+           },
+           {
+            "t": "p",
+            "text": "Explain this is the base word ‘baby’. Explain when we spell the word ‘babies’, we need to add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the ‘suffix’ is in the word ‘babies’. Students say ‘-es’."
+           },
+           {
+            "t": "p",
+            "text": "Explain to students when adding a suffix to a base word ending with ‘y’, change the ‘y’ to ‘i’ then add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Move the ‘y’ letter tile to the top of the whiteboard and bring the ‘i’ letter tile to the corresponding syllable line, saying the sound /ee/ as you move the tile."
+           },
+           {
+            "t": "p",
+            "text": "Move the affix tile ‘es’ to the corresponding syllable line, saying the sound /z/ as you move the tile."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the word ‘bab ies’ – ‘babies’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say ‘bab ies’ – ‘babies’."
+           },
+           {
+            "t": "p",
+            "text": "Select 2 students for individual responses and ask them to say each syllable and read the word."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Spelling component – multisyllabic words and affix, y to i spelling rule"
+           },
+           {
+            "t": "p",
+            "text": "Remove the letter tiles from the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Tell students the word is ‘babies’. Ask students to say ‘babies’."
+           },
+           {
+            "t": "p",
+            "text": "Explain the word ‘babies’ has a base word and a suffix. Explain we will spell the base word first and then spell the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the base word is in the word ‘babies’. Students say ‘baby’."
+           },
+           {
+            "t": "p",
+            "text": "Explain when we spell the base word ‘baby’ we ‘say it for spelling’. Say /baeb/ /ee/. Ask students to say /baeb/ /ee/. Students say /baeb/ /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the first syllable in the base word ‘baby’. Students say /baeb/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds in the first syllable as you write each GPC. As students say /b/, write ‘b’. As students say /ae/, write ‘a’. As students say /b/, write ‘b’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /b/-/ae/-/b/ and read the first syllable /baeb/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the first syllable /baeb/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the second syllable in the base word ‘baby’. Students say /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sound in the second syllable as you write the GPC. As students say /ee/, write ‘y’."
+           },
+           {
+            "t": "p",
+            "text": "Read the syllable /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the second syllable /ee/."
+           },
+           {
+            "t": "p",
+            "text": "Say the syllables and read the base word /baeb/ /ee/ – ‘baby’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the base word. Students say /baeb/ /ee/ – ‘baby’."
+           },
+           {
+            "t": "p",
+            "text": "Explain we have spelled the base word ‘baby’. Explain to spell the word ‘babies’, we need to add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what the suffix is in the word ‘babies’. Students say ‘-es’."
+           },
+           {
+            "t": "p",
+            "text": "Explain when adding a suffix to a base word ending with ‘y’, change the ‘y’ to ‘i’ then write the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Say the sound /ee/ as you rub out the letter ‘y’ and write ‘i’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sound /z/ as you write the suffix ‘-es’."
+           },
+           {
+            "t": "p",
+            "text": "Say the sounds /ee/-/z/ and read the second syllable /eez/."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the sounds and read the second syllable /eez/. As students read the syllable, finger swipe underneath the letters."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to say the syllables and read the word. Students say /baeb/ /eez/ – ‘babies’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to spell ‘babies’ on their mini whiteboards or in their workbooks. Remind students to ‘spell the base word, change the ‘y’ to ‘i’ and spell the suffix’."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Repeat the oral, reading and spelling components for ‘treadmill’ (ETS2), ‘greatest’ (ETS6, affix tile ‘est’), ‘monkey’ (ETS2), ‘eighteen’(ETS2)."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Morphology component"
+           },
+           {
+            "t": "p",
+            "text": "Base word study teacher example"
+           },
+           {
+            "t": "p",
+            "text": "Draw a vertical line down the middle of the whiteboard and use the left-hand side for the teacher example."
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘sleepy’ on the whiteboard. As you write ‘sleepy’, say ‘sleepy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read ‘sleepy’. Students read ‘sleepy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students if ‘sleepy’ is a base word, a prefix or a suffix. Students say ‘base word’."
+           },
+           {
+            "t": "p",
+            "text": "Write the suffixes ‘-ly’, ‘-ness’, ‘-er’, ‘-est’ on the whiteboard. As you write the suffixes and the word, say them aloud for students."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the suffixes ‘-ly’, ‘-ness’, ‘-er’, ‘-est’. Students read the suffixes."
+           },
+           {
+            "t": "p",
+            "text": "Explain to students you will use the suffixes ‘-ly’, ‘-ness’, ‘-er’, ‘-est’ to write more words with the base word ‘sleepy’."
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘sleepily’ under the word ‘sleepy’ and read it aloud. Explain to students when adding a suffix to a base word ending with ‘y’, change the ‘y’ to ‘i’ then add the suffix."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for ‘sleepiness’, ‘sleepier’, ‘sleepiest’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the words. Students read each word."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘sleepily’ means. Students say ‘to do in a way that is sleepy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘sleepiness’ means. Students say ‘the idea of being sleepy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘sleepier’ means. Students say ‘more sleepy’."
+           },
+           {
+            "t": "p",
+            "text": "Base word study student activity"
+           },
+           {
+            "t": "p",
+            "text": "Use the right-hand side of the whiteboard for the student activity."
+           },
+           {
+            "t": "p",
+            "text": "Write the word ‘happy’ on the whiteboard. As you write ‘happy’, say ‘happy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read ‘happy’. Students read ‘happy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students if ‘happy’ is a base word, prefix or suffix. Students say ‘base word’."
+           },
+           {
+            "t": "p",
+            "text": "Write the suffixes ‘-ly’, ‘-ness’, ‘-er’, ‘-est’ and the prefix ‘un-’. As you write the suffixes and the prefix, say them aloud for students."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to read the suffixes ‘-ly’, ‘-ness’, ‘-er’, ‘-est, and the prefix ‘un-’. Students read the suffixes and prefix."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to use the suffixes and prefix to write more words with the base word ‘happy’."
+           },
+           {
+            "t": "p",
+            "text": "Check the spelling and provide feedback."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘happier’ means. Students say ‘more happy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘happiest’ means. Students say ‘most happy’."
+           },
+           {
+            "t": "p",
+            "text": "Ask students what ‘unhappiest’ means. Students say ‘most not happy’."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Dictation"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "5 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Read the dictation sentence and have students echo the sentence."
+           },
+           {
+            "t": "p",
+            "text": "Dictate the sentence below for students to write on their mini whiteboards or in their workbooks:"
+           },
+           {
+            "t": "p",
+            "text": "Gretchen plays footy, volleyball and hockey."
+           },
+           {
+            "t": "p",
+            "text": "Extend: Gretchen plays footy, volleyball and hockey with her friend Carly."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Building fluency and making meaning"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "10 mins"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Prepare fluency texts for each student. Partners A and B have the same text."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Choral reading"
+           },
+           {
+            "t": "p",
+            "text": "Display a fluency text on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "Read the first sentence and have students track the fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Choral read the first sentence."
+           },
+           {
+            "t": "p",
+            "text": "Repeat for 4–6 sentences."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Partner repeated reading"
+           },
+           {
+            "t": "p",
+            "text": "Provide each student with a printed copy of a fluency text. Partner A and Partner B have the same fluency text."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for one minute. Partner A reads while Partner B tracks. If needed, Partner A re-reads until the timer goes off."
+           },
+           {
+            "t": "p",
+            "text": "Ask students to swap roles."
+           },
+           {
+            "t": "p",
+            "text": "Set a timer for one minute. Partner B reads while Partner A tracks. If needed, Partner B re-reads until the timer goes off."
+           },
+           {
+            "t": "p",
+            "text": "Repeat 3 times."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-phonics-plus-review-d/LP05",
+   "folder": "LP05_Lesson_5_Phonics_Plus_Set_Review_D",
+   "resources": [
+    {
+     "file": "Phonics Plus Level 2 Set Review D Lesson 05 Slides.pptx",
+     "title": "Lesson 5 slides",
+     "kind": "slides"
+    }
+   ],
+   "slides": [
+    {
+     "word": "switch",
+     "slide": 11,
+     "kind": "readWord"
+    },
+    {
+     "word": "deaf",
+     "slide": 12,
+     "kind": "readWord"
+    },
+    {
+     "word": "dodge",
+     "slide": 13,
+     "kind": "readWord"
+    },
+    {
+     "word": "zoomed",
+     "slide": 14,
+     "kind": "readWord"
+    },
+    {
+     "word": "launch",
+     "slide": 15,
+     "kind": "readWord"
+    },
+    {
+     "word": "spread",
+     "slide": 16,
+     "kind": "readWord"
+    },
+    {
+     "word": "weather",
+     "slide": 17,
+     "kind": "readWord"
+    },
+    {
+     "word": "fancy",
+     "slide": 18,
+     "kind": "readWord"
+    },
+    {
+     "word": "grumpy",
+     "slide": 19,
+     "kind": "readWord"
+    },
+    {
+     "word": "neighbourhood",
+     "slide": 20,
+     "kind": "readWord"
+    },
+    {
+     "word": "treadmill",
+     "graphemes": [
+      "t",
+      "r",
+      "ea",
+      "d",
+      "m",
+      "i",
+      "ll"
+     ],
+     "sounds": [
+      "/t/",
+      "/r/",
+      "/e/",
+      "/d/"
+     ],
+     "slide": 35,
+     "kind": "word"
+    },
+    {
+     "word": "monkey",
+     "graphemes": [
+      "m",
+      "o",
+      "n",
+      "k",
+      "ey"
+     ],
+     "sounds": [
+      "/m/",
+      "/u/",
+      "/n/"
+     ],
+     "slide": 41,
+     "kind": "word"
+    },
+    {
+     "word": "eighteen",
+     "graphemes": [
+      "eigh",
+      "t",
+      "ee",
+      "n"
+     ],
+     "sounds": [],
+     "slide": 44,
+     "kind": "word"
+    },
+    {
+     "sentence": "Gretchen plays footy, volleyball and hockey.",
+     "extend": "Gretchen plays footy, volleyball and hockey with her friend Carly.",
+     "slide": 51,
+     "kind": "dictation"
+    },
+    {
+     "lines": [
+      "A galactic journey (part two) (continued)",
+      "Back in their ship’s galley, the three astronauts took a deep breath.",
+      "“That was too close,” Izzy sighed in relief.",
+      "“We only just made it out!” panted Suzy.",
+      "Abby nodded, holding the key. “But there is a mystery here still. If no one has been on this planet, why were there artefacts, coins and this glowing key?”",
+      "“Look,” Izzy screamed fearfully. From the window, the women spotted an alien spaceship rushing towards them.",
+      "“Return the key!” it blasted.",
+      "“Get on those controls, Abby!” Suzy demanded. “DRIVE!”"
+     ],
+     "slide": 53,
+     "kind": "fluency"
+    }
+   ]
+  }
+ ],
+ "issues": []
+}

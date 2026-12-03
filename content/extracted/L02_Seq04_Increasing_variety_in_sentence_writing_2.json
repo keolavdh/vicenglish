@@ -1,0 +1,5316 @@
+{
+ "id": "E-L02-S04-increasing-variety-in-sentence-writing-2",
+ "kind": "skills",
+ "seq": 4,
+ "title": "Increasing variety in sentence writing 2",
+ "levels": [
+  "L2"
+ ],
+ "pack": "L02_Seq04_Increasing_variety_in_sentence_writing_2.zip",
+ "copyright": "© State of Victoria (Department of Education) 2026",
+ "codes": [
+  "VC2E2LA06",
+  "VC2E3LA08"
+ ],
+ "mentorText": null,
+ "overview": {
+  "file": "Literacy_Sequence_overview_E_SGL_S4A.pdf"
+ },
+ "resources": [
+  {
+   "file": "KeyResource1_Pre_assessment_E_SGL_S4A.docx",
+   "title": "Key resource 1: Pre assessment E SGL S4A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource2_Post_assessment_E_SGL_S4A.docx",
+   "title": "Key resource 2: Post assessment E SGL S4A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource3_Independent_practice_workbook_E_SGL_S4A.docx",
+   "title": "Key resource 3: Independent practice workbook E SGL S4A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource4_Key_skills_summary_E_SGL_S4A.docx",
+   "title": "Key resource 4: Key skills summary E SGL S4A",
+   "kind": "document"
+  },
+  {
+   "file": "Literacy_Sequence_overview_E_SGL_S4A.pdf",
+   "title": "Literacy Sequence overview E SGL S4A",
+   "kind": "overview"
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "of": 10,
+   "title": "Independent and dependent clauses 1",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 1 of 10"
+   },
+   "objectives": [
+    "We are learning to identify independent and dependent clauses."
+   ],
+   "success": {
+    "all": [
+     "I can define a clause.",
+     "I can identify an independent clause.",
+     "I can identify a dependent clause."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Clause",
+     "def": "a group of words that contains a subject (noun) and a verb."
+    },
+    {
+     "word": "Independent clause",
+     "def": "a clause that makes sense on its own. It contains a subject (who or what) and a verb (what is happening)."
+    },
+    {
+     "word": "Dependent clause",
+     "def": "a clause that cannot make complete sense on its own. It needs to be combined with an independent clause to form a complete sentence."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews editing sentences for punctuation. The teacher introduces independent and dependent clauses. Students will identify independent and dependent clauses on their own and in sentences."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "a clause is a group of words containing a subject and verb.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Clause**: a group of words that contains a subject (noun) and a verb.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Independent clause**: a clause that makes sense on its own. It contains a subject (who or what) and a verb (what is happening).",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Dependent clause**: a clause that cannot make complete sense on its own. It needs to be combined with an independent clause to form a complete sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Independent and dependent clauses 1’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP1-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify independent and dependent clauses.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a clause.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify an independent clause.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify a dependent clause.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Independent and dependent clauses 1’ slide deck (Supporting resource 1).](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP1-SR1)"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to **Pair-Share** the correctly punctuated sentence in each group."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to or share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on slide 4."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP1-SR1) and **read aloud** the definitions for a clause and independent clause."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example independent clause – ‘The cat jumped onto the fence.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with the definition and examples of a dependent clause on slide 8."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the information/examples about placement of independent and dependant clauses and use of commas in sentences."
+           },
+           {
+            "t": "li",
+            "text": "If a sentence begins with an independent clause, we do not need to add a comma",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "If the dependent clause comes first, then we need to add a comma.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and clauses."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify each clause type by determining whether it makes sense on its own."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on slide 10."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying each clause type by whether it makes complete sense on its own."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the first definition and missing words."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students identify placement of the missing words in the first definition."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show thumbs up or down when the sentence is read with words in alternating positions."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on slide 13."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the next 2 definitions:"
+           },
+           {
+            "t": "li",
+            "text": "An independent clause makes sense on its own. It contains a subject (who or what) and a verb (what is happening).",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A dependent clause does not make sense on its own. It must be joined to an independent clause to make a complete sentence.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the example clauses and information."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the sentence that matches each statement:"
+           },
+           {
+            "t": "li",
+            "text": "We will let the cat in before we go to bed.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Before we go to bed, we will let the cat in.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write each sentence on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on slide 14."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on slide 15."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show each sentence with clauses identified on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify independent clauses?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify dependent clauses?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on slide 18."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a clause?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘Even though it is late, we can stay up to watch the movie.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the words ‘independent’ and ‘dependent’ in the order the clauses appear in the sentence (dependent, independent)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use the ‘[Pre-assessment: Increasing variety in sentence writing 2’ (Key resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR1) to identify skill gaps and measure learning growth throughout the sequence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP01",
+   "folder": "LP01_Independent_dependent_clauses_1",
+   "resources": [
+    {
+     "file": "Resource1_Independent_dependent_clauses1_E_SGL_S4A_LP01.pptx",
+     "title": "Resource 1: Independent dependent clauses1 E SGL S4A LP01",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Independent and dependent clauses",
+     "Identify each clause type:",
+     "dependent",
+     "independent",
+     "dependent",
+     "Underline the independent clause and circle the dependent clause:"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "of": 10,
+   "title": "Independent and dependent clauses 2",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 2 of 10"
+   },
+   "objectives": [
+    "We are learning to write sentences with independent and dependent clauses."
+   ],
+   "success": {
+    "all": [
+     "I can define independent and dependent clauses.",
+     "I can write sentences with independent and dependent clauses.",
+     "I can expand a sentence to add an independent or dependent clause."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Clause",
+     "def": "a group of words that contains a subject (noun) and a verb."
+    },
+    {
+     "word": "Independent clause",
+     "def": "a clause that makes sense on its own. It contains a subject (who or what) and a verb (what is happening)."
+    },
+    {
+     "word": "Dependent clause",
+     "def": "a clause that cannot make complete sense on its own. It needs to be combined with an independent clause to form a complete sentence."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews independent and dependent clauses. The teacher introduces writing sentences with independent and dependent clauses. Students will write sentences with both clause types and will expand sentences to include a missing clause type."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "a clause is a group of words containing a subject and verb",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "independent and dependent clauses.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Clause**: a group of words that contains a subject (noun) and a verb.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Independent clause**: a clause that makes sense on its own. It contains a subject (who or what) and a verb (what is happening).",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Dependent clause**: a clause that cannot make complete sense on its own. It needs to be combined with an independent clause to form a complete sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Independent and dependent clauses 2’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP2-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to write sentences with independent and dependent clauses.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define independent and dependent clauses.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with independent and dependent clauses.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can expand a sentence to add an independent or dependent clause.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Independent and dependent clauses 2’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP2-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to identify and clause type and expand each sentence with the second clause type."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers and example sentences on slide 4."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP2-SR1) and **review** the definitions for a clause and independent clause. **Read aloud** the definitions."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example independent clause – ‘The storm raged through the city.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with the definition and examples of a dependent clause on slide 8."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the clauses and instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing the 2 sentences on the whiteboard, **thinking aloud** to include a comma when the dependent clause comes first:"
+           },
+           {
+            "t": "li",
+            "text": "It has been getting dark early since winter started.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Since winter started, it has been getting dark early.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instructions and clauses."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify each clause type then complete each sentence by adding the alternative clause, for example:"
+           },
+           {
+            "t": "li",
+            "text": "We can buy a new couch if our house sells. (independent, dependent)",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "If my car will not start, I will get the train to work. (dependent, independent)",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on slide 10."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definitions and missing words."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify placement of missing words to complete the definitions."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the example clauses and information."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** a sentence that matches each statement:"
+           },
+           {
+            "t": "li",
+            "text": "I can see clearly after getting new glasses.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "After getting new glasses, I can see clearly.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write each sentence on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on slide 13."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instructions and clauses."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify each clause type then complete each sentence on their whiteboards by adding the alternative clause, for example:"
+           },
+           {
+            "t": "li",
+            "text": "We watched the sun rise before having breakfast outside.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "If I have time, I will meet you for a coffee tomorrow.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on slide 14."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with independent and dependent clauses?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to expand a sentence to add an independent or dependent clause?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is an independent clause?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with ‘What is a dependent clause?’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘Even though I am tired, _______________.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the clause type, then use the alternative clause type to complete the sentence, for example – ‘Even though I am tired, I would like to watch the movie.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 16.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP02",
+   "folder": "LP02_Independent_dependent_clauses_2",
+   "resources": [
+    {
+     "file": "Resource1_Independent_dependent_clauses2_E_SGL_S4A_LP02.pptx",
+     "title": "Resource 1: Independent dependent clauses2 E SGL S4A LP02",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Writing independent and dependent clauses",
+     "Write a sentence with the independent clause first. Swap the order in the second sentence:",
+     "The roads were slippery due to the heavy rain.",
+     "Due to the heavy rain, the roads were slippery.",
+     "Expand each sentence to add the second clause type:",
+     "before he buys a new one",
+     "the town is deserted",
+     "I am ready for bed"
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "of": 10,
+   "title": "Subordinating conjunctions ‘before’ and ‘after’",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 3 of 10"
+   },
+   "objectives": [
+    "We are learning to use subordinating conjunctions ‘before’ and ‘after’ in sentences."
+   ],
+   "success": {
+    "all": [
+     "I can define a subordinating conjunction of time.",
+     "I can identify independent and dependent clauses in sentences with ‘before’ and ‘after’.",
+     "I can write sentences with subordinating conjunctions ‘before’ and ‘after’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Subordinating conjunction of time",
+     "def": "subordinating conjunctions such as ‘after’, ‘before’, ‘since’, ‘while’ and ‘when’ are used to indicate time relationships between independent and dependent clauses."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews independent and dependent clauses. The teacher introduces subordinating conjunctions of time, ‘before’ and ‘after’. Students will identify independent and dependent clauses with ‘before’ and ‘after’ and will write sentences containing the subordinating conjunctions."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "a clause is a group of words containing a subject and verb",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "independent and dependent clauses.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Subordinating conjunction of time:** subordinating conjunctions such as ‘after’, ‘before’, ‘since’, ‘while’ and ‘when’ are used to indicate time relationships between independent and dependent clauses.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Subordinating conjunctions ‘before’ and ‘after’ (time)’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP3-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use subordinating conjunctions ‘before’ and ‘after’ in sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a subordinating conjunction of time.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify independent and dependent clauses in sentences with ‘before’ and ‘after’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with subordinating conjunctions ‘before’ and ‘after’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Subordinating conjunctions ‘before’ and ‘after’ (time)’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP3-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to identify each clause type and expand each sentence with the second clause type."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers and example sentences on slide 4."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP3-SR1) and **read aloud** the definition of a subordinating conjunction of time."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentence – ‘Before we ate, we washed our hands.’"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that this sentence has the dependent clause with the subordinating conjunction at the start."
+           },
+           {
+            "t": "p",
+            "text": "**List** the order of events in the sentence – first we washed our hands and then we ate. The clause ‘Before we ate,’ signals that another action came before this."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the order of events on slide 7."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that in the sentence, the independent clause comes first."
+           },
+           {
+            "t": "p",
+            "text": "**Model** underlining the independent clause and circling the dependent one."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to answer the question ‘Which action came first? (Answer: ‘We put our helmets on.’)"
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide and **click** again to explain the relationship ‘before’ shows between clauses – ‘Before’ signals the action or event that happens before a second action or event.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for the subordinating conjunction ‘after’ on slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Underline** the independent clause and **circle** the dependent clause."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and order of events."
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing 2 sentences as instructed:"
+           },
+           {
+            "t": "li",
+            "text": "It rained for a week before there was lots of mud.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "After it rained for a week, there was lots of mud.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on slide 10."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definition of a subordinating conjunction of time:"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the sentence with example conjunction ‘after’ – ‘The temperature dropped after the sun went down.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the order of events in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the independent and dependent clause, plus the event that came first in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on slide 13."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with slide 14 for the subordinating conjunction ‘after’."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and order of events."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentences as instructed on the slide:"
+           },
+           {
+            "t": "li",
+            "text": "I bit on a carrot before my tooth fell out.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "After I bit on a carrot, my tooth fell out.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the independent and dependent clause in sentences with ‘before’ or ‘after’?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with subordinating conjunctions ‘before’ and ‘after’?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers and example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a subordinating conjunction of time?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** 2 events on the whiteboard, for example:"
+           },
+           {
+            "t": "li",
+            "text": "It started to rain.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "My socks got wet.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write a sentence, using either ‘before’ or ‘after’ to explain the order of events, for example, ‘After it started to rain, my socks got wet.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP03",
+   "folder": "LP03_Subord_conjunction_before_after",
+   "resources": [
+    {
+     "file": "Resource1_Subordinating_conjunction_before_after_E_SGL_S4A_LP03.pptx",
+     "title": "Resource 1: Subordinating conjunction before after E SGL S4A LP03",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Subordinating conjunctions ‘before’ and ‘after’",
+     "Underline the independent clause and circle the dependent one:",
+     "Before the tide came in, we walked across the rocks.",
+     "before",
+     "We walked across the rocks.",
+     "The tide came in.",
+     "Write sentences to explain the time relationships between events.",
+     "Jake skidded in the mud before he fell off his bike."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "of": 10,
+   "title": "Subordinating conjunctions ‘since’ and ‘as’",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 4 of 10"
+   },
+   "objectives": [
+    "We are learning to use subordinating conjunctions ‘since’ and ‘as’ in sentences."
+   ],
+   "success": {
+    "all": [
+     "I can define a subordinating conjunction of cause.",
+     "I can identify independent and dependent clauses in sentences with ‘since’ and ‘as’.",
+     "I can write sentences with subordinating conjunctions ‘since’ and ‘as’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Subordinating conjunction of cause",
+     "def": "subordinating conjunctions can be used to show a cause and effect relationship between independent and dependent clauses, and include ‘because’, ‘since’, ‘as’, ‘so that’ and ‘though’."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews subordinating conjunctions, ‘before’ and ‘after’. The teacher introduces subordinating conjunctions of cause, ‘since’ and ‘as’. Students will identify independent and dependent clauses with ‘since’ and ‘as’ and will write sentences containing the subordinating conjunctions."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "a clause is a group of words containing a subject and verb",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "independent and dependent clauses.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Subordinating conjunction of cause**: subordinating conjunctions can be used to show a cause and effect relationship between independent and dependent clauses, and include ‘because’, ‘since’, ‘as’, ‘so that’ and ‘though’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Subordinating conjunctions ‘since’ and ‘as’ (cause)’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP4-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use subordinating conjunctions ‘since’ and ‘as’ in sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a subordinating conjunction of cause.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify independent and dependent clauses in sentences with ‘since’ and ‘as’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with subordinating conjunctions ‘since’ and ‘as’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Subordinating conjunctions ‘since’ and ‘as’ (cause)’ (Supporting resource 1).](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP4-SR1)"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to **Pair-Share** the subordinating conjunctions and the category each one belongs to in the 2 sentences below."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write a sentence with a subordinating conjunction of time (‘before’ or ‘after’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards or share with the group as directed."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on slide 4."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP4-SR1) and **read aloud** the definition of a subordinating conjunction of cause."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentence – ‘Since it is Friday, we can get take-away tonight.’"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that this sentence has the dependent clause with the subordinating conjunction at the start."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** the cause and the effect in the sentence – Today being Friday is the cause, and the effect is that we can get take-away for dinner."
+           },
+           {
+            "t": "p",
+            "text": "**Display** cause and effect on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the instruction and sentence to demonstrate the conjunction ‘since’."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that in this sentence, the independent clause comes first."
+           },
+           {
+            "t": "p",
+            "text": "**Model** underlining the independent clause and circling the dependent one."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to answer the questions:"
+           },
+           {
+            "t": "li",
+            "text": "What is the cause? (We moved into the street.)",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "What is the effect? (We have got to know many neighbours.)",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on slide 8."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for the subordinating conjunction ‘as’ on slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and cause and effect."
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing 2 sentences as instructed:"
+           },
+           {
+            "t": "li",
+            "text": "I am very tired since I couldn’t sleep last night.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "As I couldn’t sleep last night, I am very tired.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on slide 10."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read** the definition of a subordinating conjunction of cause:"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the sentence with example conjunction ‘as’ – ‘As the nights are getting brighter, we can walk the dogs after work.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the cause and effect in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the independent and dependent clause, plus the cause and effect in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with slide 14 for the subordinating conjunction ‘as’, this time asking students to follow the instructions and write the sentence on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share cause and effect responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and cause and effect."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the first sentence as instructed on the slide (independent clause first, using conjunction ‘since’) – ‘I bake my own bread since I prefer the taste.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the second sentence on their whiteboards, as instructed on the slide (dependent clause first, using conjunction ‘as’) – ‘As I prefer the taste, I bake my own bread.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the independent and dependent clause in sentences with ‘since’ or ‘as’?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with subordinating conjunctions ‘since’ and ‘as’?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a subordinating conjunction of cause?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** 2 events on the whiteboard, for example:"
+           },
+           {
+            "t": "li",
+            "text": "I dropped my cup.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Tea went everywhere!",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write a sentence, using either ‘since’ or ‘as’ to explain the cause-and-effect, for example – ‘Tea went everywhere as I dropped my cup!’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP04",
+   "folder": "LP04_Subord_conjunction_since_as_cause",
+   "resources": [
+    {
+     "file": "Resource1_Subordinating_conjunctions_since_as_E_SGL_S4A_LP04.pptx",
+     "title": "Resource 1: Subordinating conjunctions since as E SGL S4A LP04",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Subordinating conjunctions ‘since’ and ‘as’",
+     "Underline the independent clause and circle the dependent one:",
+     "As I am in a hurry, I will call you later.",
+     "as",
+     "I am in a hurry.",
+     "I will call you later.",
+     "Write sentences to explain the cause-and-effect relationships between events:",
+     "I had to walk home since the bus broke down."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "of": 10,
+   "title": "Subordinating conjunctions ‘if’ and ‘unless’",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 5 of 10"
+   },
+   "objectives": [
+    "We are learning to use subordinating conjunctions ‘if’ and ‘unless’ in sentences."
+   ],
+   "success": {
+    "all": [
+     "I can define a subordinating conjunction of condition.",
+     "I can identify independent and dependent clauses in sentences with ‘if’ and ‘unless’.",
+     "I can write sentences with subordinating conjunctions ‘if’ and ‘unless’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Subordinating conjunction of condition",
+     "def": "conditional subordinating conjunctions are used to express conditions under which something may or may not happen, and include ‘if’, ‘unless’ or ‘provided that’."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including use of subordinating conjunctions of time and cause. The teacher introduces subordinating conjunctions of condition, ‘if’ and ‘unless’. Students will identify independent and dependent clauses with ‘if’ and ‘unless’ and will write sentences containing the subordinating conjunctions."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "a clause is a group of words containing a subject and verb",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "independent and dependent clauses",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "subordinating conjunctions of time and cause.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Subordinating conjunction of condition**: conditional subordinating conjunctions are used to express conditions under which something may or may not happen, and include ‘if’, ‘unless’ or ‘provided that’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Subordinating conjunctions ‘if’ and ‘unless’ (condition)’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP5-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use subordinating conjunctions ‘if’ and ‘unless’ in sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a subordinating conjunction of condition.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify independent and dependent clauses in sentences with ‘if’ and ‘unless’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with subordinating conjunctions ‘if’ and ‘unless’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Subordinating conjunctions ‘if’ and ‘unless’ (condition)’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP5-SR1)"
+           },
+           {
+            "t": "p",
+            "text": "**Review** sentences with independent and dependent clauses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Review** the subordinating conjunction ‘since’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Introduce** and **explain** the learning objective and success criteria to students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP5-SR1) and **read aloud** the definition of a subordinating conjunction of condition."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentence – ‘Unless it stops raining, soccer training will be cancelled.’"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that this sentence has the dependent clause with the subordinating conjunction at the start."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** the event that could happen, plus the event it is dependent on in the sentence – Soccer training could be cancelled, and the dependent factor is whether it stops raining or not."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the conditions on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that in this sentence, the independent clause comes first."
+           },
+           {
+            "t": "p",
+            "text": "**Model** underlining the independent clause and circling the dependent one."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to answer the questions – ‘What could happen? (We could buy some lollies). What is it dependent on? (Having money left over)."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for the subordinating conjunction ‘unless’ on slide 10."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction and conditional statements."
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing 2 sentences as instructed:"
+           },
+           {
+            "t": "li",
+            "text": "I will see the stars tonight if the sky clears.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Unless the sky clears, I will not see the stars tonight.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** the definition of a subordinating conjunction of condition."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the sentence with example conjunction ‘if’ – ‘If we hurry, we could still catch the bus.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** what could happen and what it would be dependent on."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the independent and dependent clause, plus the conditions for the event to occur."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with slide 15 for the subordinating conjunction ‘unless’, this time asking students to follow the instructions and write the sentence on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share question responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instructions and conditional sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the first sentence as instructed on the slide (independent clause first, using conjunction ‘if’) – ‘I will get my new clothes if the parcel arrives today.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the second sentence on their whiteboards, as instructed on the slide (dependent clause first, using conjunction ‘unless’) – ‘Unless the parcel arrives today, I will not get my new clothes.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the independent and dependent clause in sentences with ‘if’ or ‘unless’?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with subordinating conjunctions ‘if’ and ‘unless’?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a subordinating conjunction of condition?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** 3 statements on the whiteboard, for example:"
+           },
+           {
+            "t": "li",
+            "text": "I will learn to play the piano.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I will not learn to play the piano.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I get lessons.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write a sentence, using either ‘if’ or ‘unless’ to explain the conditional relationships between selected statements, for example:"
+           },
+           {
+            "t": "li",
+            "text": "If I get lessons, I will learn to play the piano.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Unless I get lessons, I will not learn to play the piano.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP05",
+   "folder": "LP05_Subord_conjunctions_if_unless",
+   "resources": [
+    {
+     "file": "Resource1_Subordinating_conjunctions_if_unless_E_SGL_S4A_LP05.pptx",
+     "title": "Resource 1: Subordinating conjunctions if unless E SGL S4A LP05",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Subordinating conjunctions ‘if’ and ‘unless’",
+     "Underline the independent clause and circle the dependent one:",
+     "If I miss your call, I will call you later.",
+     "if",
+     "I will call you later.",
+     "I miss your call.",
+     "Write sentences to explain the conditional relationship between events.",
+     "My flowers will not die if I water them."
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "of": 10,
+   "title": "Present tense",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 6 of 10"
+   },
+   "objectives": [
+    "We are learning to identify words that signal present tense."
+   ],
+   "success": {
+    "all": [
+     "I can define past tense.",
+     "I can identify words that signal present tense in sentences.",
+     "I can write sentences with words that signal present tense."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Present tense",
+     "def": "describes actions or states that are currently happening or are generally true."
+    }
+   ],
+   "codes": [
+    "VC2E3LA08"
+   ],
+   "contentDescriptions": [
+    "Understand that verbs are anchored in time through tense (VC2E3LA08)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including identifying verbs in sentences. The teacher introduces writing in the present tense. Students will identify words that signal present tense in sentences and will write sentences in the present tense."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that verbs are anchored in time through tense (VC2E3LA08)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "writing to sentence level",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "verbs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Present tense**: describes actions or states that are currently happening or are generally true.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Present tense’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP6-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify words that signal present tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define past tense.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify words that signal present tense in sentences.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with words that signal present tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Present tense’ slide deck (Supporting resource 1).](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP6-SR1)"
+           },
+           {
+            "t": "p",
+            "text": "**Review** verbs in sentences by asking the students to write the verb from each sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP6-SR1) and **read aloud** the definition of present tense."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that both sentences tell something that happens in the present."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** information and examples to show present tense."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the words ‘am charging’ as the present tense words that tells us the action of charging the car are happening now."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the words underlined on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying ‘exercises’ as the present tense word to complete the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the word circled and add it to the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **think aloud** to choose the correct present tense words to match the given subject ‘they’, for example – ‘They are cooking dinner for the family.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** the definition of present tense."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example sentences and **ask** the students to identify the missing words (‘now’ and ‘regularly’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses and explain reasoning."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answer on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the missing present tense words to complete each sentence following the first example each time."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the word in the sentence that signifies present tense (meditates)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the underlined word on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the words circled and again to add them to the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instruction, words and sentence"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 19 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to match words that signal present tense?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences using present tense?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What does present tense mean?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example, ‘I _______ a picture’ (happening now). Add the words: ‘draw’, ‘are drawing’, ‘am drawing’."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to add the correct words to show present tense in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 19.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP06",
+   "folder": "LP06_Present_tense",
+   "resources": [
+    {
+     "file": "Resource1_Present_tense_E_SGL_S4A_LP06.pptx",
+     "title": "Resource 1: Present tense E SGL S4A LP06",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Present tense",
+     "Match each subject with the correct present tense word/s.",
+     "we you I he they she",
+     "_______ run _______ runs _______ runs _______ run",
+     "_________ run _______ run",
+     "you",
+     "she",
+     "I"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "of": 10,
+   "title": "Past tense",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 7 of 10"
+   },
+   "objectives": [
+    "We are learning to identify words that signal past tense."
+   ],
+   "success": {
+    "all": [
+     "I can define past tense.",
+     "I can identify words that signal past tense in sentences.",
+     "I can write sentences with words that signal past tense."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Past tense",
+     "def": "describes actions or states that occurred in the past and are now completed."
+    }
+   ],
+   "codes": [
+    "VC2E3LA08"
+   ],
+   "contentDescriptions": [
+    "Understand that verbs are anchored in time through tense (VC2E3LA08)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including writing in the present tense. The teacher introduces writing in the past tense. Students will identify words that signal past tense in sentences and will write sentences using past tense."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that verbs are anchored in time through tense (VC2E3LA08)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "writing to sentence level",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "writing in the present tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Past tense**: describes actions or states that occurred in the past and are now completed.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Past tense’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP7-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify words that signal past tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define past tense.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify words that signal past tense in sentences.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with words that signal past tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Past tense’ (Supporting resource 1).](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP7-SR1) Review ‘happening now’ and ‘happens regularly’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and e**xplain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP7-SR1) and **read aloud** the definition of past tense."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences:"
+           },
+           {
+            "t": "li",
+            "text": "I am playing the piano.’ (happening now)",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I played the piano. (happened in the past)",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that many past tense verbs end in –ed, such as, walked, jumped, waited and sighed."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** information and examples about irregular past tense words."
+           },
+           {
+            "t": "p",
+            "text": "**Display** each example sentence and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** the word in each sentence that signals past tense."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the word ‘raced’ as the past tense word that tells us the action of racing has already occurred."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the word underlined on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying ‘walked’ as the past tense word to complete the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the word circled and add it to the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** using the irregular past tense word ‘met’ in a sentence, for example – ‘The three friends met for a walk.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** **aloud** the definition of past tense and the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show thumbs up or thumbs down to identify the missing past tense word:"
+           },
+           {
+            "t": "p",
+            "text": "I play the piano? I will play the piano? I played the piano?"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by monitoring correct responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answer on the slide and **read aloud** the other past tense words."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the missing past tense words (went, sang, shook)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the word in the sentence that signifies past tense (talked)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the underlined word on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the circled word and add it to the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and read aloud."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use the past tense word to write a sentence, for example – ‘I rode my bike to work.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 19 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the past tense word to match each verb?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences using past tense?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What does past tense mean?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example ‘I _______ some butter.’ Add 3 words: make, making, made."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to add the word that shows past tense to their sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 19.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP07",
+   "folder": "LP07_Past_tense",
+   "resources": [
+    {
+     "file": "Resource1_Past_tense_E_SGL_S4A_LP07.pptx",
+     "title": "Resource 1: Past tense E SGL S4A LP07",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Past tense",
+     "Match each word with its past tense word.",
+     "watched ran thanked thought wrote printed wore",
+     "think ________ run _______ write _______ print ________",
+     "watch _________ wear ______ thank ________",
+     "printed",
+     "ran",
+     "thought"
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "of": 10,
+   "title": "Present and past tense",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 8 of 10"
+   },
+   "objectives": [
+    "We are learning to convert present and past tense."
+   ],
+   "success": {
+    "all": [
+     "I can identify words that signal present or past tense in sentences.",
+     "I can convert present to past or future tense.",
+     "I can convert past to present or future tense."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Present tense",
+     "def": "describes actions or states that are currently happening or are generally true."
+    },
+    {
+     "word": "Past tense",
+     "def": "describes actions or states that occurred in the past and are now completed."
+    }
+   ],
+   "codes": [
+    "VC2E3LA08"
+   ],
+   "contentDescriptions": [
+    "Understand that verbs are anchored in time through tense (VC2E3LA08)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including present and past tense. The teacher introduces converting present and past tense. Students will identify words that signal present or past tense in sentences and will convert sentences to the opposite tense."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that verbs are anchored in time through tense (VC2E3LA08)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this lesson, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "writing to sentence level",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "writing in the present tense",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "writing in the past tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Present tense**: describes actions or states that are currently happening or are generally true.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Past tense**: describes actions or states that occurred in the past and are now completed.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Present and past tense’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP8-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to convert present and past tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify words that signal present or past tense in sentences.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can convert present to past or future tense.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can convert past to present or future tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Present and past tense’ (Supporting resource 1).](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP8-SR1)"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to match each word with its past tense word."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to complete each sentence in the past tense."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their answers on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on slide 4**.**"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP8-SR1) and **read aloud** the definitions."
+           },
+           {
+            "t": "p",
+            "text": "**Display** and example sentence for each definition and **call on** a volunteer to read each one."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the past, present or future tense words in the first sentences and then convert each one to the alternative tense on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that for some of the sentences, more than one answer is correct. For example, the past tense of ‘I am baking cookies.’ could be ‘I baked cookies.’ or ‘I was baking cookies.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the demonstration with slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10. **Think aloud** to write a present tense sentence and then convert it to past tense."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definitions of present and past tense."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the missing words in order on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13. **Think aloud** to identify the tense in the example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show with their fingers the correct past tense sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14. **Ask** students to identify the word showing present or past tense, then convert the sentence to the opposite tense."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15. **Ask** students to write a sentence in the present tense, then convert to past tense."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify present and past tense words in sentences?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to convert present and past tense sentences?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example, ‘I went to the museum.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the current tense, then convert the sentence to the opposite tense, for example:"
+           },
+           {
+            "t": "li",
+            "text": "I am at the museum.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I will go to the museum.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP08",
+   "folder": "LP08_Present_past_tense",
+   "resources": [
+    {
+     "file": "Resource1_Present_past_tense_E_SGL_S4A_LP08.pptx",
+     "title": "Resource 1: Present past tense E SGL S4A LP08",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Present and past tense",
+     "Convert each word to the opposite tense (present or past).",
+     "run ________ climb _______ grunted _______ smell _______",
+     "waited _________ found ______ asked ________",
+     "smelled",
+     "grunt",
+     "ran",
+     "climbed"
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "of": 10,
+   "title": "Future tense",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 9 of 10"
+   },
+   "objectives": [
+    "We are learning to identify words that signal future tense."
+   ],
+   "success": {
+    "all": [
+     "I can define future tense.",
+     "I can identify words that signal future tense in sentences.",
+     "I can write sentences with words that signal future tense."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Future tense",
+     "def": "describes actions or states that will occur in the future or are expected to happen."
+    }
+   ],
+   "codes": [
+    "VC2E3LA08"
+   ],
+   "contentDescriptions": [
+    "Understand that verbs are anchored in time through tense (VC2E3LA08)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including present and past tense. The teacher introduces writing in the future tense. Students will identify words that signal future tense in sentences and will write sentences using future tense."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that verbs are anchored in time through tense (VC2E3LA08)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this lesson, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "writing to sentence level",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "writing in the present tense",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "writing in the past tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Future tense**: describes actions or states that will occur in the future or are expected to happen.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker.",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Future tense’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP9-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify words that signal future tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define future tense.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify words that signal future tense in sentences.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with words that signal future tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Future tense’ (Supporting resource 1).](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP9-SR1) **Review** past tense."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5. **Review** converting present and past tense."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP9-SR1) and **read aloud** the definition of future tense."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that when we see the words ‘will’ or ‘shall’ followed by a verb, it signals that an action or state will be happening sometime in the future, or that someone or something shall do something."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the future tense words ‘I will feed’ to signify the action is about to happen."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the underlined words on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** identifying the words ‘will be ready’ as future tense then using them to complete the sentence on the whiteboard – ‘We will be ready to move on the fifteenth.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to use the future tense words ‘shall pay’ in a sentence, for example – ‘I shall pay for our lunch this time.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **choral read** the definition of future tense. **Read aloud** the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the missing future tense words in ‘I _______ the piano.’ (Answer: will play.)"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answer on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instructions and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the words in the sentence that signify future tense (will be going)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the underlined words on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by observing students thumbs up and thumbs down responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the words ‘will mow’ circled and add them to the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction, words and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use the future tense word(s) to write a sentence, for example – ‘We will finish painting this room today.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the correct words that signal future tense?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences using future tense?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and an example sentence on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What does future tense mean?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example, ‘I _______ a cake.’ Add 3 options: made, am making, will make."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to add the word(s) that shows future tense to their sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP09",
+   "folder": "LP09_Future_tense",
+   "resources": [
+    {
+     "file": "Resource1_Future_tense_E_SGL_S4A_LP09.pptx",
+     "title": "Resource 1: Future tense E SGL S4A LP09",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Future tense",
+     "Choose the future tense words to complete each sentence.",
+     "will be will score shall decorate",
+     "shall decorate",
+     "I ______________ the winning goal if I get this!",
+     "will score",
+     "will be",
+     "It __________very loud once the music starts."
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "of": 10,
+   "title": "Past, present and future tense",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 2",
+    "Lesson number": "Lesson 10 of 10"
+   },
+   "objectives": [
+    "We are learning to convert past, present and future tense."
+   ],
+   "success": {
+    "all": [
+     "I can identify words that signal past, present or future tense in sentences.",
+     "I can convert past to present or future tense.",
+     "I can convert present to past or future tense.",
+     "I can convert future to present or past tense."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Past tense",
+     "def": "describes actions or states that occurred in the past and are now completed."
+    },
+    {
+     "word": "Present tense",
+     "def": "describes actions or states that are currently happening or are generally true."
+    },
+    {
+     "word": "Future tense",
+     "def": "describes actions or states that will occur in the future or are expected to happen."
+    }
+   ],
+   "codes": [
+    "VC2E3LA08"
+   ],
+   "contentDescriptions": [
+    "Understand that verbs are anchored in time through tense (VC2E3LA08)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including identifying past, present and future tense words. The teacher introduces converting between past, present and future tense. Students will identify words that signal past, present or future tense in sentences and will convert sentences between the 3 tenses."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that verbs are anchored in time through tense (VC2E3LA08)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this lesson, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "writing in the present tense",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "writing in the past tense",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "writing in the future tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Past tense**: describes actions or states that occurred in the past and are now completed.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Present tense**: describes actions or states that are currently happening or are generally true.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Future tense**: describes actions or states that will occur in the future or are expected to happen.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Past, present and future tense’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP10-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to convert past, present and future tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify words that signal past, present or future tense in sentences.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can convert past to present or future tense.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can convert present to past or future tense.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can convert future to present or past tense.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Past, present and future tense’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP10-SR1). Review future tense."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-LP10-SR1) and **read aloud** the definitions. **Display** an example sentence for each definition and **call on** a volunteer to read each one."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the past, present or future tense words in the first sentences and then convert each one to the alternative tense on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that for some of the sentences, more than one answer is correct. For example, the past tense of ‘I am baking cookies.’ could be ‘I baked cookies.’ or ‘I was baking cookies.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the definitions of past, present and future tense."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the missing words in order on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction,"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the present tense words in the first sentence (are surfing) and then convert the sentence to past tense – ‘They surfed at the beach.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the second sentence on their whiteboards, identify the present tense words by underlining them, then convert the sentence to future tense – ‘We will eat in the dining room.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for future tense on slide 13."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify past, present and future tense words in sentences?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to convert past, present and future tense sentences?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example, ‘I went to the museum.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the current tense, then convert the sentence to the other 2 tenses, for example:"
+           },
+           {
+            "t": "li",
+            "text": "I am at the museum.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I will go to the museum.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use [‘Post-assessment: Increasing variety in sentence writing 2’ (Key resource 2)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR2) after the sequence to measure student learning growth and evaluate progress against the targeted skills.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR3) for students in place of slide 15.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S4A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L02-S04-increasing-variety-in-sentence-writing-2/LP10",
+   "folder": "LP10_Past_present_future_tense",
+   "resources": [
+    {
+     "file": "Resource1_Past_present_future_tense_E_SGL_S4A_LP10.pptx",
+     "title": "Resource 1: Past present future tense E SGL S4A LP10",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Past, present and future tense",
+     "Identify the word/s showing past, present or future tense, then convert to show a different tense.",
+     "past tense",
+     "I ride my scooter to work.",
+     "I rode my scooter to work.",
+     "present tense",
+     "future tense",
+     "We sang at the concert."
+    ]
+   ]
+  }
+ ],
+ "issues": []
+}

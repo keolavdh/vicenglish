@@ -1,0 +1,4918 @@
+{
+ "id": "E-L01-S02-core-skills-in-sentence-writing-2",
+ "kind": "skills",
+ "seq": 2,
+ "title": "Core skills in sentence writing 2",
+ "levels": [
+  "L1"
+ ],
+ "pack": "L01_Seq02_Core_skills_in_sentence_writing_2.zip",
+ "copyright": "© State of Victoria (Department of Education) 2026",
+ "codes": [
+  "VC2E1LA06",
+  "VC2E1LA10"
+ ],
+ "mentorText": null,
+ "overview": {
+  "file": "Literacy_Sequence_overview_E_SGL_S2A.pdf"
+ },
+ "resources": [
+  {
+   "file": "KeyResource1_Pre_assessment_E_SGL_S2A.docx",
+   "title": "Key resource 1: Pre assessment E SGL S2A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource2_Post_assessment_E_SGL_S2A.docx",
+   "title": "Key resource 2: Post assessment E SGL S2A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource4_Key_skills_summary_E_SGL_S2A.docx",
+   "title": "Key resource 4: Key skills summary E SGL S2A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource5_Writing_routine_unscrambling_sentences_E_SGL_S2A.docx",
+   "title": "Key resource 5: Writing routine unscrambling sentences E SGL S2A",
+   "kind": "document"
+  },
+  {
+   "file": "Keyresource3_Independent_practice_workbook_E_SGL_S2A.docx",
+   "title": "Key resource 3: Independent practice workbook E SGL S2A",
+   "kind": "document"
+  },
+  {
+   "file": "Literacy_Sequence_overview_E_SGL_S2A.pdf",
+   "title": "Literacy Sequence overview E SGL S2A",
+   "kind": "overview"
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "of": 9,
+   "title": "Expanding sentences with ‘and’",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 1 of 9"
+   },
+   "objectives": [
+    "We are learning to expand a simple sentence with ‘and’."
+   ],
+   "success": {
+    "all": [
+     "I can expand a simple sentence with ‘and’ orally.",
+     "I can write an expanded sentence with ‘and’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Simple sentence",
+     "def": "a sentence that contains only one idea."
+    },
+    {
+     "word": "Expand",
+     "def": "to make something longer or express in fuller form or detail."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including expanding sentences with adjectives. The teacher introduces expanding sentences with ‘and’ to provide extra information. Students will orally expand sentences using ‘and’ and will write expanded sentences with ‘and’."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a sentence is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Simple sentence:** a sentence that contains only one idea.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Expand:** to make something longer or express in fuller form or detail.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Expanding sentences with ‘and’’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP1-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to expand a simple sentence with ‘and’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can expand a simple sentence with ‘and’ orally.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write an expanded sentence with ‘and’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Expanding sentences with ‘and’’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP1-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to **Pair-Share** the verbs in one sentence. **Ask** students to show thumbs up if the verb type is correct and thumbs down if it is incorrect."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5 and review boundary punctuation. On the whiteboard, add correct boundary punctuation to one sentence."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6. **Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP1-SR1) and **read aloud** the definition of a ‘simple sentence’ and the word ‘expand’."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the sentence – ‘We can expand a simple sentence using “and” to add extra information.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** this by reading the first example sentence – ‘Timothy has a new dog.’ – and confirming this by looking at the picture."
+           },
+           {
+            "t": "p",
+            "text": "**Display** a second picture of a cat and the expanded sentence – ‘Timothy has a new dog and a cat.’"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that by adding the word ‘and’ the sentence can be expanded with extra information."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for the second sentence – ‘Ashanti likes oranges.’ – and expanded version – ‘Ashanti likes oranges and apples.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and read aloud the sentence – ‘Rosie is hungry.’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to determine how the sentence could be expanded using the word ‘and’. In the picture, Rosie is eating with her dad so the expanded sentence might be ‘Rosie is hungry and shares with Dad.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** this procedure for the sentence on slide 11 – ‘The music is loud.’ – which is expanded to ‘The music is loud and very popular.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **think aloud** to compose a simple sentence on the whiteboard, for example, ‘Rita is having lunch.’ Then expand this to make ‘Rita is having lunch and meeting with friends.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentence on the slide and **choral read**."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the definitions of ‘simple sentence’ and the word ‘expand’."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the example simple sentence and expanded sentence example:"
+           },
+           {
+            "t": "li",
+            "text": "The flowers bloomed.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The flowers bloomed in my garden.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **choral read** the explanation – ‘We can expand a simple sentence using “and” to add extra information.’ – and the first example sentence: ‘Ashley runs.’"
+           },
+           {
+            "t": "p",
+            "text": "**Confirm** this sentence against the first picture on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** an expanded sentence, using the second picture as inspiration and incorporating the word ‘and’ to add extra information. For example, ‘Ashley runs and jumps hurdles.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with the second example – ‘I make my own scarves.’ – and an expanded sentence, such as ‘I make my own scarves and jumpers.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the sentence – ’We are dancing.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** an expanded sentence using the word ‘and’, for example – ‘We are dancing and having fun.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the sentence – ‘Sam is having a lazy day.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand the sentence on their whiteboards, using the word ‘and’, for example – ‘Sam is having a lazy day and is still in bed.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and ask the students to **Pair-Share** a possible simple sentence, for example – ‘This gift is for you.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand the sentence on their whiteboards, using the word ‘and’. For example, ‘This gift is for you and is all yours.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example expanded sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and sentences on slide 20."
+           },
+           {
+            "t": "p",
+            "text": "**Circulate** to **check for understanding** and provide corrective feedback as necessary."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by **answering** the questions:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to expand a simple sentence to add an extra piece of information?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to use the word ‘and’ to expand a sentence?",
+            "depth": 0
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What does expanding a simple sentence with the word ‘and’ do?"
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a simple sentence for expansion on the whiteboard, for example – ‘The ducks are swimming and _________.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence on their whiteboards and expand it using the word ‘and’, for example – ‘The ducks are swimming and quacking.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use the [‘Pre-assessment: Core skills in sentence writing 2’ (Key resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR1) to identify skill gaps and measure learning growth throughout the sequence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 20.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers can use the [‘Writing routine explainer: Unscrambling sentences’ (Key resource 5)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR5) to enrich small group learning sessions or as an additional practice support.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP01",
+   "folder": "LP01_Expanding_sentences_with_and",
+   "resources": [
+    {
+     "file": "Resource1_Expanding_sentences_with_and_E_SGL_S2A_LP01.pptx",
+     "title": "Resource 1: Expanding sentences with and E SGL S2A LP01",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Expanding sentences using ‘and’",
+     "On your whiteboard, expand each sentence using ‘and’.",
+     "1. The cake has berries and ___________________ .",
+     "2. The stairs are curved and ___________________ .",
+     "3. The waterfall flows fast and ___________________ ."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "of": 9,
+   "title": "Expanding sentences with ‘because’",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 2 of 9"
+   },
+   "objectives": [
+    "We are learning to expand a simple sentence with ‘because’."
+   ],
+   "success": {
+    "all": [
+     "I can expand a simple sentence with ‘because’ orally.",
+     "I can write an expanded sentence with ‘because’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Simple sentence",
+     "def": "a sentence that contains only one idea."
+    },
+    {
+     "word": "Expand",
+     "def": "to make something longer or express in fuller form or detail."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews previously learned concepts including expanding sentences with ‘and’. The teacher introduces expanding sentences with ‘because’ to provide a reason for something. Students will orally expand sentences using ‘because’ and will write expanded sentences with ‘because’."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a sentence is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Simple sentence:** a sentence that contains only one idea.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Expand:** to make something longer or express in fuller form or detail.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Expanding sentences with ‘because’’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP2-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to expand a simple sentence with ‘because’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can expand a simple sentence with ‘because’ orally.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write an expanded sentence with ‘because’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Expanding sentences with ‘because’’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP2-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write the number 1–4 on their whiteboard, then the word from each sentence that is an adjective."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to **Pair-Share** to expand and give extra information by using the word ‘and’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6. **Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP2-SR1) and **read aloud** the explanation, ‘We expand a simple sentence using “because” to provide a reason for something.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** by **reading aloud** the sentence – ‘Bruno is wet.’ – then **display** the expanded sentence: ‘Bruno is wet because it is raining.’"
+           },
+           {
+            "t": "p",
+            "text": "**Confirm** that the expanded sentence, using the word ‘because’, provides a reason why Bruno is wet."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with the second simple sentence – ‘The shop is closed.’ – and expanded sentence: ‘The shop is closed because it is too early.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and read aloud the sentence – ‘The office is empty.’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to determine how the sentence could be expanded by using the word ‘because’ and giving a reason why the office might be closed, for example – ‘it is after hours’ or ‘the staff are on holiday’."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an expanded sentence on the slide – ‘The office is empty because it is Saturday.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **think aloud** to compose a simple sentence on the whiteboard, for example – ‘The surfer is resting.’ – then expanding to provide a reason, for example, ‘The surfer is resting because there are no waves.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentence on the slide and **choral read**."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the explanation – ‘We can expand a simple sentence using “because” to give a reason for something.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the first example sentence – ‘My fridge is full.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** an expanded sentence, using the word ‘because’ to provide a reason why the fridge is full, for example – ‘My fridge is full because I grow my own vegetables.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example expanded sentence on the slide – ‘My fridge is full because I went shopping.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with the second example – ‘Mum cut my hair.’ and an expanded sentence such as ‘Mum cut my hair because I couldn’t see.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the sentence – ‘The leaves are falling.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write an expanded sentence using the word ‘because’, to provide a reason for the leaves falling. For example, ‘The leaves are falling because it is autumn.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and ask the students to **Pair-Share** a possible simple sentence, for example – ‘The lady is waiting.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand the sentence on their whiteboards, using the word ‘because’ to provide a reason. For example, ‘The lady is waiting because the lift is slow.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example expanded sentence on the slide – ‘The lift is not moving because it is broken.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and sentences on slide 16."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to expand a simple sentence to provide a reason for something?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to use the word ‘because’ to provide a reason?",
+            "depth": 0
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What does expanding a simple sentence with the word ‘because’ do?"
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a simple sentence for expansion on the whiteboard, for example – ‘The car is parked because _________.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence on their whiteboards and expand it using the word ‘because’ to provide a reason, for example – ‘The car is parked because we have arrived.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 16.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP02",
+   "folder": "LP02_Expanding_sentences_with_because",
+   "resources": [
+    {
+     "file": "Resource1_Expanding_sentences_with_because_E_SGL_S2A_LP2.pptx",
+     "title": "Resource 1: Expanding sentences with because E SGL S2A LP2",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Expanding a sentence using ‘because’",
+     "On your whiteboard, expand each sentence using ‘because’.",
+     "1. Tom is relaxing because ___________________ .",
+     "2. I am making a snowman because ________________ .",
+     "3. We cracked the eggs because __________________ ."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "of": 9,
+   "title": "Expanding sentences with ‘but’",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 3 of 9"
+   },
+   "objectives": [
+    "We are learning to expand a simple sentence with ‘but’."
+   ],
+   "success": {
+    "all": [
+     "I can expand a simple sentence with ‘but’ orally.",
+     "I can write an expanded sentence with ‘but’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Simple sentence",
+     "def": "a sentence that contains only one idea."
+    },
+    {
+     "word": "Expand",
+     "def": "to make something longer or express in fuller form or detail."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews adjectives in sentences and expanding sentences with ‘because’. The teacher introduces expanding sentences with ‘but’ to show how 2 ideas are different to each other. Students will orally expand sentences using ‘but’ and will write expanded sentences with ‘but’."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a sentence is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Simple sentence**: a sentence that contains only one idea.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Expand**: to make something longer or express in fuller form or detail.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Expanding sentences with ‘but’’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP3-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to expand a simple sentence with ‘but’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can expand a simple sentence with ‘but’ orally.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write an expanded sentence with ‘but’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Expanding sentences with ‘but’’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP3-SR1). **Review** ‘Adjectives in sentences.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5. **Review** ‘Expanding sentences with because.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP3-SR1) and **read aloud** the explanation – ‘We can expand a simple sentence using “but” to show how two ideas are different from each other.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** by **reading aloud** the sentence – ‘These houses look new.’ – then **display** the expanded sentence: ‘These houses look new but are very old.’"
+           },
+           {
+            "t": "p",
+            "text": "**Confirm** that the expanded sentence, using the word ‘but’, presents 2 different ideas – the houses look new, but are old."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with the second simple sentence – ‘The trees are tall.’ – and expanded sentence: ‘The trees are tall but are still young.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and read aloud the sentence – ‘The canal is quiet.’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to determine how the sentence could be expanded by using the word ‘but’ to present a different idea, for example – ‘but won’t be for long.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** another expanded sentence on the slide – ‘The canal is quiet but will get busy later.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **think aloud** to compose a simple sentence on the whiteboard, for example – ‘The students are working.’ – then expanding to present a different idea, for example, ‘The students are working but it is noisy.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** another expanded sentence on the slide and **read aloud** – ‘The students are working but it is their day off.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the explanation – ‘We can expand a simple sentence using “but” to show how two ideas are different from each other.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the first example sentence – ‘My painting is finished."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** an expanded sentence, using the word ‘but’ to provide a different idea about the painting, for example – ‘My painting is finished but still wet.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** a different expanded sentence on the slide – ‘My painting is finished but I am not happy with it.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with the second example – ‘I scored a goal.’ – and an expanded sentence, such as, ‘I scored a goal but after the match finished!’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the sentence – ‘The flowers look pretty.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write an expanded sentence using the word ‘but’, to provide a different idea about the flowers, for example, ‘The flowers look pretty but some are weeds.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** another possible simple sentence, for example – ‘My bag is packed.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand the sentence on their whiteboards, using the word ‘but’ to provide a different idea, for example, ‘My bag is packed but too heavy!’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and sentences on slide 15."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and **provide** corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to expand a simple sentence to provide a different idea?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to use the word ‘but’ to present a different idea?",
+            "depth": 0
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What does expanding a simple sentence with the word ‘but’ do?"
+           },
+           {
+            "t": "p",
+            "text": "**Call on** each student to share."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a simple sentence for expansion on the whiteboard, for example, ‘Our cat has gone missing.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence on their whiteboards and expand it using the word ‘but’ to present a different idea about the cat, for example – ‘Our cat has gone missing but often does that.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 15.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP03",
+   "folder": "LP03_Expanding_sentences_with_but",
+   "resources": [
+    {
+     "file": "Resource01_Expanding_sentences_with_but_E_SGL_S2A_LP03.pptx",
+     "title": "Resource 0:1 Expanding sentences with but E SGL S2A LP03",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Expanding a sentence using ‘but’",
+     "On your whiteboard, expand each sentence using ‘but’.",
+     "1. A train has arrived but _____________________ .",
+     "2. The sun is shining but ____________________ .",
+     "3. It’s nice without shoes but __________________ ."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "of": 9,
+   "title": "Sentence types – questions",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 4 of 9"
+   },
+   "objectives": [
+    "We are learning to identify and write question sentences."
+   ],
+   "success": {
+    "all": [
+     "I can identify the word that is asking a question.",
+     "I can identify the question mark.",
+     "I can write a question sentence."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Question",
+     "def": "a sentence asked to find out more information."
+    },
+    {
+     "word": "Question mark",
+     "def": "a punctuation mark that looks like this: ? We use it at the end of a sentence to show that someone is asking a question."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences with adjectives and the word ‘but’. The teacher introduces sentences that are questions and presents important features of a question. Students will identify words that ask questions, and question marks. They will write sentences that are questions."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a question is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Question**: a sentence asked to find out more information.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Question mark**: a punctuation mark that looks like this: ? We use it at the end of a sentence to show that someone is asking a question.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Sentence types – questions’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP4-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson."
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify and write question sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the word that is asking a question.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify the question mark.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a question sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Sentence types – questions’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP4-SR1). **Review** ‘Expanding sentences with adjectives.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one sentence to write on their whiteboard and expand by adding 2 adjectives to describe the noun."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5. **Review** ‘Expanding sentences with but.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to **Pair-Share** to expand one sentence and present a different idea by using the word ‘but’."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP4-SR1) and **read aloud** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "A question is a sentence asked to find out more information.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A question mark is a punctuation mark that looks like this: ? We use it at the end of a sentence to show that someone is asking a question.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the statement: ‘A question begins with a question word and ends with a question mark.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example sentences:"
+           },
+           {
+            "t": "li",
+            "text": "Can you ride a bike?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "What can I get for you?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the question words – ‘can’ and ‘what’ – plus the question mark at the end of each question."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that each question word asks the question – ‘can’ (can you do something) and ‘what’ (what type of thing) – and the question mark replaces a full stop at the end of the sentence to show that a question is being asked."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and example question – ‘Where can I park my bike?’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the question word (‘where’ – meaning ‘in what place’) and question mark."
+           },
+           {
+            "t": "p",
+            "text": "**Display** these on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and read aloud the instruction – ‘Write a question sentence.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** writing a question to match the picture of painted eggs, for example – ‘Did you paint the eggs?"
+           },
+           {
+            "t": "p",
+            "text": "**Think** **aloud** to identify the question word (did) and question mark, then **display** on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the statement – ‘A question begins with a _________ and ends with a _____________.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the missing words in the sentence – ‘question word’ and ‘question mark’."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the questions:"
+           },
+           {
+            "t": "li",
+            "text": "Are the dishes clean?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Which movie are we seeing?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the question word and identify the question mark in each question."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentence – ‘Would you like some more coffee?’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** question word and question mark on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write a question on their whiteboards to match the picture, for example – ‘Has the rain started yet?’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to circle their question word and underline their question mark."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example question on the slide – ‘When is the storm coming?’  – then highlight the question word and question mark."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and question starters on slide 17."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and **provide** corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write a question with appropriate question word at the start?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to end their question with a question mark?",
+            "depth": 0
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students, ‘What is a question?’"
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a simple question starter on the whiteboard, for example – ‘Are we __________’."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to complete the question on their whiteboards, for example – ‘Are we there yet?’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP04",
+   "folder": "LP04_Sentence_types_questions",
+   "resources": [
+    {
+     "file": "Resource01_Sentence_types_questions_E_SGL_S2A_LP04.pptx",
+     "title": "Resource 0:1 Sentence types questions E SGL S2A LP04",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Sentence types – questions",
+     "On your whiteboard, write a question to match each picture.",
+     "1. How many __________________________",
+     "2. Where_____________________________",
+     "3. ___________________________________"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "of": 9,
+   "title": "Sentence types – statements",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 5 of 9"
+   },
+   "objectives": [
+    "We are learning to identify and write statement sentences."
+   ],
+   "success": {
+    "all": [
+     "I can identify the word that makes a statement.",
+     "I can identify the full stop.",
+     "I can write a statement sentence."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Statement",
+     "def": "a type of sentence that tells us something. It gives information or shares an idea."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews sentence type boundary punctuation and question sentences. The teacher introduces sentences that are statements and presents important features of a statement. Students will identify words that make statements, and full stops. They will write sentences that are statements."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "sentence boundary punctuation",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "sentence types – questions.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Statement:** a type of sentence that tells us something. It gives information or shares an idea.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Sentence types – statements’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP5-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify and write statement sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the word that makes a statement.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify the full stop.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a statement sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 [‘Sentence types – statements’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP5-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one sentence to write on their whiteboard and add correct boundary punctuation."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5 and read aloud the instructions."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP5-SR1) and read aloud the definition: ‘A statement is a type of sentence that tells us something. It gives information or shares an idea.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example statement: ‘I am going on holiday next week.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the statement: ‘A statement contains a word that makes a statement and has a full stop at the end.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example sentences:"
+           },
+           {
+            "t": "li",
+            "text": "Cats have four legs.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "We play with our toys.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the statement words – ’have’ and ‘play’ – plus the full stop at the end of each statement."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that each statement word tells us information about what someone or something is, has or does:"
+           },
+           {
+            "t": "li",
+            "text": "Cats have four legs.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "We play with our toys.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and example statement – ‘The cows are in the paddock.’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the statement word (‘are’) and full stop in the statement."
+           },
+           {
+            "t": "p",
+            "text": "**Display** these on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and read aloud the instruction – ‘Write a statement sentence.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** writing a statement to match the picture of a key, for example – ‘This is the key to my new house.’"
+           },
+           {
+            "t": "p",
+            "text": "**Think** **aloud** to identify the statement word (is) and the full stop, then **display** on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** the statement – ‘A statement contains a word that makes a statement and has a full stop at the end.’"
+           },
+           {
+            "t": "p",
+            "text": "**Remind** the students that the statement word tells us information about what someone or something is, has or does."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the sentences on the slide:"
+           },
+           {
+            "t": "li",
+            "text": "Formula 1 cars are fast.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Cats have claws.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the statement words (‘are’, ‘have’) and full stop in each statement."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentence – ‘We celebrate New Year’s Eve.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the statement word (‘celebrate’) and full stop in the statement."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the statement word and full stop on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence, then underline the statement word and full stop."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the statement on the slide – ‘The glass is full.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write a statement of their own to match the picture of a student writing."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to underline the statement word and full stop in their statement."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example statement on the slide – ‘I am doing homework.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and statement starters on slide 18."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and **provide** corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write a statement with appropriate statement word to tell us information?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to end their statement with a full stop?",
+            "depth": 0
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students, ‘What is a statement?’"
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a simple statement starter on the whiteboard, for example – ‘We are __________’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to complete the statement on their whiteboards, for example – ‘We are in class.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check** for understanding by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP05",
+   "folder": "LP05_Sentence_types_statements",
+   "resources": [
+    {
+     "file": "Resource01_Sentence_types_statements_E_SGL_S2A_LP05.pptx",
+     "title": "Resource 0:1 Sentence types statements E SGL S2A LP05",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Sentence types: statements",
+     "On your whiteboard, write a statement to match each picture.",
+     "1. The horses __________________________",
+     "2. I have _____________________________",
+     "3. ___________________________________"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "of": 9,
+   "title": "Sentence types – commands",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing",
+    "Lesson number": "Lesson 6 of 9"
+   },
+   "objectives": [
+    "We are learning to identify and write command sentences."
+   ],
+   "success": {
+    "all": [
+     "I can identify the word that is giving the command.",
+     "I can identify the full stop.",
+     "I can write a command sentence."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Command",
+     "def": "when someone tells others what to do in a strong and clear way."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea  (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences with ‘and’ and statement sentences. The teacher introduces sentences that are commands and presents important features of a command. Students will identify words that give a command, and full stops. They will write sentences that are commands."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea  (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "question sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "statement sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Command**: when someone tells others what to do in a strong and clear way.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Sentence types – commands’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP6-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify and write command sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the word that is giving the command.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify the full stop.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a command sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Sentence types – commands’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP6-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to **Pair-Share** to expand one sentence and give extra information by using the word ‘and’."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one statement to complete and write on their whiteboards, then underline the statement words and full stops."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP6-SR1) and **read aloud** the definition: ‘A command is when someone tells others what to do in a strong and clear way.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example statement: ‘Put your coat on the hook.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the sentence: ‘A command contains a word that gives an instruction to do something and has a full stop at the end.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example sentences:"
+           },
+           {
+            "t": "li",
+            "text": "Meet me for a coffee.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Keep still Trixy.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the command words – ‘meet’ and ‘keep’ – plus the full stop at the end of each command."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that each command word is asking or telling someone or something to do something:"
+           },
+           {
+            "t": "li",
+            "text": "Meet me for a coffee.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Keep still Trixy.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and example statement – ‘Take your break now.’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the command word (‘take’) and full stop."
+           },
+           {
+            "t": "p",
+            "text": "**Display** these on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and read aloud the instruction – ‘Write a command sentence.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** writing a command to match the picture of a person pointing to a computer screen, for example – ‘Tell me what’s happening here.’"
+           },
+           {
+            "t": "p",
+            "text": "**Think** **aloud** to identify the command word (‘tell’) and the full stop, then **display** on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** the sentence – ‘A command contains a word that gives an instruction to do something and has a full stop at the end.’"
+           },
+           {
+            "t": "p",
+            "text": "**Remind** the students that the command word tells someone or something to do something."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the sentences on the slide:"
+           },
+           {
+            "t": "li",
+            "text": "Say ‘Cheese’.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Now, wash your hands.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the command words (‘say’, ‘wash’) and full stop in each sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentence – ‘Use quiet voices.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the command word (‘use’) and full stop in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the command word and full stop on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence, then underline the command word and full stop."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the command on the slide – ‘Hurry to class.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write a command of their own to match the picture of a person waiting at a station platform."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to underline the command word and full stop in their sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example command on the slide – ‘Please stand behind the yellow line.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and statement starters on slide 18."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and **provide** corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write a command with appropriate command word to give an instruction?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to end their command sentence with a full stop?",
+            "depth": 0
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students, ‘What is a command?’"
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a simple command starter on the whiteboard, for example – ‘Take your __________.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to complete the command on their whiteboards, for example – ‘Take your plate to the sink.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP06",
+   "folder": "LP06_Sentence_types_commands",
+   "resources": [
+    {
+     "file": "Resource01_Sentence_types_commands_E_SGL_S2A_LP06.pptx",
+     "title": "Resource 0:1 Sentence types commands E SGL S2A LP06",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Sentence types: commands",
+     "On your whiteboard, write a command to match each picture.",
+     "1. Please __________________________",
+     "2. Put _____________________________",
+     "3. ___________________________________"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "of": 9,
+   "title": "Sentence types – exclamation",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 7 of 9"
+   },
+   "objectives": [
+    "We are learning to identify and write exclamation sentences."
+   ],
+   "success": {
+    "all": [
+     "I can identify the word that is giving the exclamation.",
+     "I can identify the exclamation mark.",
+     "I can write an exclamation sentence."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Exclamation",
+     "def": "an exclamation sentence contains a statement that carries strong emotion or excitement."
+    },
+    {
+     "word": "Exclamation mark",
+     "def": "a punctuation mark that looks like this: ! It is used at the end of a sentence to show strong feelings like excitement, surprise or anger."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences with ‘because’ and command sentences. The teacher introduces exclamation sentences and presents the important features. Students will identify words that give an exclamation, and exclamation marks. They will write exclamation sentences."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "question sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "statement sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "command sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Exclamation**: an exclamation sentence contains a statement that carries strong emotion or excitement.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Exclamation mark**: a punctuation mark that looks like this: ! It is used at the end of a sentence to show strong feelings like excitement, surprise or anger.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Sentence types – exclamation’ slide deck (Supporting resource 1)*](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP7-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers.",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify and write exclamation sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the word that is giving the exclamation.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify the exclamation mark.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write an exclamation sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Sentence types – exclamation’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP7-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one sentence and, on their whiteboards, expand it using the word ‘because’ to provide a reason."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one command to complete and write one sentence on their whiteboards, then underline the command words and full stops"
+           },
+           {
+            "t": "p",
+            "text": "**Evaluate** the need for revision or re-teaching of concepts/skills should repeated misconceptions or errors occur."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6. **Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP7-SR1) and **read aloud** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "An exclamation sentence contains a statement that carries strong emotion or excitement.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "An exclamation mark is a punctuation mark that looks like this: ! It is used at the end of a sentence to show strong feelings like excitement, surprise or anger.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example statement: ‘Oh, you scared me!’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the sentence: ‘An exclamation sentence contains an adjective that carries strong emotion and ends with an exclamation mark.’"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example sentences:"
+           },
+           {
+            "t": "li",
+            "text": "That’s amazing!",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "These pumpkins are huge!",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the exclamation words – ‘amazing’ and ‘huge’ – plus the exclamation mark at the end of each sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that each exclamation word is showing the emotion or excitement in the sentence:"
+           },
+           {
+            "t": "li",
+            "text": "That’s amazing!",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "These pumpkins are huge!",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and example exclamation sentence – ‘That’s so funny!’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the exclamation word (‘so’) and exclamation mark."
+           },
+           {
+            "t": "p",
+            "text": "**Display** these on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and read aloud the instruction – ‘Write an exclamation sentence’."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** writing an exclamation sentence to match the picture of a mountain top seen through clouds – ‘The mountain is awesome!’"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the exclamation word (‘awesome’) and exclamation mark, then display on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** the sentence – ‘An exclamation sentence contains a word that carries strong emotion and ends with an exclamation mark.’"
+           },
+           {
+            "t": "p",
+            "text": "**Remind** the students that the exclamation word carries the emotion or excitement."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the sentences on the slide:"
+           },
+           {
+            "t": "li",
+            "text": "Wow, so tall!",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Ouch! I got stung.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the exclamation words (‘wow’, ‘ouch’) and exclamation mark in each sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by calling on volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentence – ‘Whoa, look at that!’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the exclamation word (‘whoa’) and exclamation mark in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the exclamation word and exclamation mark on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence, then underline the exclamation word and exclamation mark."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the exclamation sentence on the slide – ‘The view is stunning!’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write an exclamation sentence of their own to match the picture of a giraffe close to the camera."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to underline the exclamation word and exclamation mark in their sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide – ‘He is so close!’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and exclamation sentence starters on slide 18."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and **provide** corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write an exclamation sentence with appropriate exclamation word to convey strong emotion?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to end their exclamation sentence with an exclamation mark?",
+            "depth": 0
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students, ‘What is an exclamation sentence?’"
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a simple exclamation sentence starter on the whiteboard, for example – ‘Watch __________’."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to complete the sentence on their whiteboards, for example – ‘Watch out for the giant wave!’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP07",
+   "folder": "LP07_Sentence_types_exclamation",
+   "resources": [
+    {
+     "file": "Resource01_Sentence_types_exclamation_E_SGL_S2A_LP07.pptx",
+     "title": "Resource 0:1 Sentence types exclamation E SGL S2A LP07",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Sentence types: exclamation",
+     "On your whiteboard, write an exclamation sentence to match each picture.",
+     "1. Look __________________________",
+     "2. That _____________________________",
+     "3. ___________________________________"
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "of": 9,
+   "title": "Categorising sentence types",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 8 of 9"
+   },
+   "objectives": [
+    "We are learning to categorise sentences by sentence type."
+   ],
+   "success": {
+    "all": [
+     "I can identify sentences by their type.",
+     "I can categorise sentences into their types."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Question",
+     "def": "a sentence asked to find out more information."
+    },
+    {
+     "word": "Statement",
+     "def": "a type of sentence that tells us something. It gives information or shares an idea."
+    },
+    {
+     "word": "Command",
+     "def": "when someone tells others what to do in a strong and clear way."
+    },
+    {
+     "word": "Exclamation",
+     "def": "an exclamation sentence contains a statement that carries strong emotion or excitement."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences with ‘but’ and exclamation sentences. Students will identify sentences by their sentence type and will sort sentences into categories according to sentence types."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "question sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "statement sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "command sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "exclamation sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Question**: a sentence asked to find out more information.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Statement**: a type of sentence that tells us something. It gives information or shares an idea.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Command**: when someone tells others what to do in a strong and clear way.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Exclamation**: an exclamation sentence contains a statement that carries strong emotion or excitement.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Categorising sentence types’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP8-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to categorise sentences by sentence type.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify sentences by their type.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can categorise sentences into their types.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Categorising sentence types’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP8-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to **Pair-Share** one sentence to expand and present a different idea by using the word ‘but’."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one exclamation sentence to complete and write one sentence on their whiteboards, then underline the exclamation words and exclamation marks."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6. **Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP8-SR1) and **read aloud** the definitions."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying each sentence type and give reasons for how you determine each one, for example – ‘The first sentence must be a question because it has a question mark at the end and it requires an answer.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** sentence types on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instructions, headings and example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify each sentence type and **use** slide animations to arrange sentences under appropriate headings on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction, sentence types and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** matching each sentence type with example sentence, for example question = 1B."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** each sentence type definition with the sentence type word missing, for example – ‘A _________ is a sentence asked to find out more information.’ (Answer: question.)"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the correct sentence type for each definition."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the sentence type each sentence belongs to."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write each sentence under the appropriate sentence type heading."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction, sentence types and example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to match each sentence type with example sentence, for example question = 1C."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and sentences on slide 18."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and **provide** corrective feedback as necessary, considering: Are students able to correctly identify examples of each sentence type?"
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Write** the numbers 1–4 on the whiteboard and next to each number write one of the sentence type headings:"
+           },
+           {
+            "t": "li",
+            "text": "1. question",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "2. statement",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "3. command",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "4. exclamation.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence and ask students to show the number of fingers to indicate which sentence type it is, for example – **‘**My dog is lost.’ (2)"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with 2 more sentences, for example:"
+           },
+           {
+            "t": "li",
+            "text": "Where is your bag? (1)",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I’m stuck! (4)",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by checking students’ responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP08",
+   "folder": "LP08_Categorising_sentence_types",
+   "resources": [
+    {
+     "file": "Resource01_Categorising_sentence_types_E_SGL_S2A_LP08.pptx",
+     "title": "Resource 0:1 Categorising sentence types E SGL S2A LP08",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Sentence types",
+     "Identify the sentence types, then place each number under the correct heading.",
+     "question",
+     "____",
+     "____",
+     "statement",
+     "____",
+     "____"
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "of": 9,
+   "title": "Unscrambling sentence types",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Core skills in sentence writing 2",
+    "Lesson number": "Lesson 9 of 9"
+   },
+   "objectives": [
+    "We are learning to unscramble sentences."
+   ],
+   "success": {
+    "all": [
+     "I can identify the sentence type by the punctuation.",
+     "I can unscramble the sentence orally.",
+     "I can write the correct sentence."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Question",
+     "def": "a sentence asked to find out more information."
+    },
+    {
+     "word": "Statement",
+     "def": "a type of sentences that tells us something. It gives information or shares an idea."
+    },
+    {
+     "word": "Command",
+     "def": "when someone tells others what to do in a strong and clear way."
+    },
+    {
+     "word": "Exclamation",
+     "def": "an exclamation sentence contains a statement that carries strong emotion or excitement."
+    }
+   ],
+   "codes": [
+    "VC2E1LA06",
+    "VC2E1LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews question sentences and categorising sentence types. The teacher introduces unscrambling sentence types. Students will identify the sentence type by the punctuation, then unscramble each sentence to say and write it correctly."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that a simple sentence consists of a single independent clause representing a single event or idea (VC2E1LA06)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "question sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "statement sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "command sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "exclamation sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Question**: a sentence asked to find out more information.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Statement**: a type of sentences that tells us something. It gives information or shares an idea.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Command**: when someone tells others what to do in a strong and clear way.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Exclamation**: an exclamation sentence contains a statement that carries strong emotion or excitement.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "‘Unscrambling sentence types: Worksheet’, slide 18 of [‘Unscrambling sentence types’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP9-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Unscrambling sentence types’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP9-SR1)*",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "p",
+       "text": "*Teacher to prepare prior to lesson"
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to unscramble sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the sentence type by the punctuation.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can unscramble the sentence orally.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write the correct sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate of prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Unscrambling sentence types’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP9-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one question to complete on their whiteboards by writing the sentence, circling the question words and underlining the question marks."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write the numbers 1–4 on their whiteboards, then write the sentence type for each sentence."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6. **Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 [(Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-LP9-SR1) and **read aloud** the definitions."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and scrambled sentence:"
+           },
+           {
+            "t": "li",
+            "text": "the. is rabbit This Fuzzy",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the sentence type from the punctuation, for example – ‘This sentence has a full stop, so I know it is going to be a statement or a command.’"
+           },
+           {
+            "t": "p",
+            "text": "**Model** unscrambling the sentence orally, beginning with ‘This’ because the word starts with a capital letter – ‘This is Fuzzy the rabbit.’"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that the sentence is a statement because it does not contain an instruction to make it a command sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the corrected sentence and sentence type on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with slide 10, this time writing the corrected sentence on the whiteboard to unscramble ‘yet awake you? Are’ to make the question – ‘Are you awake yet?’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the corrected sentence and sentence type on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instructions and scrambled sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think** **aloud** to identify each sentence type by the punctuation, then unscramble each sentence on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** whether sentences containing full stops are statements or commands by the presence or absence of command words, for example:"
+           },
+           {
+            "t": "li",
+            "text": "I have lost my pen. (Answer: statement.)",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Return your empty glass. (Answer: command because it contains an instruction, ‘return’.)",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** sentence types and corrected sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read** each sentence type definition with the sentence type word missing, for example ‘A _________ is a sentence asked to find out more information.’ (Answer: question.)"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the correct sentence type for each definition."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and scrambled sentence:"
+           },
+           {
+            "t": "li",
+            "text": "ice-cream ! This delicious is",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the sentence type based on punctuation."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the corrected sentence and confirm the sentence type."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking non-volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that this exclamation sentence can be unscrambled in 2 ways:"
+           },
+           {
+            "t": "li",
+            "text": "This ice-cream is delicious!",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "This is delicious ice-cream!",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "Both sentences are grammatically correct."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction and scrambled sentence:"
+           },
+           {
+            "t": "li",
+            "text": "photo you did? take a.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the sentence type by the punctuation, then write the corrected sentence with sentence type in brackets next to it."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentence and sentence type on the slide – ‘Did you take a photo?’ (Answer: question.)"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instructions and scrambled sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the first 2 sentence types and unscrambled sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to unscramble the last 2 sentences and identify each sentence type on their whiteboards."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Distribute** the student worksheet (slide 18) and **read aloud** the instructions and scrambled sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and **provide** corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify sentence types by punctuation?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to unscramble sentences to write them correctly?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on slide 19."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a scrambled sentence on the whiteboard, for example:"
+           },
+           {
+            "t": "li",
+            "text": "late we ? class for Are",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to unscramble the sentence on their whiteboards and write the sentence type – ‘Are we late for class?’ (question)."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with:"
+           },
+           {
+            "t": "li",
+            "text": "books . away your Put",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "(Answer: ‘Put your books away.’ [command])."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use [‘Post-assessment: Core skills in sentence writing 2’ (Key resource 2)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR2) after the sequence to measure student learning growth and evaluate progress against the targeted skills.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Core skills in sentence writing 2’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR3) for students in place of slides 18 and 19.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Core skills in sentence writing 2’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S2A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Writing routine: Unscrambling sentences’ (Key resource 5)](https://eduvic.sharepoint.com/:w:/r/sites/ArcLearning/Shared%20Documents/General/Content/Lesson%20Plans/Arc%20imports/English/1.%20English%20sequences%20for%20editing/1.%20Literacy%20Skills/Seq02_Core_skills_in_sentence_writing_2/Key%20resources/KeyResource5_Writing_routine_unscrambling_sentences_E_SGL_S2A.docx?d=wa1e8bf2a078648d7b90e0c4aad2d915f&csf=1&web=1&e=WwDYF9) for students to undertake further practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S02-core-skills-in-sentence-writing-2/LP09",
+   "folder": "LP09_Unscrambling_sentence_types",
+   "resources": [
+    {
+     "file": "Resource01_Unscrambling_sentences_E_SGL_S2A_LP09.pptx",
+     "title": "Resource 0:1 Unscrambling sentences E SGL S2A LP09",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Unscrambling sentence types Name",
+     "Identify each sentence type, then unscramble the sentences."
+    ],
+    [
+     "Answers",
+     "I passed the exam!",
+     "exclamation",
+     "command",
+     "statement",
+     "Turn left at the lights.",
+     "question",
+     "Is the shop open now?"
+    ]
+   ]
+  }
+ ],
+ "issues": []
+}

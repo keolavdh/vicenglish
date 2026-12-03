@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VicEnglish sequence",
+  "type": "object",
+  "required": ["id", "kind", "seq", "title", "levels", "pack", "copyright", "strand", "lessons", "issues", "resources"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^E-(LF|FA[BD]|FCD|L\\d+A?)-S\\d{2}-[a-z0-9-]+$" },
+    "kind": { "enum": ["phonics", "text", "skills"] },
+    "seq": { "type": "integer", "minimum": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "levels": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^(FL[A-D]|F|L\\d+)$" } },
+    "pack": { "type": "string", "pattern": "\\.zip$" },
+    "copyright": { "type": "string", "pattern": "^© State of Victoria" },
+    "strand": { "enum": ["language", "literature", "literacy"] },
+    "issues": { "type": "array", "items": { "type": "string" } },
+    "resources": { "type": "array", "items": { "type": "object", "required": ["file", "title", "kind"] } },
+    "mentorText": { "type": ["object", "null"] },
+    "quiz": {
+      "type": "object",
+      "required": ["items"],
+      "properties": { "items": { "type": "array", "items": { "$ref": "#/$defs/autoItem" } } }
+    },
+    "lessons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "n", "title", "objectives", "success", "vocabulary", "codes", "sections", "child", "strand"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^E-.+/LP\\d{2}$" },
+          "n": { "type": "integer", "minimum": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "objectives": { "type": "array", "items": { "type": "string" } },
+          "success": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } },
+          "codes": { "type": "array", "items": { "type": "string", "pattern": "^VC2E" } },
+          "child": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/step" } }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "authored": {
+      "type": "object",
+      "required": ["text", "checked", "key"],
+      "properties": { "text": { "type": "string", "minLength": 1 }, "checked": { "type": "boolean" }, "key": { "type": "string" } }
+    },
+    "autoItem": {
+      "type": "object",
+      "required": ["type", "id", "source"],
+      "properties": {
+        "type": { "enum": ["yesno", "claps", "spell"] },
+        "source": { "enum": ["department", "app"] },
+        "checked": { "type": "boolean" }
+      },
+      "allOf": [
+        { "if": { "properties": { "source": { "const": "app" } } }, "then": { "required": ["checked"] } }
+      ]
+    },
+    "step": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["intro", "book", "vocab", "gpcs", "newGpc", "yesno", "sayWord", "claps", "read", "spell", "hfw", "dictation", "fluency", "task", "end"] },
+        "text": { "$ref": "#/$defs/authored" }
+      },
+      "allOf": [
+        { "if": { "properties": { "type": { "enum": ["yesno", "claps", "spell"] } } }, "then": { "$ref": "#/$defs/autoItem" } },
+        { "if": { "properties": { "type": { "const": "yesno" } } }, "then": { "required": ["words", "answer", "mode"], "properties": { "words": { "minItems": 2, "maxItems": 2 }, "answer": { "type": "boolean" } } } },
+        { "if": { "properties": { "type": { "const": "claps" } } }, "then": { "required": ["word", "parts", "answer", "options"] } },
+        { "if": { "properties": { "type": { "const": "spell" } } }, "then": { "required": ["word", "graphemes", "tiles"] } },
+        { "if": { "properties": { "type": { "const": "end" } } }, "then": { "required": ["ican"] } }
+      ]
+    }
+  }
+}

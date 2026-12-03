@@ -1,0 +1,12 @@
+# Department zips and unpacked packs never go in the repository.
+*.zip
+*.pptx
+*.docx
+*.xlsx
+*.pdf
+raw/
+work/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store

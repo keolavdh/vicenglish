@@ -1,0 +1,16 @@
+{
+  "name": "VicEnglish",
+  "short_name": "VicEnglish",
+  "description": "Free English lessons for children, made from the Victorian Department of Education's English sequences.",
+  "lang": "en-AU",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6F8",
+  "theme_color": "#2445C4",
+  "icons": [
+    { "src": "img/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

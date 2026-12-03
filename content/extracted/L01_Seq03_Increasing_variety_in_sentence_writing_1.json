@@ -1,0 +1,5514 @@
+{
+ "id": "E-L01-S03-increasing-variety-in-sentence-writing-1",
+ "kind": "skills",
+ "seq": 3,
+ "title": "Increasing variety in sentence writing 1",
+ "levels": [
+  "L1"
+ ],
+ "pack": "L01_Seq03_Increasing_variety_in_sentence_writing_1.zip",
+ "copyright": "© State of Victoria (Department of Education) 2026",
+ "codes": [
+  "VC2E1LA07",
+  "VC2E2LA07",
+  "VC2E2LA06",
+  "VC2E2LA10",
+  "VC2E1LA10"
+ ],
+ "mentorText": null,
+ "overview": {
+  "file": "Literacy_Sequence_overview_E_SGL_S3A.pdf"
+ },
+ "resources": [
+  {
+   "file": "KeyResource01_Pre_assessment_E_SGL_S3A.docx",
+   "title": "Key resource 0:1 Pre assessment E SGL S3A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource02_Post_assessment_E_SGL_S3A.docx",
+   "title": "Key resource 0:2 Post assessment E SGL S3A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource03_Independent_practice_workbook_E_SGL_S3A.docx",
+   "title": "Key resource 0:3 Independent practice workbook E SGL S3A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource04_Key_skills_summary_E_SGL_S3A.docx",
+   "title": "Key resource 0:4 Key skills summary E SGL S3A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource05_Writing_routine_combining_sentences_E_SGL_S3A.docx",
+   "title": "Key resource 0:5 Writing routine combining sentences E SGL S3A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource06_Writing_routine_expanding_sentences_E_SGL_S3A.docx",
+   "title": "Key resource 0:6 Writing routine expanding sentences E SGL S3A",
+   "kind": "document"
+  },
+  {
+   "file": "Literacy_Sequence_overview_E_SGL_S3A.pdf",
+   "title": "Literacy Sequence overview E SGL S3A",
+   "kind": "overview"
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "of": 10,
+   "title": "Adverbs",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 1 of 10"
+   },
+   "objectives": [
+    "We are learning to identify adverbs of time, place and manner."
+   ],
+   "success": {
+    "all": [
+     "I can define an adverb.",
+     "I can identify an adverb of time.",
+     "I can identify an adverb of place.",
+     "I can identify an adverb of manner."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Verb",
+     "def": "an action that can be done."
+    },
+    {
+     "word": "Adverb",
+     "def": "a word that tells us more about when, where or how something happens."
+    },
+    {
+     "word": "Adverb group",
+     "def": "a single word or group of words (for example, prepositional phrase) that gives more detail about the verb group."
+    }
+   ],
+   "codes": [
+    "VC2E1LA07"
+   ],
+   "contentDescriptions": [
+    "Understand that words can represent people, places and things (nouns, including pronouns), happenings and states (verbs), qualities (adjectives), relationships in time and space (prepositions) and details such as when, where and how (adverbs) (VC2E1LA07)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews words that are verbs. The teacher introduces adverbs. Students will practise identifying adverbs of time, place and manner."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that words can represent people, places and things (nouns, including pronouns), happenings and states (verbs), qualities (adjectives), relationships in time and space (prepositions) and details such as when, where and how (adverbs) (VC2E1LA07)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "nouns and verbs",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "simple sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "boundary punctuation.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Verb**: an action that can be done.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Adverb**: a word that tells us more about when, where or how something happens.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Adverb group**: a single word or group of words (for example, prepositional phrase) that gives more detail about the verb group.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Adverbs’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP1-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify adverbs of time, place and manner.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define an adverb.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify an adverb of time.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify an adverb of place.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify an adverb of manner.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Adverbs’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP1-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the verb from each sentence on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Adverbs’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP1-SR1) and **read aloud** the definitions of an adverb and adverb group, plus the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "An adverb is a word that tells us more about when, where or how something happens.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "An adverb group is a single word or group of words that gives more detail about the verb group.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the different types of adverbs and what they tell us."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example for each adverb type and **demonstrate** identifying the information each adverb tells us."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instructions and example sentence – ‘We eat breakfast in the morning.’"
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the group of words making the adverb (in the morning)."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that ‘in the morning’ is an adverb group of time because it tells us more information about when the family eat breakfast."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the adverb and adverb type on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and sentence – ‘The rain fell heavily.’"
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing the sentence on the whiteboard, then circling the adverb ‘heavily’ and identifying the adverb type (adverb of manner – telling ‘how’)."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definition with gaps: ‘An adverb is a word that tells us more about _________, ________ or _________ something happens.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking three students to tell you one of the missing words each (how, when, where)."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the example sentence – ‘The eagle glided effortlessly.’"
+           },
+           {
+            "t": "p",
+            "text": "**Confirm** that the adverb ‘effortlessly’ is an adverb of manner because it tells how the eagle glided, as detailed on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the adverb type definitions and examples."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write information the adverb in each sentence tells us in order on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instructions and example sentence – ‘We had snow yesterday.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students: Which word in the sentence is the adverb?"
+           },
+           {
+            "t": "p",
+            "text": "**Prompt a choral response** and display on the slide (‘yesterday’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking the students to show thumbs up or thumbs down to identify the adverb as one of time, place or manner (‘yesterday’ = adverb of time)."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answer on the slide – ‘yesterday’ – adverb of time, telling ‘when’)."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence on their whiteboards and identify the adverb and type – ‘I’ve looked everywhere for my other shoe.’ (adverb of place – telling ‘where’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the adverb in each sentence?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify adverbs of time, place and manner?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on slide 18."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students: What is an adverb?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example, ‘I packed carelessly for my trip.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to identify the adverb in the sentence and write it on their whiteboards (‘carelessly’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use the ‘[Pre-assessment: Increasing variety in sentence writing 1’ (Key resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR1) to identify skill gaps and measure learning growth throughout the sequence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers can use the [‘Writing routine: Increasing variety in sentence writing 1’ (Key resource 5)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR5) to enrich small group learning sessions or as an additional practice support.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP01",
+   "folder": "LP01_Adverbs",
+   "resources": [
+    {
+     "file": "Resource01_Adverbs_E_SGL_S3A_LP01.pptx",
+     "title": "Resource 0:1 Adverbs E SGL S3A LP01",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Adverbs of time, place and manner",
+     "Underline the adverb in each sentence and write the adverb type: time, place or manner.",
+     "The river is flowing swiftly.",
+     "This tram goes to the city.",
+     "Adverb of ________",
+     "Adverb of ________",
+     "Ben watches sadly.",
+     "I attempted the new jump cautiously."
+    ],
+    [
+     "Adverbs of time, place and manner",
+     "Underline the adverb in each sentence and write the adverb type: time, place or manner.",
+     "The river is flowing swiftly.",
+     "This tram goes to the city.",
+     "Adverb of ________",
+     "Adverb of ________",
+     "manner",
+     "place"
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "of": 10,
+   "title": "Matching adverbs to verbs",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing",
+    "Lesson number": "Lesson 2 of 10"
+   },
+   "objectives": [
+    "We are learning to match adverbs to verbs."
+   ],
+   "success": {
+    "all": [
+     "I can match adverbs to verbs.",
+     "I can write sentences with adverbs."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Verb",
+     "def": "an action that can be done."
+    },
+    {
+     "word": "Adverb",
+     "def": "a word that tells us more about when, where or how something happens."
+    },
+    {
+     "word": "Adverb group",
+     "def": "a single word or group of words (for example, prepositional phrase) that gives more detail about the verb group."
+    }
+   ],
+   "codes": [
+    "VC2E1LA07"
+   ],
+   "contentDescriptions": [
+    "Understand that words can represent people, places and things (nouns, including pronouns), happenings and states (verbs), qualities (adjectives), relationships in time and space (prepositions) and details such as when, where and how (adverbs) (VC2E1LA07)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews verbs and adverbs. The teacher introduces matching adverbs to verbs. Students will practise identifying adverbs that match to verbs and will write sentences containing matching pairs."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that words can represent people, places and things (nouns, including pronouns), happenings and states (verbs), qualities (adjectives), relationships in time and space (prepositions) and details such as when, where and how (adverbs) (VC2E1LA07)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a verb is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "what an adverb is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Verb**: an action that can be done.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Adverb**: a word that tells us more about when, where or how something happens.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Adverb group**: a single word or group of words (for example, prepositional phrase) that gives more detail about the verb group.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Matching adverbs to verbs’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP2-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to match adverbs to verbs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can match adverbs to verbs.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write sentences with adverbs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Matching adverbs to verbs’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP2-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write the verb from each sentence on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5"
+           },
+           {
+            "t": "p",
+            "text": "**Pair-Share** to identify the adverb and type in each sentence."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Matching adverbs to verbs’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP2-SR1) and **read aloud** the definitions of an adverb and adverb group, plus the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "An adverb is a word that tells us more about when, where or how something happens.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "An adverb group is a single word or group of words (for example, prepositional phrase) that gives more detail about the verb group.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the explanations of different types of adverbs and what they tell us."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example for each adverb type and **demonstrate** identifying the information each adverb tells us."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instructions, adverbs and sentence – ‘happily’, ‘in Japan’, ‘yesterday’, ‘freshly’, ‘onto the roof’, ‘next month’; ‘The ball bounced _____________.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** identifying the verb in the sentence, then choosing the appropriate adverb to match it: ‘The ball bounced onto the roof.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** your choice of adverb group and **choral read** the sentence (adverb of place – where the ball bounced)."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentence and read aloud: ‘The adverb in a sentence should match with the verb to present a clear message.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and read aloud the instructions and example verbs and adverbs."
+           },
+           {
+            "t": "p",
+            "text": "**Model** choosing a verb and matching adverb to place into a sentence, for example – ‘fishing’, ‘today’, ‘I am going fishing today with my best friend.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and read aloud the definition with gaps: ‘An adverb is a word that tells us more about _________, ________ or _________ something happens.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the types of information adverbs can tell us to complete the sentence (when, where, how)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the example sentence – ‘The bird flew inside.’"
+           },
+           {
+            "t": "p",
+            "text": "**Confirm** that the adverb ‘inside’ is an adverb of place because it tells where the bird flew, as detailed on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show thumbs up or thumbs down to identify the adverb type in each sentence as the teacher says each one (‘adverb of time’, ‘adverb of place’, ‘adverb of manner’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to explain their reasoning."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions, adverbs and sentence – ‘happily’, ‘in Japan’, ‘yesterday’, ‘freshly’, ‘onto the roof’, ‘next month’; ‘I bought __________ made bread.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence, underline the verb and then choose an adverb that matches: ‘I bought **freshly** made bread.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and read aloud the instructions and example verbs and adverbs."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to choose a verb and matching adverb to place into a sentence, for example – ‘talk’, ‘quietly’, ‘People talk quietly in the library.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards and **call on** volunteers to share their sentences."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to choose a verb and matching adverb from the bottom of the worksheet to place in a sentence, for example, ‘eating’, ‘carefully’ – ‘I am eating carefully because I have a toothache.’"
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to match an adverb to a verb?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Can students write a sentence with matching adverb and verb?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is an adverb?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Choose** three volunteers to share one adverb type each."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘I drove to school.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to choose an adverb that would match the verb ‘drove’, for example – ‘carefully’."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards"
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP02",
+   "folder": "LP02_Matching_adverbs_to_verbs",
+   "resources": [
+    {
+     "file": "Resource01_Matching_adverbs_to_verbs_E_SGL_S3A_LP02.pptx",
+     "title": "Resource 0:1 Matching adverbs to verbs E SGL S3A LP02",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Matching adverbs to verbs",
+     "Underline the verb in each sentence, then add the adverb that matches it best.",
+     "awkwardly",
+     "The waiter tripped __________ and the plates",
+     "smashed.",
+     "The bird flew away______________.",
+     "five minutes ago",
+     "Match a verb with an adverb, then write them in a sentence."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "of": 10,
+   "title": "Expanding sentences with adverbs",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 3 of 10"
+   },
+   "objectives": [
+    "We are learning to expand sentences with adverbs."
+   ],
+   "success": {
+    "all": [
+     "I can identify the verb.",
+     "I can name an adverb to expand the sentence.",
+     "I can rewrite the sentence with the added adverb."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Verb",
+     "def": "an action that can be done."
+    },
+    {
+     "word": "Adverb",
+     "def": "a word that tells us more about when, where or how something happens."
+    }
+   ],
+   "codes": [
+    "VC2E2LA07"
+   ],
+   "contentDescriptions": [
+    "Understand that in sentences, nouns may be extended into noun groups using articles and adjectives, and verbs may be expressed as verb groups (VC2E2LA07)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews matching adverbs to verbs. The teacher introduces expanding sentences to include adverbs. Students will practise choosing adverbs to match with verbs in sentences and will rewrite sentences to expand them."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that in sentences, nouns may be extended into noun groups using articles and adjectives, and verbs may be expressed as verb groups (VC2E2LA07)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a verb is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "what an adverb is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "matching adverbs to verbs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Verb**: an action that can be done.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Adverb**: a word that tells us more about when, where or how something happens.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Expanding sentences with adverbs’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP3-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to expand sentences with adverbs.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the verb.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can name an adverb to expand the sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can rewrite the sentence with the added adverb.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Expanding sentences with adverbs’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP3-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Pair-Share** an adverb and verb that match then put them into a sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Expanding sentences with adverbs’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP3-SR1) and **read aloud** the definitions and examples of a verb and adverb."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions."
+           },
+           {
+            "t": "li",
+            "text": "A verb is an action that can be done.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "An adverb is a word that tells us more about when, where or how something happens.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read each example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the verb in each sentence (hid, popped) and **use** slide animations to underline these on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Model** naming a suitable adverb to match each verb, for example:"
+           },
+           {
+            "t": "li",
+            "text": "‘carefully’ – ‘We carefully hid the toys.’",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "‘loudly’ – ‘The balloons popped loudly.’",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** adverbs added on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instruction on slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing each sentence on the whiteboard and adding extra information to expand further, for example:"
+           },
+           {
+            "t": "li",
+            "text": "We carefully hid the toys from the dog.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The balloons popped loudly when we squashed them.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instructions and example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the verb and adverb in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking each student to share their response and how they identified each word type."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** each definition."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write each sentence, underline the verb and add a suitable adverb, for example,"
+           },
+           {
+            "t": "li",
+            "text": "The bus stopped suddenly.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The dog shook excitedly.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand their sentence further by adding additional information, for example:"
+           },
+           {
+            "t": "li",
+            "text": "The bus stopped suddenly to avoid the cyclist.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The dog shook excitedly when we came home.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share their expanded sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to underline each verb, then choose a suitable adverb to expand each sentence, for example – ‘Charlie looked longingly at the cake.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand each sentence further by adding additional information, for example – ‘Charlie looked longingly at the cake in the shop window.’"
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the verb and choose a matching adverb?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to expand the sentence with the chosen adverb?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is an adverb?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Choose** three volunteers to share one adverb type each."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘I ride my bike.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand the sentence by adding an adverb and some extra information about riding the bike, for example – ‘I regularly ride my bike on sunny days.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 15.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Writing routine: Expanding sentences’ (Key resource 6)](https://eduvic.sharepoint.com/:w:/r/sites/ArcLearning/Shared%20Documents/General/Content/Lesson%20Plans/Arc%20imports/English/1.%20English%20sequences%20for%20editing/1.%20Literacy%20Skills/Seq03_Increasing_variety%C2%A0in_sentence_writing_1/Key%20resources/KeyResource06_Writing_routine_expanding_sentences_E_SGL_S3A.docx?d=wcdecb9a7c40549a990e327b58f3454a2&csf=1&web=1&e=fiLT7f) for students to undertake further practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP03",
+   "folder": "LP03_Expanding_sentences_with_adverbs",
+   "resources": [
+    {
+     "file": "Resource01_Expanding_sentences_with_adverbs_E_SGL_S3A_LP03.pptx",
+     "title": "Resource 0:1 Expanding sentences with adverbs E SGL S3A LP03",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Expanding sentences with adverbs Name_________",
+     "Underline the verb in each sentence, then add an adverb to expand it.",
+     "Charlie looked _____________ at the cake.",
+     "longingly",
+     "aggressively",
+     "The elephant charged ___________ at the photographer.",
+     "quickly",
+     "The mouse __________ scampered under the couch."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "of": 10,
+   "title": "Replacing nouns with pronouns",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 4 of 10"
+   },
+   "objectives": [
+    "We are learning about pronouns."
+   ],
+   "success": {
+    "all": [
+     "I can identify a pronoun.",
+     "I can replace a noun with a pronoun.",
+     "I can rewrite a sentence using a pronoun."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Noun",
+     "def": "a word that names a person, animal, place or thing."
+    },
+    {
+     "word": "Pronoun",
+     "def": "a word that takes the place of a noun (for example, I, me, he, she, you, it, they)."
+    }
+   ],
+   "codes": [
+    "VC2E2LA07"
+   ],
+   "contentDescriptions": [
+    "Understand that in sentences, nouns may be extended into noun groups using articles and adjectives, and verbs may be expressed as verb groups (VC2E2LA07)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews categories of nouns. The teacher introduces replacing nouns in sentences with pronouns. Students will identify pronouns and will replace nouns with pronouns in written sentences."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that in sentences, nouns may be extended into noun groups using articles and adjectives, and verbs may be expressed as verb groups (VC2E2LA07)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a noun is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Noun**: a word that names a person, animal, place or thing.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Pronoun**: a word that takes the place of a noun (for example, I, me, he, she, you, it, they).",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Replacing nouns with pronouns’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP4-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning about pronouns.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify a pronoun.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can replace a noun with a pronoun.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can rewrite a sentence using a pronoun.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Replacing nouns with pronouns’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP4-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to match each picture with the category it belongs to."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Sort** pictures of nouns on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Replacing nouns with pronouns’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP4-SR1) and **read aloud** the definitions and examples of a noun and pronoun."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions"
+           },
+           {
+            "t": "li",
+            "text": "A noun is a word that names a person, animal, place or thing.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A pronoun is a word that takes the place of a noun (for example, I, me, he, she, you, it, they).",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read each example sentence:"
+           },
+           {
+            "t": "li",
+            "text": "The flower is a beautiful colour.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "It is a beautiful colour.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the instruction and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the noun or pronoun in each sentence and **underline** these on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Model** rewriting one sentence, replacing the noun with a pronoun, for example – ‘It is very heavy today.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the information and sentences on slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Display** sentences rewritten with pronouns replacing nouns (It is neatly wrapped. She keeps a diary.)"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** how each noun is replaced with a pronoun to take its place in the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the information and example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to replace the noun in the second sentence with a pronoun to avoid repetition, for example – ‘Ben loves planes. He can see one now.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for the second pair of sentences, this time adapting them on the whiteboard – ‘The basket is full of eggs. They are freshly laid.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definitions of a noun and pronoun with gaps for missing words:"
+           },
+           {
+            "t": "li",
+            "text": "A noun is a word that names a _______, _______, _______ or _______.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A pronoun is a word that takes the place of a _______ (for example, I, me, he, she, you, it, they).",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the missing words in order on their whiteboards (person, animal, place, thing, noun)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** each definition."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instructions and sentences"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the nouns / pronouns in the sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to rewrite one sentence and replace the noun with a pronoun, for example – ‘She felt sick and went home.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentences"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the noun in each sentence then replace each one with a pronoun, for example – ‘It was made this morning.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and sentences"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** an adapted example, for example, ‘My rabbit is called Roger. He is fluffy.’ and **write** a second example on their whiteboards – ‘These are my new shoes. I bought them yesterday.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check** for understanding by asking volunteer pairs to share and all students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions and words / sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify nouns and pronouns?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to replace the noun in a sentence with a pronoun?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a pronoun?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘Jake has a pet lizard.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to rewrite the sentence, replacing the noun with a pronoun, for example – ‘He has a pet lizard.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP04",
+   "folder": "LP04_Replacing_nouns_with_pronouns",
+   "resources": [
+    {
+     "file": "Resource01_Replacing_nouns_with_pronouns_E_SGL_S3A_LP04.pptx",
+     "title": "Resource 0:1 Replacing nouns with pronouns E SGL S3A LP04",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Nouns and pronouns",
+     "Write (N) for noun and (P) for pronoun",
+     "P",
+     "N",
+     "P",
+     "N",
+     "N",
+     "car (___) table (___) it (___) they (___) tiger (___) pilot (___) she (___)"
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "of": 10,
+   "title": "Compound sentences 1",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 5 of 10"
+   },
+   "objectives": [
+    "We are learning to write compound sentences with ‘and’ and ‘but’."
+   ],
+   "success": {
+    "all": [
+     "I can define a compound sentence.",
+     "I can write a compound sentence with ‘and’.",
+     "I can write a compound sentence with ‘but’.",
+     "I can edit a sentence to add ‘and’ or ‘but’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Compound sentence",
+     "def": "two simple sentences joined together with a conjunction."
+    },
+    {
+     "word": "Conjunction",
+     "def": "a joining word used to join simple sentences together."
+    },
+    {
+     "word": "Independent clause",
+     "def": "a clause that makes sense on its own."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences with adverbs. The teacher introduces compound sentences using ‘and’ and ‘but’. Students will write and edit compound sentences with ‘and’ and ‘but’."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "simple sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "boundary punctuation.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Compound sentence**: two simple sentences joined together with a conjunction.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Conjunction**: a joining word used to join simple sentences together.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Independent clause**: a clause that makes sense on its own.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Compound sentences 1’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP5-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to write compound sentences with ‘and’ and ‘but’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a compound sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a compound sentence with ‘and’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a compound sentence with ‘but’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to add ‘and’ or ‘but’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Compound sentences 1’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP5-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to use their whiteboards to choose one sentence to expand by adding an adverb and some extra information."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Compound sentences 1’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP5-SR1) and **read aloud** the definition of a compound sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the definition of a conjunction and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "A compound sentence contains 2 simple sentences joined together with a conjunction.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A conjunction is a joining word used to join simple sentences together.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the information and examples. (**Display** the second example on the slide.)"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to students how the first example joins 2 independent clauses together and provides extra information, and how the second demonstrates a change in direction."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to students a comma is required after the first independent clause in a compound sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instructions and sentences on slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to work out the 2 sentences that can be combined using the conjunction ‘and’ to join 2 simple sentences and provide extra information – ‘The ice-cream was big, and it looked delicious!’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** to combine sentences using the conjunction ‘but’ to show a change in direction – ‘The ice-cream was big, but it was melting and about to fall!’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and sentence – ‘The students read well together.’"
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing the sentence on the whiteboard and using the conjunction ‘and’ to expand the sentence and provide extra information, for example – ‘The students read well together, and are all friends.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the expanded sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure to write a second sentence using the conjunction ‘but’ to show a change in direction, for example – ‘The students read well together, but they also enjoy independent reading time.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Model** editing each sentence on the whiteboard to add the missing conjunctions ‘and’ and ‘but’."
+           },
+           {
+            "t": "p",
+            "text": "**Display** edited sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the sentences with gaps for missing words."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the missing word in each sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share the words they think are missing."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide and **choral read** each definition:"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide:"
+           },
+           {
+            "t": "li",
+            "text": "The baby chicks hatched, and there are lots of them.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The baby chicks hatched, but we can’t keep them all.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and read aloud the instruction and sentence – ‘Penny had nearly finished her work.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use conjunctions ‘and’ and ‘but’ to create 2 compound sentences, for example:"
+           },
+           {
+            "t": "li",
+            "text": "Penny had nearly finished her work, and she was happy with it.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Penny had nearly finished her work, but the school was about to close.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **ask** the students to write and edit the sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write compound sentences using ‘and’ and ‘but’?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit sentences to add the correct conjunction?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a compound sentence?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** 2 sentences on the whiteboard, for example – ‘I keep bees. I don’t like honey.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to combine the sentences, using the conjunction ‘and’ or ‘but’ to create a compound sentence – ‘I keep bees, but I don’t like honey.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Writing routine: Combining sentences’ (Key resource 5)](https://eduvic.sharepoint.com/:w:/r/sites/ArcLearning/Shared%20Documents/General/Content/Lesson%20Plans/Arc%20imports/English/1.%20English%20sequences%20for%20editing/1.%20Literacy%20Skills/Seq03_Increasing_variety%C2%A0in_sentence_writing_1/Key%20resources/KeyResource05_Writing_routine_combining_sentences_E_SGL_S3A.docx?d=w14351b4b429749f9800bf22a60374dff&csf=1&web=1&e=2keTXA) for students to undertake further practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP05",
+   "folder": "LP05_Compound_sentences_1",
+   "resources": [
+    {
+     "file": "Resource01_Compound_sentences_1_E_SGL_S3A_LP05.pptx",
+     "title": "Resource 0:1 Compound sentences 1 E SGL S3A LP05",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Compound sentences with ‘and’ and ‘but’",
+     "Write a compound sentence with ‘and’.",
+     "The car will not start. We are late.",
+     "_________________________________________________________",
+     "The car will not start, and we are late.",
+     "Write a compound sentence with ‘but’.",
+     "The children are ready. It is not time to leave.",
+     "_________________________________________________________"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "of": 10,
+   "title": "Compound sentences 2",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 6 of 10"
+   },
+   "objectives": [
+    "We are learning to write compound sentences with ‘so’ and ‘or’."
+   ],
+   "success": {
+    "all": [
+     "I can define a compound sentence.",
+     "I can write a compound sentence with ‘and’.",
+     "I can write a compound sentence with ‘but’.",
+     "I can edit a sentence to add ‘and’ or ‘but’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Compound sentence",
+     "def": "two simple sentences joined together with a conjunction."
+    },
+    {
+     "word": "Conjunction",
+     "def": "a joining word used to join simple sentences together."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences with adverbs. The teacher introduces compound sentences using ‘and’ and ‘but’. Students will write and edit compound sentences with ‘and’ and ‘but’."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "simple sentences",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "boundary punctuation.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Compound sentence:** two simple sentences joined together with a conjunction.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Conjunction:** a joining word used to join simple sentences together.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Compound sentences 2’ slide deck (Supporting resource 1](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP6-SR1))",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to write compound sentences with ‘so’ and ‘or’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a compound sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a compound sentence with ‘and’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a compound sentence with ‘but’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to add ‘and’ or ‘but’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Compound sentences 2’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP6-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to combine one pair of sentences using ‘and’ or ‘but’ to make a compound sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Show** an example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Compound sentences 2’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP6-SR1) and **read aloud** the definitions of a compound sentence and conjunction."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "A compound sentence contains 2 simple sentences joined together with a conjunction.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A conjunction is a joining word used to join simple sentences together.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the information and examples"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students how the first example shows one event causing the second to happen and how the second example shows more than one option."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to work out the 2 sentences that can be combined using the conjunction ‘so’ to show how one event causes the other – ‘We can use the map, so we can get home quickly.’"
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** to combine sentences using the conjunction ‘or’ to show more than one option – ‘We can use the map, or we can follow this path.’"
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction and sentence – ‘We could win the trophy.’"
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing the sentence on the whiteboard and using the conjunction ‘so’ to expand the sentence and show causer for the second event, for example – ‘We could win the trophy, so we must keep pushing hard.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the compound sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure to write a second sentence using the conjunction ‘or’ to show more than one thing that could happen, for example – ‘The team could win the trophy, or we could go home disappointed.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the sentences with gaps for missing words."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the missing words in the definitions (conjunction, sentences)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share the words they think are missing."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide and **choral read** each definition."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide:"
+           },
+           {
+            "t": "li",
+            "text": "I can jump in, so I can have a swim.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I can jump in, or I can wait until the water warms up.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and read aloud the instruction and sentence – ‘I would like to go bowling.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use conjunctions ‘so’ and ‘or’ to create 2 compound sentences, for example:"
+           },
+           {
+            "t": "li",
+            "text": "I would like to go bowling, so let’s choose a date.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I would like to go bowling, or we could go to the movies.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write and edit the sentences on slide 16."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write compound sentences using ‘so’ and ‘or’?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit sentences to add the correct conjunction?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a compound sentence?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** 2 sentences on the whiteboard, for example – ‘The forecast said rain. I will take my umbrella.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to combine the sentences, using the conjunction ‘so’ or ‘or’ to create a compound sentence – ‘The forecast said rain, so I will take my umbrella.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Writing routine: Combining sentences’ (Key resource 5)](https://eduvic.sharepoint.com/:w:/r/sites/ArcLearning/Shared%20Documents/General/Content/Lesson%20Plans/Arc%20imports/English/1.%20English%20sequences%20for%20editing/1.%20Literacy%20Skills/Seq03_Increasing_variety%C2%A0in_sentence_writing_1/Key%20resources/KeyResource05_Writing_routine_combining_sentences_E_SGL_S3A.docx?d=w14351b4b429749f9800bf22a60374dff&csf=1&web=1&e=2keTXA) for students to undertake further practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP06",
+   "folder": "LP06_Compound_sentences_2",
+   "resources": [
+    {
+     "file": "Resource01_Compound_sentences_2_E_SGL_S3A_LP06.pptx",
+     "title": "Resource 0:1 Compound sentences 2 E SGL S3A LP06",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Compound sentences with ‘so’ and ‘or’",
+     "Write a compound sentence with ‘so’.",
+     "My shoes are wet. I will wear some others.",
+     "_________________________________________________________",
+     "My shoes are wet, so I will wear some others.",
+     "Write a compound sentence with ‘or’.",
+     "My hand could just be strained. It could be broken.",
+     "_________________________________________________________"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "of": 10,
+   "title": "Coordinating conjunctions FANBOYS 1",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 7 of 10"
+   },
+   "objectives": [
+    "We are learning about coordinating conjunctions."
+   ],
+   "success": {
+    "all": [
+     "I can define a coordinating conjunction.",
+     "I can use the pneumonic FANBOYS to list coordinating conjunctions.",
+     "I can complete sentences with coordinating conjunctions."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Coordinating conjunction",
+     "def": "a word that links phrases and clauses in such a way that the elements have equal status in meaning; they include conjunctions like ‘and’, ‘or’, ‘but’, ‘so’ and ‘then’."
+    },
+    {
+     "word": "FANBOYS",
+     "def": "an acronym that stands for common coordinating conjunctions – ‘for’, ‘and’, ‘nor’, ‘but’, ‘or’, ‘yet’, ‘so’."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews writing compound sentences using ‘so’ and ‘or’. The teacher introduces coordinating conjunctions using the acronym FANBOYS. Students will list coordinating conjunctions and will use them to complete sentences."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "writing compound sentences using conjunctions.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Coordinating conjunction:** a word that links phrases and clauses in such a way that the elements have equal status in meaning; they include conjunctions like ‘and’, ‘or’, ‘but’, ‘so’ and ‘then’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**FANBOYS:** an acronym that stands for common coordinating conjunctions – ‘for’, ‘and’, ‘nor’, ‘but’, ‘or’, ‘yet’, ‘so’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboards and red, green and black markers",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Coordinating conjunctions FANBOYS 1’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP7-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and red, green and black markers",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning about coordinating conjunctions.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a coordinating conjunction.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can use the pneumonic FANBOYS to list coordinating conjunctions.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can complete sentences with coordinating conjunctions.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Coordinating conjunctions FANBOYS 1’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP7-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to combine one pair of sentences using ‘so’ or ‘or’ to make a compound sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Coordinating conjunctions FANBOYS 1’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP7-SR1) and **read aloud** the definition of a coordinating conjunction:"
+           },
+           {
+            "t": "li",
+            "text": "‘Coordinating conjunctions are words that link phrases and clauses in such a way that the elements have equal importance in meaning. They include conjunctions like ‘and’, ‘or’, ‘but’, ‘so’ and ‘then’.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definition."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that each part of the sentence (before and after the conjunction) carries equal importance, for example:"
+           },
+           {
+            "t": "li",
+            "text": "It is going to rain.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "We will get wet.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud:**"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** to the students how each coordinating conjunction links two clauses of equal value, for example:"
+           },
+           {
+            "t": "li",
+            "text": "I like to ride my bike.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "I enjoy getting fit.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the sentence and acronym FANBOYS on slide 9."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the coordinating conjunction represented by each letter in FANBOYS and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **choral read** the FANBOYS words."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction, coordinating conjunctions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to choose the most appropriate coordinating conjunction to complete each sentence on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definition and example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the missing coordinating conjunctions."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **choral read** the FANBOYS conjunctions."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **choral read** each example sentence, adding the missing conjunction each time."
+           },
+           {
+            "t": "p",
+            "text": "**Display** completed sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and read aloud the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show FANBOYS words written on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the words on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and read aloud the instruction, coordinating conjunctions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to list the coordinating conjunctions represented by FANBOYS?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to choose the correct coordinating conjunction to complete a sentence?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a coordinating conjunction?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘The forecast said rain, ____ I will carry an umbrella.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the missing coordinating conjunction to complete the sentence on their whiteboards (so)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Writing routine: Expanding sentences’ (Key resource 6)](https://eduvic.sharepoint.com/:w:/r/sites/ArcLearning/Shared%20Documents/General/Content/Lesson%20Plans/Arc%20imports/English/1.%20English%20sequences%20for%20editing/1.%20Literacy%20Skills/Seq03_Increasing_variety%C2%A0in_sentence_writing_1/Key%20resources/KeyResource06_Writing_routine_expanding_sentences_E_SGL_S3A.docx?d=wcdecb9a7c40549a990e327b58f3454a2&csf=1&web=1&e=fiLT7f) for students to undertake further practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP07",
+   "folder": "LP07_Coordinating_conjunctions_FANBOYS_1",
+   "resources": [
+    {
+     "file": "Resource01_Coordinating_conjunctions_FANBOYS_1_E_SGL_S3A_LP07.pptx",
+     "title": "Resource 0:1 Coordinating conjunctions FANBOYS 1 E SGL S3A LP07",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Coordinating conjunctions FANBOYS",
+     "Write the words FANBOYS stands for:",
+     "for",
+     "so",
+     "and",
+     "____ ____ ____ ____ ____ ____ ____",
+     "nor",
+     "but"
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "of": 10,
+   "title": "Coordinating conjunctions FANBOYS 2",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 8 of 10"
+   },
+   "objectives": [
+    "We are learning to expand sentences using coordinating conjunctions."
+   ],
+   "success": {
+    "all": [
+     "I can define a coordinating conjunction.",
+     "I can use the pneumonic FANBOYS to list coordinating conjunctions.",
+     "I can expand sentences using coordinating conjunctions."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Coordinating conjunction",
+     "def": "a word that links phrases and clauses in such a way that the elements have equal status in meaning; they include conjunctions like ‘and’, ‘or’, ‘but’, ‘so’ and ‘then’."
+    },
+    {
+     "word": "FANBOYS",
+     "def": "an acronym that stands for common coordinating conjunctions – ‘for’, ‘and’, ‘nor’, ‘but’, ‘or’, ‘yet’, ‘so’."
+    }
+   ],
+   "codes": [
+    "VC2E2LA06"
+   ],
+   "contentDescriptions": [
+    "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences using coordinating conjunctions (FANBOYS). The teacher introduces writing sentences with coordinating conjunctions. Students will list coordinating conjunctions and will use them to write sentences."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that connections can be made between ideas by using a compound sentence with 2 or more independent clauses usually linked by a coordinating conjunction (VC2E2LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "coordinating conjunctions (FANBOYS – ‘for’, ‘and’, ‘nor’, ‘but’, ‘or’, ‘yet’, ‘so’).",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Coordinating conjunction:** a word that links phrases and clauses in such a way that the elements have equal status in meaning; they include conjunctions like ‘and’, ‘or’, ‘but’, ‘so’ and ‘then’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**FANBOYS:** an acronym that stands for common coordinating conjunctions – ‘for’, ‘and’, ‘nor’, ‘but’, ‘or’, ‘yet’, ‘so’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Coordinating conjunctions FANBOYS 2’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP8-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to expand sentences using coordinating conjunctions.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define a coordinating conjunction.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can use the pneumonic FANBOYS to list coordinating conjunctions.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can expand sentences using coordinating conjunctions.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Coordinating conjunctions FANBOYS 2’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to expand one sentence using coordinating conjunctions."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Coordinating conjunctions FANBOYS 2’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) and **read aloud** the definition of a coordinating conjunction."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definition:"
+           },
+           {
+            "t": "li",
+            "text": "‘Coordinating conjunctions are words that link phrases and clauses in such a way that the elements have equal importance in meaning. They include conjunctions like ‘and’, ‘or’, ‘but’, ‘so’ and ‘then’.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the missing conjunctions from the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Confirm** for the students that each part of the sentence (before and after the conjunction) carries equal importance, for example:"
+           },
+           {
+            "t": "li",
+            "text": "It is going to rain.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "We will get wet.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the sentence and acronym FANBOYS."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the coordinating conjunction represented by each letter in FANBOYS and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **choral read** the FANBOYS words."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction, coordinating conjunctions and sentence starters"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and read aloud the instruction, coordinating conjunctions and sentence starters."
+           },
+           {
+            "t": "p",
+            "text": "**Model** choosing a coordinating conjunction to expand each sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definition and missing words"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** placement of the missing words in the definition:"
+           },
+           {
+            "t": "li",
+            "text": "‘Coordinating conjunctions are words that link phrases and clauses in such a way that the elements have equal status in meaning. They include conjunctions like ‘and’, ‘or’, ‘but’, ‘so’ and ‘then’.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show FANBOYS words written on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the words on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction, coordinating conjunctions and sentence starters"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction, conjunctions and sentence starters."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** a possible sentence using one of the FANBOYS coordinating conjunctions, for example – ‘It is neither too cold, nor too hot today.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand each sentence on their whiteboards, choosing one of the FANBOYS conjunctions."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards and **call on** volunteers to share one of their sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to list the coordinating conjunctions represented by FANBOYS?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to expand a sentence using a coordinating conjunction?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is a coordinating conjunction?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a coordinating conjunction on the whiteboard, for example – ‘so’."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write a sentence using the conjunction, for example – ‘It was late, so we made our way home.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Writing routine: Expanding sentences’ (Key resource 6)](https://eduvic.sharepoint.com/:w:/r/sites/ArcLearning/Shared%20Documents/General/Content/Lesson%20Plans/Arc%20imports/English/1.%20English%20sequences%20for%20editing/1.%20Literacy%20Skills/Seq03_Increasing_variety%C2%A0in_sentence_writing_1/Key%20resources/KeyResource06_Writing_routine_expanding_sentences_E_SGL_S3A.docx?d=wcdecb9a7c40549a990e327b58f3454a2&csf=1&web=1&e=fiLT7f) for students to undertake further practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP08",
+   "folder": "LP08_Coordinating_conjunctions_FANBOYS_2",
+   "resources": [
+    {
+     "file": "Resource01_Coordinating_conjunctions_FANBOYS_2_E_SGL_S3A_LP08.pptx",
+     "title": "Resource 0:1 Coordinating conjunctions FANBOYS 2 E SGL S3A LP08",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Coordinating conjunctions FANBOYS",
+     "Write the words FANBOYS stands for:",
+     "nor",
+     "but",
+     "and",
+     "or",
+     "yet",
+     "so"
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "of": 10,
+   "title": "Commas",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 9 of 10"
+   },
+   "objectives": [
+    "We are learning to use commas with conjunctions."
+   ],
+   "success": {
+    "all": [
+     "I can identify the conjunction.",
+     "I can add a comma.",
+     "I can write a sentence with the appropriate conjunction and comma."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Conjunction",
+     "def": "used to join 2 simple sentences together."
+    },
+    {
+     "word": "Comma",
+     "def": "a punctuation mark used to separate words, word groups or clauses in a sentence."
+    }
+   ],
+   "codes": [
+    "VC2E2LA10"
+   ],
+   "contentDescriptions": [
+    "Recognise that capital letters are used in titles and commas are used to separate items in lists (VC2E2LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews expanding sentences with coordinating conjunctions (FANBOYS). The teacher introduces correct use of commas in sentences with conjunctions. Students will identify conjunctions and add commas to sentences containing them. They will write sentences containing conjunctions and commas."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Recognise that capital letters are used in titles and commas are used to separate items in lists (VC2E2LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "coordinating conjunctions (FANBOYS – ‘for’, ‘and’, ‘nor’, ‘but’, ‘or’, ‘yet’, ‘so’)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "commas as a form of punctuation.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Conjunction:** used to join 2 simple sentences together.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Comma:** a punctuation mark used to separate words, word groups or clauses in a sentence.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Commas’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP9-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use commas with conjunctions.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the conjunction.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can add a comma.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a sentence with the appropriate conjunction and comma.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Commas’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP9-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to expand one sentence using coordinating conjunction."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Commas’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP9-SR1) and **read aloud** the definition of a conjunction and a comma."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "A conjunction is a word used to join 2 simple sentences together.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A comma is a punctuation mark used to separate words, word groups or clauses in a sentence.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and read aloud the explanation of when a comma is used with a conjunction."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** we use a comma before a conjunction when the conjunction is used to join 2 simple sentences that both make sense on their own."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the conjunction in each sentence and tell where the comma should go."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instruction, coordinating conjunctions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to combine the simple sentences using an appropriate conjunction with a comma before it."
+           },
+           {
+            "t": "p",
+            "text": "**Display** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the definition with gaps."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the missing words in the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "‘A conjunction is a word used to join 2 ________ ___________ together.’ (simple sentences)",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "‘A comma is a ___________mark used to separate words, word groups or clauses in a sentence.’ (punctuation)",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share the words they think are missing."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction and sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** a possible combined sentence and explain detail of the comma."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and simple sentences:"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the conjunction in a sentence and add a comma before it?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write a sentence with appropriate conjunction and comma?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and example sentences."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: How is a comma used with a conjunction?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘The washing is done but it is still wet.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence, underline the conjunction and add a comma."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 16.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP09",
+   "folder": "LP09_Commas",
+   "resources": [
+    {
+     "file": "Resource01_Commas_E_SGL_S3A_LP09.pptx",
+     "title": "Resource 0:1 Commas E SGL S3A LP09",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Using a comma before a conjunction",
+     "Complete the sentence:",
+     "comma",
+     "We use a _________ before a ______________ when the conjunction is used to join two simple sentences.",
+     "conjunction",
+     "Underline the conjunction and add a comma to the sentence:",
+     ",",
+     ","
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "of": 10,
+   "title": "Editing sentences for correct punctuation",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Increasing variety in sentence writing 1",
+    "Lesson number": "Lesson 10 of 10"
+   },
+   "objectives": [
+    "We are learning to edit sentences for correct punctuation."
+   ],
+   "success": {
+    "all": [
+     "I can edit sentences to add commas.",
+     "I can edit sentences to add appropriate boundary punctuation."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Comma",
+     "def": "a punctuation mark used to separate words, word groups or clauses in a sentence."
+    },
+    {
+     "word": "Boundary punctuation",
+     "def": "the punctuation used to show where a sentence begins and ends."
+    }
+   ],
+   "codes": [
+    "VC2E1LA10",
+    "VC2E2LA10"
+   ],
+   "contentDescriptions": [
+    "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+    "Recognise that capital letters are used in titles and commas are used to separate items in lists (VC2E2LA10)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews comma use with conjunctions in sentences. The teacher introduces editing sentences for use of commas and correct boundary punctuation. Students will edit sentences to add commas and sentence type boundary punctuation."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that written language uses punctuation such as full stops, question marks and exclamation marks, and uses capital letters for proper nouns (VC2E1LA10)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Recognise that capital letters are used in titles and commas are used to separate items in lists (VC2E2LA10)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "coordinating conjunctions (FANBOYS – ‘for’, ‘and’, ‘nor’, ‘but’, ‘or’, ‘yet’, ‘so’)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "commas as a form of punctuation",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "use of commas with coordinating conjunctions in sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Comma:** a punctuation mark used to separate words, word groups or clauses in a sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Boundary punctuation:** the punctuation used to show where a sentence begins and ends.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Editing sentences for correct punctuation’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP10-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to edit sentences for correct punctuation.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can edit sentences to add commas.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit sentences to add appropriate boundary punctuation.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Editing sentences for correct punctuation’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP10-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write one sentence and add a comma before the conjunction."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read** aloud and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Editing sentences for correct punctuation’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-LP10-SR1) and **read aloud** the definitions for a comma and boundary punctuation."
+           },
+           {
+            "t": "p",
+            "text": "**Choral read** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "A comma is a punctuation mark used to separate words, word groups or clauses in a sentence.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Boundary punctuation is the punctuation used to show where a sentence begins and ends.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the information."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read the example sentences"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** the use of the conjunction to join the sentences and placement of the comma before it."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the information."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** a volunteer to read each example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** the use of boundary punctuation in each sentence type."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to correct the first 2 examples and **write** the third on the whiteboard."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with slide 11, this time correcting boundary punctuation."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the definitions and missing words."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify placement of missing words in the sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show 1, 2 or 3 fingers to indicate which of the words fits in each space."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the information and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the important punctuation each example sentence shows. For example, when we use a conjunction to join 2 simple sentences, we place a comma before the conjunction."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **share** where a comma should be placed in the first 2 examples and **write** the third on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses to the first 2 examples and show whiteboards for the third."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **repeat** the procedure, this time asking students to correct boundary punctuation."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to **check for understanding** and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit a sentence to add a comma before a conjunction?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit a sentence to add correct boundary punctuation?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence to be edited on the whiteboard, for example – the pig was still a baby but it was huge"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence and edit to correct punctuation (The pig was still a baby, but it was huge!)"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use the [‘Post-assessment: Increasing variety in sentence writing 1’ (Key resource 2)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR2) after the sequence to measure student learning growth and evaluate progress against the targeted skills.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Increasing variety in sentence writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Increasing variety in sentence writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S3A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L01-S03-increasing-variety-in-sentence-writing-1/LP10",
+   "folder": "LP10_Edit_sentences_correct_punctuation",
+   "resources": [
+    {
+     "file": "Resource01_Editing_sentences_correct_punctuation_E_SGL_S3A_LP10.pptx",
+     "title": "Resource 0:1 Editing sentences correct punctuation E SGL S3A LP10",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Editing sentences",
+     "Edit to add a comma:",
+     ",",
+     ",",
+     ",",
+     "Edit to add appropriate boundary punctuation:",
+     "P",
+     "."
+    ]
+   ]
+  }
+ ],
+ "issues": []
+}

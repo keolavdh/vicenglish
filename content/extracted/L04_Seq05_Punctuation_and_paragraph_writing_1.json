@@ -1,0 +1,5955 @@
+{
+ "id": "E-L04-S05-punctuation-and-paragraph-writing-1",
+ "kind": "skills",
+ "seq": 5,
+ "title": "Punctuation and paragraph writing 1",
+ "levels": [
+  "L4"
+ ],
+ "pack": "L04_Seq05_Punctuation_and_paragraph_writing_1.zip",
+ "copyright": "© State of Victoria (Department of Education) 2026",
+ "codes": [
+  "VC2E4LA11",
+  "VC2E4LA12",
+  "VC2E3LA12",
+  "VC2E5LA06",
+  "VC2E5LA09"
+ ],
+ "mentorText": null,
+ "overview": {
+  "file": "Literacy_Sequence_overview_E_SGL_S5A.pdf"
+ },
+ "resources": [
+  {
+   "file": "KeyResource1_Pre_assessment_E_SGL_S5A.docx",
+   "title": "Key resource 1: Pre assessment E SGL S5A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource2_Post_assessment_E_SGL_S5A.docx",
+   "title": "Key resource 2: Post assessment E SGL S5A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource3_Independent_practice_workbook_E_SGL_S5A.docx",
+   "title": "Key resource 3: Independent practice workbook E SGL S5A",
+   "kind": "document"
+  },
+  {
+   "file": "KeyResource4_Key_skills_summary_E_SGL_S5A.docx",
+   "title": "Key resource 4: Key skills summary E SGL S5A",
+   "kind": "document"
+  },
+  {
+   "file": "Literacy_Sequence_overview_E_SGL_S5A.pdf",
+   "title": "Literacy Sequence overview E SGL S5A",
+   "kind": "overview"
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "of": 11,
+   "title": "Use direct speech in writing",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 1 of 11"
+   },
+   "objectives": [
+    "We are learning to use direct speech to record a speaker’s exact words."
+   ],
+   "success": {
+    "all": [
+     "I can identify the features of direct speech (spoken words, quotation marks, commas, speaker tags).",
+     "I can edit a sentence to add direct speech.",
+     "I can write a sentence with direct speech."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Direct speech",
+     "def": "when we show exactly what someone is saying by writing their words inside quotation marks."
+    },
+    {
+     "word": "Quotation marks",
+     "def": "special punctuation marks that look like two little lines, like this: “ ”. We use them to show the exact words someone says or to mark titles of short works like stories or songs."
+    },
+    {
+     "word": "Speaker tag",
+     "def": "a short phrase or word used to identify the speaker in a dialogue or conversation, typically before the quoted speech."
+    }
+   ],
+   "codes": [
+    "VC2E4LA11",
+    "VC2E4LA12"
+   ],
+   "contentDescriptions": [
+    "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)",
+    "Explore how quoted (direct) and reported (indirect) speech are used (VC2E4LA12)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews sentence type boundary punctuation. The teacher introduces the conventions of direct speech. Students will identify the features of direct speech and will edit and write sentences containing direct speech."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Explore how quoted (direct) and reported (indirect) speech are used (VC2E4LA12)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "sentence type boundary punctuation",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "independent and dependent clauses",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "use of conjunctions to join clauses.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Direct speech**: when we show exactly what someone is saying by writing their words inside quotation marks.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Quotation marks**: special punctuation marks that look like two little lines, like this: “ ”. We use them to show the exact words someone says or to mark titles of short works like stories or songs.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Speaker tag**: a short phrase or word used to identify the speaker in a dialogue or conversation, typically before the quoted speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Use direct speech in writing’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP1-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use direct speech to record a speaker’s exact words.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the features of direct speech (spoken words, quotation marks, commas, speaker tags).",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to add direct speech.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a sentence with direct speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Use direct speech in writing’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP1-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write each sentence and correctly punctuate."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7 of [‘Use direct speech in writing’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP1-SR1) and **read aloud** the definitions."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **read aloud** the information and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** each feature of direct speech on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and read aloud the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying each of the features in the example quotation."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that if the speaker tag comes first, it is followed by a comma. A full stop is then placed at the end of the quotation."
+           },
+           {
+            "t": "p",
+            "text": "**Display** each feature on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the instructions and example."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** rewriting the sentence to add features of direct speech (quotation marks, comma) plus underlined speaker tag (remarked Kia)."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the punctuated sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to quick write a direct speech reply and write it on the whiteboard, for example – “Oh that’s nice. Whose party is it?” asked Renee."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** quick editing to make sure the quotation is punctuated correctly."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slides 13 and 14. **Read aloud** the definitions and ask the students to identify missing words to complete each one."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify each of the features in the example quotation."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** direct speech features on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instructions and example."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answer on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write and edit a quick reply on their whiteboards, for example – ‘Ok, but you need to be quick!’ replied Harry."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example response on the slide – ‘Come on, hurry up then,’ replied Harry."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 19 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the features of direct speech?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with direct speech and punctuate them correctly?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What are the features of direct speech?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence three ways on the whiteboard with different punctuation each time, for example:"
+           },
+           {
+            "t": "li",
+            "text": "“The boy said I’m stuck in the mud.”",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "“The boy said”, I’m stuck in the mud.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The boy said, “I’m stuck in the mud.”",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show thumbs up or thumbs down to identify the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by monitoring student responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use the ‘[Pre-assessment: Punctuation and paragraph writing 1’ (Key resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR1) to identify skill gaps and measure learning growth throughout the sequence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 19.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP01",
+   "folder": "LP01_Use_direct_speech_in_writing",
+   "resources": [
+    {
+     "file": "Resource1_Use_direct_speech_writing_E_SGL_S5A_LP01.pptx",
+     "title": "Resource 1: Use direct speech writing E SGL S5A LP01",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Direct speech Name _______",
+     "Write the sentence and label the features of direct speech:",
+     "“It is extremely cold tonight,” shivered Tom.",
+     "speaker tag",
+     "Rewrite these examples of direct speech and correctly punctuate:",
+     "“There is a parcel at the door,” shouted Sam.",
+     "Henry asked, “Are you ready yet?”",
+     "“I can’t see the rainbow,” Fiona said sadly."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "of": 11,
+   "title": "Use indirect speech in writing",
+   "meta": {
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 2 of 11"
+   },
+   "objectives": [
+    "We are learning to use indirect speech to report what a speaker has said."
+   ],
+   "success": {
+    "all": [
+     "I can identify the features of indirect speech (report of what someone has said, no quotation marks).",
+     "I can edit a sentence to add indirect speech.",
+     "I can write a sentence with indirect speech."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Direct speech",
+     "def": "when we show exactly what someone is saying by writing their words inside quotation marks."
+    },
+    {
+     "word": "Indirect speech",
+     "def": "when we report what someone else says without using their exact words and without quotation marks."
+    }
+   ],
+   "codes": [
+    "VC2E4LA11",
+    "VC2E4LA12"
+   ],
+   "contentDescriptions": [
+    "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)",
+    "Explore how quoted (direct) and reported (indirect) speech are used (VC2E4LA12)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews features of direct speech and sentence type boundary punctuation. The teacher introduces the conventions of indirect speech. Students will identify the features of indirect speech and will edit and write sentences containing indirect speech."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Explore how quoted (direct) and reported (indirect) speech are used (VC2E4LA12)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "verbs",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "features of direct speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Direct speech**: when we show exactly what someone is saying by writing their words inside quotation marks.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Indirect speech**: when we report what someone else says without using their exact words and without quotation marks.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Use indirect speech in writing’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP2-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use indirect speech to report what a speaker has said.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the features of indirect speech (report of what someone has said, no quotation marks).",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to add indirect speech.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a sentence with indirect speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Use indirect speech in writing’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP2-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write each sentence and correctly punctuate**.**"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to identify the sentence that is correctly punctuated."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Use indirect speech in writing’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP2-SR1) and **read aloud** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "Direct speech is when we show exactly what someone is saying by writing their words inside quotation marks.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Indirect speech is when we report what someone else says without using their exact words and without quotation marks.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the information and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction and example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify each speech type by the features you can see in each sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instructions and example."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** rewriting the sentence to add features of indirect speech (capital letter, full stop and no quotation marks)."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the punctuated sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to quick write an indirect speech reply and write it on the whiteboard, for example – ‘I said we would miss him.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** quick editing to make sure the quotation is punctuated correctly."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example on the slide – ‘I told him I would let the coach know.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15. **Read aloud** the definition and ask the students to identify missing words to complete each one."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instruction and example sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify each speech type by the features they can see."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** speech types on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions and example."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answer on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write and edit a quick reply on their whiteboards, for example – ‘I told her I had it in my diary.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example response on the slide – I thanked her and said I had forgotten."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 20 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the features of indirect speech?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with indirect speech and punctuate them correctly?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers and example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What are the features of indirect speech?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence three ways on the whiteboard with different punctuation each time, for example:"
+           },
+           {
+            "t": "li",
+            "text": "Raphael said “he could smell smoke.”",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Raphael said he could smell smoke.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "“Raphael said he could smell smoke.”",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show thumbs up or thumbs down to identify the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by monitoring student responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the ‘[Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 20.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP02",
+   "folder": "LP02_Use_indirect_speech_in_writing",
+   "resources": [
+    {
+     "file": "Resource1_Use_indirect_speech_writing_E_SGL_S5A_LP02.pptx",
+     "title": "Resource 1: Use indirect speech writing E SGL S5A LP02",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Indirect speech",
+     "Write the sentence and label the features of indirect speech:",
+     "I replied that I wouldn’t be able to make it on Saturday.",
+     "Rewrite these examples of indirect speech and correctly punctuate:",
+     "Fatima said the power had gone out.",
+     "Kim told Ashanti that she was sick today.",
+     "We explained that some of the group were",
+     "missing."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "of": 11,
+   "title": "Convert direct to indirect speech and vice versa",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 3 of 11"
+   },
+   "objectives": [
+    "We are learning to convert direct to indirect speech and vice versa."
+   ],
+   "success": {
+    "all": [
+     "I can define direct and indirect speech.",
+     "I can edit a sentence to convert direct to indirect speech.",
+     "I can edit a sentence to convert indirect to direct speech."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Direct speech",
+     "def": "when we show exactly what someone is saying by writing their words inside quotation marks."
+    },
+    {
+     "word": "Indirect speech",
+     "def": "when we report what someone else says without using their exact words and without quotation marks."
+    }
+   ],
+   "codes": [
+    "VC2E4LA11",
+    "VC2E4LA12"
+   ],
+   "contentDescriptions": [
+    "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)",
+    "Explore how quoted (direct) and reported (indirect) speech are used (VC2E4LA12)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews features of direct and indirect speech. The teacher introduces converting direct and indirect speech. Students will edit sentences to convert one speech type to the other."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Explore how quoted (direct) and reported (indirect) speech are used (VC2E4LA12)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "features of direct speech",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "features of indirect speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Direct speech**: when we show exactly what someone is saying by writing their words inside quotation marks.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Indirect speech**: when we report what someone else says without using their exact words and without quotation marks.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Convert direct to indirect speech and vice versa’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP3-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to convert direct to indirect speech and vice versa.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define direct and indirect speech.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to convert direct to indirect speech.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to convert indirect to direct speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Convert direct to indirect speech and vice versa’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP3-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write the sentence that is correctly punctuated on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answer on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the practice on slide 5."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Convert direct to indirect speech and vice versa’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP3-SR1) and **choral read** the definitions."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instructions and example sentence"
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the features of direct speech and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **repeat the procedure** to identify the features of indirect speech."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the features of indirect speech and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instructions and example."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** rewriting the sentence with indirect speech – ‘Mum said after one more swim, it was time to go home.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the adapted sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to convert the indirect speech to direct speech, for example – ‘Thank you for coming to my party Marsha,’ said Hayley."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the definition and ask the students to **Pair-Share** the missing words to complete each one (accepting approximations of the exact wording)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking all students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share features with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** features on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **repeat** the procedure to identify the features of indirect speech."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide – ‘Miles commanded his dog Jasper to sit.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and read aloud."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide – ‘I can see the station,’ said Maya."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 20 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the features of direct and indirect speech?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to convert one speech type to the other?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** example sentences on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is direct speech?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with the question: What is indirect speech?"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** three sentences on the whiteboard:"
+           },
+           {
+            "t": "li",
+            "text": "Tiarn said she was very hungry.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Fran jumped when the bird flew in front of her.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Dad called, “Come quickly to see the kangaroo.”",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show thumbs up or thumbs down to identify which sentence shows direct speech, which shows indirect speech and which shows neither speech type."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by monitoring student responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 20.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP03",
+   "folder": "LP03_Convert_direct_indirect_speech",
+   "resources": [
+    {
+     "file": "Resource1_Convert_direct_speech_indirect_speech_E_SGL_S5A_LP03.pptx",
+     "title": "Resource 1: Convert direct speech indirect speech E SGL S5A LP03",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Converting direct and indirect speech",
+     "Convert each sentence to the opposite speech type:",
+     "Marco offered to make tacos for dinner.",
+     "“Can I try these shoes on?” asked Amy.",
+     "Mum told George his keys were on the table.",
+     "“I am learning to paint with water colours,”",
+     "explained Tom."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "of": 11,
+   "title": "Punctuate sentences with direct and indirect speech",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 4 of 11"
+   },
+   "objectives": [
+    "We are learning to correctly punctuate sentences with direct and indirect speech."
+   ],
+   "success": {
+    "all": [
+     "I can identify punctuation needed for direct speech.",
+     "I can identify punctuation needed for indirect speech.",
+     "I can correctly punctuate sentences with direct and indirect speech."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Direct speech",
+     "def": "when we show exactly what someone is saying by writing their words inside quotation marks."
+    },
+    {
+     "word": "Indirect speech",
+     "def": "when we report what someone else says without using their exact words and without quotation marks."
+    }
+   ],
+   "codes": [
+    "VC2E4LA11"
+   ],
+   "contentDescriptions": [
+    "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews features of direct speech, plus converting direct and indirect speech. The teacher introduces correctly punctuating sentences with direct and indirect speech. Students will identify correctly punctuated sentences and will edit sentences to add correct punctuation."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that punctuation signals dialogue through quotation marks and that dialogue follows conventions for the use of capital letters, commas and boundary punctuation (VC2E4LA11)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "features of direct speech",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "features of indirect speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Direct speech**: when we show exactly what someone is saying by writing their words inside quotation marks.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Indirect speech**: when we report what someone else says without using their exact words and without quotation marks.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Punctuate sentences with direct and indirect speech’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP4-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to correctly punctuate sentences with direct and indirect speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify punctuation needed for direct speech.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can identify punctuation needed for indirect speech.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can correctly punctuate sentences with direct and indirect speech.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Punctuate sentences with direct and indirect speech’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP4-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write the sentence that is correctly punctuated on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to convert one sentence to the opposite speech type."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Punctuate sentences with direct and indirect speech’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP4-SR1) and **choral read** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "Direct speech is when we show exactly what someone is saying by writing their words inside quotation marks.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Indirect speech is when we report what someone else says without using their exact words and without quotation marks.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify features of each speech type and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instructions and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the features of direct speech and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **repeat** the procedure to identify the features of indirect speech."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the features of indirect speech and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instructions and examples."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** identifying the correct sentences and reasons why (sentences 2 and 3)."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the direct speech in the sentence, then **model** correctly punctuating it on the whiteboard – Joe asked, ‘Is anyone free to help me fix my bike?’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for the sentence with indirect speech on slide 13:"
+           },
+           {
+            "t": "li",
+            "text": "my sister told me she loved the movie and I should see it (Answer: My sister told me she loved the movie and I should see it.)",
+            "depth": 0
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share features with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** features on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **repeat** the procedure to identify the features of indirect speech."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show thumbs up or thumbs down for correctly punctuated sentences (1 and 4)."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and read aloud."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the correctly punctuated sentence on the slide:"
+           },
+           {
+            "t": "li",
+            "text": "Oliver whispered, ‘I think we are lost.’",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for the sentence with indirect speech on slide 19:"
+           },
+           {
+            "t": "li",
+            "text": "sofia asked if she could get a drink before leaving (Answer: Sofia asked if she could get a drink before leaving.)",
+            "depth": 0
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 21 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to correctly punctuate sentences with direct speech?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to correctly punctuate sentences with indirect speech?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What are the features of direct speech?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with the question: What are the features of indirect speech?"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Say** a sentence, for example – ‘Jacinta said she was feeling tired.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify whether the sentence shows direct or indirect speech and explain how they know."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** with a second sentence, for example:"
+           },
+           {
+            "t": "li",
+            "text": "James said, ‘Let’s go out for pizza.”",
+            "depth": 0
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 21.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP04",
+   "folder": "LP04_Punctuate_direct_indirect_speech",
+   "resources": [
+    {
+     "file": "Resource1_Punctuate_direct_indirect_speech_E_SGL_S5A_LP04.pptx",
+     "title": "Resource 1: Punctuate direct indirect speech E SGL S5A LP04",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Punctuating direct and indirect speech",
+     "Write each sentence with correct punctuation:",
+     "“We can go to the movies tomorrow,” said Jen.",
+     "Emily questioned if she was allowed to join the group.",
+     "“Any more washing?” asked Dad.",
+     "Ben said he thought it was time to leave."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "of": 11,
+   "title": "Use possessive apostrophes for single possession",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 5 of 11"
+   },
+   "objectives": [
+    "We are learning to use apostrophe + ‘s’ to show single possession."
+   ],
+   "success": {
+    "all": [
+     "I can identify the apostrophe + ‘s’ added to a noun.",
+     "I can edit a sentence to add apostrophe + ‘s’ to show single possession.",
+     "I can write a sentence with apostrophe + ‘s’ to show single possession."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Apostrophe",
+     "def": "a punctuation mark used to indicate either possession or the omission of letters or numbers."
+    },
+    {
+     "word": "Possession",
+     "def": "refers to the state of having, owning or controlling something."
+    },
+    {
+     "word": "Singular possession",
+     "def": "ownership or possession by a single person, place, thing or idea."
+    }
+   ],
+   "codes": [
+    "VC2E3LA12"
+   ],
+   "contentDescriptions": [
+    "Understand that apostrophes signal missing letters in contractions, and how apostrophes are used to show singular and plural possession in regular and irregular nouns (VC2E3LA12)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews sentence boundary punctuation, and punctuating sentences with both direct and indirect speech. The teacher introduces possessive apostrophes for single possession. Students will identify apostrophe and ‘s’ added to a singular noun. They will edit sentences to add apostrophe and ‘s’ and will write sentences showing single possession."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that apostrophes signal missing letters in contractions, and how apostrophes are used to show singular and plural possession in regular and irregular nouns (VC2E3LA12)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a noun is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Apostrophe**: a punctuation mark used to indicate either possession or the omission of letters or numbers.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Possession**: refers to the state of having, owning or controlling something.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Singular possession**: ownership or possession by a single person, place, thing or idea.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Use possessive apostrophes for single possession’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP4-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use apostrophe + ‘s’ to show single possession.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify the apostrophe + ‘s’ added to a noun.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to add apostrophe + ‘s’ to show single possession.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a sentence with apostrophe + ‘s’ to show single possession.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Use possessive apostrophes for single possession’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP4-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write each sentence and correctly punctuate."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write and correctly punctuate one sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Use possessive apostrophes for single possession’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP4-SR1) and **read aloud** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "An apostrophe is a punctuation mark used to indicate either possession or the omission of letters or numbers.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Possession refers to the state of having, owning or controlling something.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Singular possession is ownership or possession by a single person, place, thing or idea.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the information and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** to demonstrate use of apostrophe + ‘s’ for singular possession."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students how the sentence can be shortened but carry the same meaning with use of apostrophe + ‘s’."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Model** rewriting the sentence and using apostrophe + ‘s’: ‘Gino’s glasses are lost.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and read aloud the instruction."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** using some/all of the information on the slide to write a sentence with apostrophe + ‘s’ showing possession, for example – ‘Bonza’s walk happens every day.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15. **Read aloud** the definitions and missing words."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the missing words they think are needed to complete each definition."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** completed definitions on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show thumbs up or thumbs down as the words ‘cake’ and ‘candles’ are used in different positions to complete the final sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by monitoring students responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show sentences on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answer on the slide – ‘Angel’s friends play with her.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide – ‘Carla’s yoga teacher helps her learn.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 20 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit sentences to include apostrophe + ‘s’ for single possession?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with apostrophe + ‘s’ for single possession?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: How is an apostrophe + ‘s’ used to show single possession?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Say** a noun and an item belonging to the noun, for example, ‘dog’, ‘bone’."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use the words to write a sentence with apostrophe + ‘s’ showing possession on their whiteboards, for example – ‘The dog’s bone was buried.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show whiteboards and share responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 20.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP05",
+   "folder": "LP05_Use_possessive_apostrophes_single",
+   "resources": [
+    {
+     "file": "Resource1_Use_possessive_apostrophes_single_E_SGL_S5A_LP05.pptx",
+     "title": "Resource 1: Use possessive apostrophes single E SGL S5A LP05",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Apostrophe + ‘s’ for single possession",
+     "Edit the sentences to add apostrophe + ‘s’ to show possession:",
+     "The farmer’s old barn fell down.",
+     "The restaurant’s menu changes monthly.",
+     "Write a sentence with apostrophe + ‘s’ to show possession for each picture:",
+     "Jordana",
+     "Jack",
+     "rock pile"
+    ],
+    [
+     "Some text in this resource has been partially created using generative artificial intelligence.​"
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "of": 11,
+   "title": "Use possessive apostrophes for plural possession (regular plurals)",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 6 of 11"
+   },
+   "objectives": [
+    "We are learning to use possessive apostrophes to show regular plural possession."
+   ],
+   "success": {
+    "all": [
+     "I can identify an apostrophe added to a regular plural noun.",
+     "I can edit a sentence to add an apostrophe to show plural possession.",
+     "I can write a sentence with possessive apostrophe showing plural possession."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Plural possession",
+     "def": "refers to showing ownership or possession when the noun is plural."
+    },
+    {
+     "word": "Regular plural noun",
+     "def": "refers to more than one person, animal, place, thing or idea and is created by adding the letters ‘s’ or ‘es’ to the end of a noun (examples: cats, buses, tables)."
+    }
+   ],
+   "codes": [
+    "VC2E3LA12"
+   ],
+   "contentDescriptions": [
+    "Understand that apostrophes signal missing letters in contractions, and how apostrophes are used to show singular and plural possession in regular and irregular nouns (VC2E3LA12)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews direct speech and possessive apostrophe + ‘s’ for single possession. The teacher introduces possessive apostrophes for plural possession with regular plural nouns. Students will edit sentences to add apostrophes showing plural possession. They will write sentences with possessive apostrophes for regular plural nouns."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that apostrophes signal missing letters in contractions, and how apostrophes are used to show singular and plural possession in regular and irregular nouns (VC2E3LA12)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a noun is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "what an apostrophe is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Plural possession**: refers to showing ownership or possession when the noun is plural.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "**Regular plural noun**: refers to more than one person, animal, place, thing or idea and is created by adding the letters ‘s’ or ‘es’ to the end of a noun (examples: cats, buses, tables).",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Use possessive apostrophes for plural possession (regular plurals)’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP6-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use possessive apostrophes to show regular plural possession.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify an apostrophe added to a regular plural noun.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can edit a sentence to add an apostrophe to show plural possession.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a sentence with possessive apostrophe showing plural possession.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Use possessive apostrophes for plural possession (regular plurals)’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP6-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write the sentence that is correctly punctuated."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to show thumbs up or thumbs down to find the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Use possessive apostrophes for plural possession (regular plurals)’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP6-SR1) and **read aloud** the definitions:"
+           },
+           {
+            "t": "li",
+            "text": "Plural possession refers to showing ownership or possession when the noun is plural. A plural noun can be regular or irregular.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A regular plural noun refers to more than one person, animal, place, thing or idea and is created by adding the letter ‘s’ or ‘es’ to the end of the noun.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the information and example."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** to demonstrate use of apostrophe for plural possession."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instruction and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to rewrite the sentence, including an apostrophe to show possession – ‘The umbrellas’ colours brightened the dreary day.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the edited sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instruction and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use some/all of the information on the slide to write a sentence with apostrophe showing possession, for example – ‘The students’ history exam was timed.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14. **Read aloud** the definitions and example words with missing letters."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the missing letters (‘s’ or ‘es’) needed to make each word plural."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** completed words on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to show thumbs up or thumbs down as the words ‘trees’ and ‘leaves’ are used in different positions to complete the final sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by monitoring students responses."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show sentences on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the answer on the slide – ‘The cabs’ colour is bright yellow.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud**."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide – ‘The flowers’ petals are beautiful colours.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 19 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit sentences to include an apostrophe for plural possession?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with an apostrophe for plural possession?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: How is an apostrophe used to show plural possession?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Say** a plural noun and something belonging to the noun, for example, ‘horses’, ‘hooves’."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use the words to write a sentence with an apostrophe showing possession on their whiteboards, for example – ‘The horses’ hooves made a noise like thunder.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show whiteboards and share responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 19.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP06",
+   "folder": "LP06_Use_apostrophes_plural_regular",
+   "resources": [
+    {
+     "file": "Resource1_Use_possessive_apostrophes_plural_E_SGL_S5A_LP06.pptx",
+     "title": "Resource 1: Use possessive apostrophes plural E SGL S5A LP06",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Apostrophe for plural possession",
+     "Edit the sentences to add an apostrophe showing plural possession:",
+     "The chickens’ eggs have all been collected.",
+     "All the trains’ carriages are being washed.",
+     "Write a sentence with apostrophe + ‘s’ to show possession for each picture:",
+     "change room",
+     "sisters",
+     "bags"
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "of": 11,
+   "title": "Use possessive apostrophes to show plural possession (irregular plurals)",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 7 of 11"
+   },
+   "objectives": [
+    "We are learning to use possessive apostrophes to show irregular plural possession."
+   ],
+   "success": {
+    "all": [
+     "I can identify an irregular plural noun.",
+     "I can add an apostrophe to an irregular plural noun ending in ‘s’.",
+     "I can add an apostrophe + ‘s’ to an irregular plural noun not ending in ‘s’."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Irregular plural noun",
+     "def": "refers to more than one person, animal, place, thing or idea. Unlike regular plurals, irregular plurals do not become pluralised when ‘s’ or ‘es’ is added to the end."
+    }
+   ],
+   "codes": [
+    "VC2E3LA12"
+   ],
+   "contentDescriptions": [
+    "Understand that apostrophes signal missing letters in contractions, and how apostrophes are used to show singular and plural possession in regular and irregular nouns (VC2E3LA12)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews indirect speech and possessive apostrophes for regular plural possession. The teacher introduces possessive apostrophes for plural possession with irregular plural nouns. Students will add an apostrophe or apostrophe + ‘s’ to irregular plural nouns depending on whether the noun ends in ‘s’ or not."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand that apostrophes signal missing letters in contractions, and how apostrophes are used to show singular and plural possession in regular and irregular nouns (VC2E3LA12)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a noun is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "what an apostrophe is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Irregular plural noun**: refers to more than one person, animal, place, thing or idea. Unlike regular plurals, irregular plurals do not become pluralised when ‘s’ or ‘es’ is added to the end.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Use possessive apostrophes for plural possession (irregular plurals)’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP7-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to use possessive apostrophes to show irregular plural possession.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify an irregular plural noun.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can add an apostrophe to an irregular plural noun ending in ‘s’.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can add an apostrophe + ‘s’ to an irregular plural noun not ending in ‘s’.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Use possessive apostrophes for plural possession (regular plurals)’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP7-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write the sentence that is correctly punctuated."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to show thumbs up or thumbs down to find the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write and correctly punctuate one sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 7."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 of [‘Use possessive apostrophes for plural possession (regular plurals)’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP7-SR1) and **read aloud** the definition and example words."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud** the information and example."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud** the instruction and examples."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the irregular plural noun in the sentence (leaves) and **underline** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Identify** the type of irregular noun and what needs to be added, that is, [irregular plural noun ending with s] ‘ + [belonging], and **circle** it on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that the plural word ‘leaves’ already has an ‘s’ on the end so we just add the apostrophe to show ownership."
+           },
+           {
+            "t": "p",
+            "text": "**Add** the apostrophe and display the edited sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **repeat** the procedure to correctly punctuate the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that this time we need to add an apostrophe + ‘s’ because the plural noun ‘women’ does not end in ‘s’."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the punctuated sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and r**ead aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the missing word(s) from the sentence (apostrophe + ‘s’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** missing words added on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **repeat** the procedure**.**"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group (apostrophe)."
+           },
+           {
+            "t": "p",
+            "text": "**Display** missing word on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions and examples."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show sentences on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answer on the slide – ‘The sheep’s fleeces were collected.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **repeat** the procedure**.**"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example sentence on the slide – ‘The freshly baked loaves’ aroma filled the bakery.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 20 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit sentences to include an apostrophe for plural possession?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write sentences with an apostrophe for plural possession?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: How is an apostrophe used to show plural possession with irregular plurals?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Say** an irregular plural noun and something belonging to the noun, for example, ‘children’, ‘playground’."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to use the words to write a sentence with an apostrophe showing possession on their whiteboards, for example – ‘The children’s playground was full.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show whiteboards and share responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 20.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP07",
+   "folder": "LP07_Use_apostrophes_plural_irregular",
+   "resources": [
+    {
+     "file": "Resource1_Use_possessive_apostrophes_plural_E_SGL_S5A_LP07.pptx",
+     "title": "Resource 1: Use possessive apostrophes plural E SGL S5A LP07",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Irregular plural possession",
+     "Circle the irregular plural noun, then rewrite the sentences to add an apostrophe (and ‘s’ if needed) to show plural possession:",
+     "The knives’ sharp edges were placed face",
+     "down in the dishwasher.",
+     "All the black geese’s legs were bright red.",
+     "The four teams’ results were mixed.",
+     "Our men’s basketball team won the competition.",
+     "The cat discovered the mice’s hiding place."
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "of": 11,
+   "title": "Identify appositives",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 8 of 11"
+   },
+   "objectives": [
+    "We are learning to identify appositives in sentences."
+   ],
+   "success": {
+    "all": [
+     "I can define an appositive.",
+     "I can underline the appositive in a sentence.",
+     "I can tell what the appositive adds or explains."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Appositive",
+     "def": "a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always."
+    }
+   ],
+   "codes": [
+    "VC2E5LA06"
+   ],
+   "contentDescriptions": [
+    "Understand how noun groups can be expanded in a variety of ways to provide a fuller description of a person, place, thing or idea (VC2E5LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews converting direct and indirect speech, plus possessive apostrophes for irregular plural noun possession. The teacher introduces appositives in sentences. Students will identify appositives in sentences and will explain what extra information the appositives add or explain."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand how noun groups can be expanded in a variety of ways to provide a fuller description of a person, place, thing or idea (VC2E5LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "commas",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "boundary punctuation.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Appositive**: a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Identify appositives’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP8-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to identify appositives in sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define an appositive.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can underline the appositive in a sentence.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can tell what the appositive adds or explains.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Identify appositives’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP8-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to convert one sentence to the opposite speech type."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to show thumbs up or thumbs down to find the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Identify appositives’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP8-SR1) and **read aloud** the definition and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the noun (subject) and appositive identified on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Model** identifying the appositive (a stray we found under the shed) and **underline** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the noun (subject) as ‘Milo the cat’."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** to the students that the appositive tells us about Milo’s background which helps explain why it is so special that she is starting to feel at home with her new family."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with the sentence on slide 10."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** each answer on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the first sentence – ‘I am so excited that David, my favourite uncle, is coming to visit.’"
+           },
+           {
+            "t": "p",
+            "text": "**Identify** the noun in the sentence (David) and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the appositive in the sentence (‘my favourite uncle’) and **underline**."
+           },
+           {
+            "t": "p",
+            "text": "**Explain** that the appositive explains the reason for the writer being so excited about the visit. **Display** this on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with the remaining sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the definition and examples."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the missing word(s) from the sentences (next to, comma)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** missing words added on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the appositive in the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group (home grown in my own veggie patch)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** what the appositive adds or explains in the sentence (the appositive explains why the carrots are special – they have been homegrown)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking volunteers and non-volunteers to share their response."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with slide 15, this time asking students to write the sentence and underline the appositive on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show sentences on their whiteboards and share their responses to the questions."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answer on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the first sentence – ‘Lulu, my miniature poodle, sits in her favourite spot every day.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the noun and the appositive in the sentence (‘Lulu’ and ‘my miniature poodle’)."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share and **display** answers on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-share** additional information contained in the appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** information on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure with the remaining sentences on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify the appositive in a sentence?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to tell what the appositive adds or explains?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is an appositive?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence on the whiteboard, for example – ‘The dog, a black poodle, was lost.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write the sentence and underline the appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show whiteboards and share responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP08",
+   "folder": "LP08_Identify_appositives",
+   "resources": [
+    {
+     "file": "Resource1_Identify_appositives_E_SGL_S5A_LP8.pptx",
+     "title": "Resource 1: Identify appositives E SGL S5A LP8",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Identifying appositives",
+     "Underline the appositive in each sentence, then identify the noun and tell what the appositive adds or explains:",
+     "Noun:",
+     "Appositive adds or explains?",
+     "uncle",
+     "Explains why the uncle would make a bed.",
+     "old house",
+     "Explains why the house is special to the family."
+    ],
+    [
+     "Some text in these resources has been partially created by generative artificial intelligence."
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "of": 11,
+   "title": "Expand sentences with appositives",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 9 of 11"
+   },
+   "objectives": [
+    "We are learning to add appositives to sentences."
+   ],
+   "success": {
+    "all": [
+     "I can define an appositive.",
+     "I can expand a sentence to include an appositive."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Appositive",
+     "def": "a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always."
+    }
+   ],
+   "codes": [
+    "VC2E5LA06"
+   ],
+   "contentDescriptions": [
+    "Understand how noun groups can be expanded in a variety of ways to provide a fuller description of a person, place, thing or idea (VC2E5LA06)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews punctuating direct and indirect speech, plus identifying appositives. The teacher introduces expanding sentences with appositives. Students will define an appositive and will expand sentences to include appositives."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand how noun groups can be expanded in a variety of ways to provide a fuller description of a person, place, thing or idea (VC2E5LA06)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a noun is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "what an appositive is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Appositive**: a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Expand sentences with appositives’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP9-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to add appositives to sentences.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define an appositive.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can expand a sentence to include an appositive.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Expand sentences with appositives’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP9-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write and correctly punctuate one sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write one sentence and underline the appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Expand sentences with appositives’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP9-SR1) and **review** the definition and example sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction, sentence and appositives."
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** reading the sentence with each appositive and choosing the appropriate one that fits – ‘The recipe, an old favourite, was enjoyed by everyone.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the completed sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to demonstrate expanding the sentence on the whiteboard to add an appositive, for example – ‘The doctor, a specialist in broken bones, explained my results.’"
+           },
+           {
+            "t": "p",
+            "text": "**Demonstrate** checking for correct punctuation – capital letter, full stop and comma each side of the appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the example on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and r**ead aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** the definition of an appositive and a comma."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their definitions with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** missing words added on the slide and **choral read**."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** the example sentence, **pointing out** the appositive and comma before and after the appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction, sentence and appositives."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the appropriate appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group (‘a leader and protector’)."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the missing word on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instructions and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** a possible appositive to add to the sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to add an appositive of their own to the sentence on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example on the slide – ‘The owl, a nocturnal hunter, is searching for food in the dark.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to add a given appositive to a sentence?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to edit a sentence to add an appositive?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is an appositive?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Say** a sentence, for example – ‘The old man is very kind.’"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to expand the sentence to add an appositive, for example – ‘The old man, our neighbour next door, is very kind.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 16.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP09",
+   "folder": "LP09_Expand_sentences_with_appositives",
+   "resources": [
+    {
+     "file": "Resource1_Expand_sentences_appositives_E_SGL_S5A_LP09.pptx",
+     "title": "Resource 1: Expand sentences appositives E SGL S5A LP09",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Adding appositives to sentences",
+     "Add the appositives to the sentences:",
+     "Appositive:",
+     "a faithful companion",
+     "Appositive:",
+     "our science teacher",
+     "Mrs Hanley plans fun experiments.",
+     "_______________________________"
+    ],
+    [
+     "Some text in these resources has been partially created by generative artificial intelligence."
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "of": 11,
+   "title": "Punctuate sentences with appositives",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 10 of 11"
+   },
+   "objectives": [
+    "We are learning to correctly punctuate sentences with appositives."
+   ],
+   "success": {
+    "all": [
+     "I can identify punctuation needed for an appositive.",
+     "I can correctly punctuate sentences with appositives."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Appositive",
+     "def": "a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always."
+    }
+   ],
+   "codes": [
+    "VC2E5LA09"
+   ],
+   "contentDescriptions": [
+    "Understand how to use commas to indicate prepositional phrases, and how to use apostrophes where there is multiple possession in regular and irregular nouns (VC2E5LA09)"
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews possessive apostrophe + ‘s’ for single possession and using appositives to expand sentences. The teacher introduces correctly punctuating sentences with appositives. Students will identify punctuation needed for sentences with appositives and will correctly punctuate sentences."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand how to use commas to indicate prepositional phrases, and how to use apostrophes where there is multiple possession in regular and irregular nouns (VC2E5LA09)",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what a noun is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "what an appositive is.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Appositive**: a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Punctuate sentences with appositives’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP10-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to correctly punctuate sentences with appositives.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can identify punctuation needed for an appositive.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can correctly punctuate sentences with appositives.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 2,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Punctuate sentences with appositives’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP10-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to show thumbs up or thumbs down to find the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to choose one sentence to expand with an appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 of [‘Punctuate sentences with appositives’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP10-SR1) and **read aloud** the definition and example."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to identify the middle sentence as the one that is correctly punctuated."
+           },
+           {
+            "t": "p",
+            "text": "**Detail** the punctuation needed in the sentence and **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Model** writing the sentence on the whiteboard and adding correct punctuation – ‘The artist, an experienced painter, uses interesting shapes in her work.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the punctuated sentence on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 11 and **read aloud** the instructions and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the punctuated sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and r**ead aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to identify the punctuation in the example sentence, required for a sentence with an appositive."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** punctuation labels on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 15 and **read aloud** the instructions and sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** the answer on the slide – ‘Snuggles, the oldest cat in the pound, was very affectionate.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 16 and **repeat** the procedure, this time asking students to write and punctate the sentence on whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** the punctuated sentence – ‘Blueberries, a favourite in our house, are always in the fridge.’"
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 18 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to identify punctuation needed in sentences with appositives?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to correctly punctuate sentences with appositives?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students the question: What is an appositive?"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to individually share their responses with the group."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Exit ticket"
+           },
+           {
+            "t": "p",
+            "text": "**Write** a sentence with appositive on the whiteboard, for example:"
+           },
+           {
+            "t": "li",
+            "text": "the car a very old ute was stuck on the freeway",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write and correctly punctuate the sentence:"
+           },
+           {
+            "t": "li",
+            "text": "The car, a very old ute, was stuck on the freeway.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show whiteboards and share responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 18.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP10",
+   "folder": "LP10_Punctuate_sentences_appositives",
+   "resources": [
+    {
+     "file": "Resource1_Punctuate_sentences_appositives_E_SGL_S5A_LP10.pptx",
+     "title": "Resource 1: Punctuate sentences appositives E SGL S5A LP10",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Punctuating sentences with appositives",
+     "Identify punctuation needed in sentences with appositives:",
+     "Capital letter at the start.",
+     "____________________________________",
+     "Full stop at the end",
+     "____________________________________",
+     "Comma before and after the appositive.",
+     "____________________________________"
+    ],
+    [
+     "Some text in these resources has been partially created by generative artificial intelligence."
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "of": 11,
+   "title": "Write sentences with appositives",
+   "meta": {
+    "Curriculum area": "English",
+    "Sub-strands": "Language for expressing and developing ideas",
+    "Sequence title": "Punctuation and paragraph writing 1",
+    "Lesson number": "Lesson 11 of 11"
+   },
+   "objectives": [
+    "We are learning to write a sentence with an appositive."
+   ],
+   "success": {
+    "all": [
+     "I can define an appositive.",
+     "I can write a sentence containing an appositive.",
+     "I can correctly punctuate a sentence with an appositive."
+    ]
+   },
+   "vocabulary": [
+    {
+     "word": "Appositive",
+     "def": "a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always."
+    }
+   ],
+   "codes": [
+    "VC2E5LA06"
+   ],
+   "contentDescriptions": [
+    "Understand how noun groups can be expanded in a variety of ways to provide a fuller description of a person, place, thing or idea (VC2E5LA06)."
+   ],
+   "sections": [
+    {
+     "heading": "Lesson overview",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "In this lesson, the teacher reviews possessive apostrophes for plural possession and punctuating sentences with appositives. The teacher introduces writing sentences with appositives. Students will write and correctly punctuate sentences with appositives."
+      }
+     ]
+    },
+    {
+     "heading": "Victorian Curriculum 2.0 content descriptions",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Understand how noun groups can be expanded in a variety of ways to provide a fuller description of a person, place, thing or idea (VC2E5LA06).",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Prior knowledge",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "p",
+       "text": "Before starting this sequence, students should understand:"
+      },
+      {
+       "t": "li",
+       "text": "what an appositive is",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "how to punctuate a sentence with an appositive.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Vocabulary",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "**Appositive**: a noun or noun group placed next to another noun or pronoun (the subject of the sentence) to explain or define it. It often starts with ‘an’, ‘a’, or ‘the’, but not always.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Materials required for the lesson",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Student"
+      },
+      {
+       "t": "li",
+       "text": "Mini whiteboard and marker",
+       "depth": 0
+      },
+      {
+       "t": "h",
+       "level": 5,
+       "text": "Teacher"
+      },
+      {
+       "t": "li",
+       "text": "[‘Write sentences with appositives’ slide deck (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP11-SR1)",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Whiteboard and marker",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Learning objective",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "We are learning to write a sentence with an appositive.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Success criteria",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "I can define an appositive.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can write a sentence containing an appositive.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "I can correctly punctuate a sentence with an appositive.",
+       "depth": 0
+      }
+     ]
+    },
+    {
+     "heading": "Lesson structure",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "table",
+       "rows": [
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Lesson stage**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Timing**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Description of explicit teaching, learning activities and formative assessment**"
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 1**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Activate prior knowledge"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 4 of [‘Write sentences with appositives’ (Supporting resource 1)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-LP11-SR1)."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to show thumbs up or thumbs down to find the correctly punctuated sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 5."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** students to write one sentence and punctuate correctly."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show responses on their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** answers on the slides."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Explain the learning objective"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 6."
+           },
+           {
+            "t": "p",
+            "text": "**Read aloud** and **explain** the learning objective and success criteria to the students."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 2**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**20 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Modelling, demonstration and explanation"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 8 and **review** the definition:"
+           },
+           {
+            "t": "li",
+            "text": "The sentence begins with a capital letter and ends with a full stop.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "A comma is required before and after the appositive.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "My cousin, a gifted musician, plays the guitar and the piano.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 9 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to construct and write a sentence with appositive, using the information given, for example – ‘Jacob, a sailor for thirty years, plans to sail on a solo voyage across the Atlantic Ocean.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check** to make sure the sentence is correctly punctuated, then **display** on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 10 and **read aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Think aloud** to write two sentences about the colosseum, for example:"
+           },
+           {
+            "t": "li",
+            "text": "The colosseum is in Rome, Italy.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The colosseum is where gladiators used to battle.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Display** sentences on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Model** using the information to write a sentence on the whiteboard with appositive, for example – The colosseum, where gladiators used to battle, is in Rome, Italy.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** the sentence on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Guided practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 12 and **read aloud.**"
+           },
+           {
+            "t": "p",
+            "text": "**Ask** a non-volunteer to share a complete definition for the word ‘appositive’."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking the student to share with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** a complete definition on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 13 and **read aloud** the instruction and sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to **Pair-Share** a possible sentence."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to share their responses with the group."
+           },
+           {
+            "t": "p",
+            "text": "**Display** an example – ‘Jax, the six-week-old puppy, loves sleeping.’"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 14 and **read aloud** the instructions and examples."
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to each write one sentence about the pet rabbit in the picture, for example:"
+           },
+           {
+            "t": "li",
+            "text": "Flopsy is a rabbit who loves carrots.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "The rabbit is large for its age.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to swap sentences with a partner and use their partner’s sentence to write an expanded sentence with appositive on their whiteboards, for example: ‘Flopsy, the carrot loving rabbit, is large for its age.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards."
+           },
+           {
+            "t": "p",
+            "text": "**Call on** volunteers to share."
+           },
+           {
+            "t": "p",
+            "text": "**Display** examples on the slide."
+           },
+           {
+            "t": "p",
+            "text": "**Repeat** the procedure for slide 15 with the picture of a rowing crew racing their boat, this time asking students to each write all sentences."
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards and share."
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           },
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Independent practice"
+           },
+           {
+            "t": "p",
+            "text": "**Display** slide 17 and **read aloud** the instructions."
+           },
+           {
+            "t": "p",
+            "text": "**Observe** to check for understanding and provide corrective feedback as necessary, considering:"
+           },
+           {
+            "t": "li",
+            "text": "Are students able to write a sentence with an appositive?",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "Are students able to correctly punctuate a sentence with an appositive?",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Reveal** example answers on the slide."
+           }
+          ]
+         }
+        ],
+        [
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**Stage 3**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "p",
+            "text": "**5 mins**"
+           }
+          ]
+         },
+         {
+          "b": [
+           {
+            "t": "h",
+            "level": 4,
+            "text": "Review and reflect"
+           },
+           {
+            "t": "p",
+            "text": "**Say** 2 pieces of information, for example:"
+           },
+           {
+            "t": "li",
+            "text": "The car is new and blue.",
+            "depth": 0
+           },
+           {
+            "t": "li",
+            "text": "It is my brother’s.",
+            "depth": 0
+           },
+           {
+            "t": "p",
+            "text": "**Ask** the students to write and correctly punctuate a sentence with an appositive, for example – ‘The new car, belonging to my brother, is blue.’"
+           },
+           {
+            "t": "p",
+            "text": "**Check for understanding** by asking students to show their whiteboards and share responses."
+           }
+          ]
+         }
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Teaching considerations",
+     "level": 3,
+     "blocks": [
+      {
+       "t": "li",
+       "text": "Teachers can use the [‘Post-assessment: Increasing variety in sentence writing 1’ (Key resource 2)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR2) after the sequence to measure student learning growth and evaluate progress against the targeted skills.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "Teachers may choose to use the [‘Independent practice workbook: Punctuation and paragraph writing 1’ (Key resource 3)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR3) for students in place of slide 17.",
+       "depth": 0
+      },
+      {
+       "t": "li",
+       "text": "The [‘Key skills summary: Punctuation and paragraph writing 1’ (Key resource 4)](https://arc.educationapps.vic.gov.au/learning/resource/alias/E-SGL-S5A-KR4) provides definitions and examples to support teacher modelling and guided practice.",
+       "depth": 0
+      }
+     ]
+    }
+   ],
+   "id": "E-L04-S05-punctuation-and-paragraph-writing-1/LP11",
+   "folder": "LP11_Write_sentences_with_appositives",
+   "resources": [
+    {
+     "file": "Resource1_Write_sentences_appositives_E_SGL_S5A_LP11.pptx",
+     "title": "Resource 1: Write sentences appositives E SGL S5A LP11",
+     "kind": "slides"
+    }
+   ],
+   "practice": [
+    [
+     "Writing sentences with appositives",
+     "Use the information to write a sentence with an appositive:",
+     "James is an award-winning poet.",
+     "James has just had his first book published.",
+     "James, an award-winning poet, has just had his first book published.",
+     "___________________________________________________________________________________",
+     "The steam train travels at 100 miles per hour.",
+     "The train is called a Flying Scotsman."
+    ],
+    [
+     "Some text in these resources has been partially created by generative artificial intelligence."
+    ]
+   ]
+  }
+ ],
+ "issues": []
+}
