@@ -1,0 +1,23 @@
+# One-off test: make sample phonics-sound clips with the Azure voice. Runs only on this branch.
+name: Phoneme audio test
+on:
+  push:
+    branches: [claude/phoneme-audio-test]
+permissions:
+  contents: read
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    env:
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -I tools/phoneme_test.py phoneme-test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phoneme-test
+          path: phoneme-test/
