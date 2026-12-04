@@ -138,6 +138,49 @@ async function walk(page, hash, label) {
   fail(`${label}: never reached the end`);
 }
 
+// Welcome page: shown on first load, a level tile opens that level's home, "Change level" comes back,
+// and "Clear everything" in Settings returns to it.
+async function testWelcome(browser) {
+  for (const size of Object.keys(SIZES)) {
+    const page = await newPage(browser, size);
+    await page.goto(base);
+    await page.waitForSelector(".welcome .level-tile");
+    await checkScreen(page, `${size} welcome`);
+    const ids = await page.$$eval(".level-tile", (els) => els.map((e) => e.dataset.level));
+    const want = cat.levels.filter((l) => cat.sequences.some((s) => s.levels.includes(l.id))).map((l) => l.id);
+    if (ids.join() !== want.join()) fail(`welcome: levels ${ids} but expected ${want}`);
+    const pick = ids.includes("L3") ? "L3" : ids[0];
+    await page.click(`.level-tile[data-level="${pick}"]`);
+    await page.waitForFunction(() => document.querySelector(".home-head h1")?.textContent === "What will we learn?");
+    const title = await page.textContent(".c-head .title");
+    const label = cat.levels.find((l) => l.id === pick).label;
+    if (title.trim() !== label) fail(`welcome: picked ${pick} but home says ${title}`);
+    await checkScreen(page, `${size} home after welcome`);
+    await page.click("text=Change level");
+    await page.waitForSelector(".welcome .level-tile[aria-current='true']");
+    if (size !== "ipad-landscape") { await page.close(); continue; }
+    await page.click(`.level-tile[data-level="${pick}"]`);
+    await page.waitForSelector(".home-head h1");
+    // Clear everything goes back to the welcome page
+    await page.click(".btn.grown");
+    await page.waitForSelector("dialog[open]");
+    const words = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"];
+    const m = /What is (\w+) multiplied by (\w+)\?/.exec(await page.textContent(".gate .q"));
+    for (const ch of String(words.indexOf(m[1]) * words.indexOf(m[2]))) await page.click(`.keypad button:text-is("${ch}")`);
+    await page.click(".gate .btn.primary");
+    await page.waitForSelector(".g-shell");
+    await nav(page, "#/g/settings");
+    await page.click("text=Clear everything");
+    try { await page.waitForSelector(".welcome .level-tile", { timeout: 5000 }); }
+    catch { fail("welcome: Clear everything did not go back to the welcome page"); }
+    if (await page.$(".level-tile[aria-current='true']")) fail("welcome: a level still marked after Clear everything");
+    // and a reload with nothing saved shows it again
+    await page.reload();
+    await page.waitForSelector(".welcome .level-tile");
+    await page.close();
+  }
+}
+
 async function testGate(browser) {
   const page = await newPage(browser, "ipad-landscape");
   await page.goto(base + "#/");
@@ -337,6 +380,7 @@ const browser = await chromium.launch();
 try {
   await testPad(browser);
   if (args.includes("--pad")) throw "pad-only";
+  await testWelcome(browser);
   await testGate(browser);
   await testSpeech(browser);
   const sizes = Object.keys(SIZES);
@@ -345,7 +389,9 @@ try {
     for (const lv of ["F", "L1", "L3"]) {
       // choose level through the store's in-memory default: visit home via grown settings is gated, so use homes we can reach
       await page.goto(base + "#/");
-      await page.waitForSelector(".child-shell");
+      await page.waitForSelector(".level-tile");
+      await page.click(`.level-tile[data-level="${lv}"]`);
+      await page.waitForSelector(".home-head h1");
       await checkScreen(page, `${size} home`);
       break;
     }

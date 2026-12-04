@@ -229,3 +229,15 @@ body.pad-open { overflow: hidden; }
   .pad-area { margin: 6px; }
   .pad-tools { padding: 4px 10px; }
 }
+
+/* welcome page */
+.welcome .home-head { margin-bottom: 14px; }
+.welcome-logo { width: 96px; height: 96px; display: block; margin: 0 auto 6px; }
+.welcome .home-head h1 { margin: 0 0 6px; }
+.welcome-ask { font-size: 26px; font-weight: 600; display: flex; gap: 14px; align-items: center; justify-content: center; flex-wrap: wrap; margin: 0; }
+.tiles.levels { max-width: 960px; margin: 0 auto; }
+.level-tile { min-height: 104px; align-items: center; text-align: center; }
+.level-tile .name { font-size: 28px; font-weight: 700; }
+.level-tile[aria-current="true"] { box-shadow: 0 0 0 4px var(--primary) inset; }
+.welcome .made-by { text-align: center; margin-top: 14px; }
+.c-foot a.btn { text-decoration: none; }

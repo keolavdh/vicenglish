@@ -302,7 +302,7 @@ export async function grownSettings() {
   };
   const levelSel = h("select", { id: "set-level" }, cat.levels.map((l) => h("option", { value: l.id }, `${l.title}${have.has(l.id) ? "" : " (coming soon)"}`)));
   levelSel.value = knownLevel(cat, store.get("level"));
-  levelSel.addEventListener("change", () => store.set("level", levelSel.value));
+  levelSel.addEventListener("change", () => { store.set("level", levelSel.value); store.set("chosen", true); });
   const voiceNote = h("div", { class: "help" }, audioCount()
     ? `${audioCount()} lines have recorded Australian audio (Natasha, made when the site was built). Other lines use the device's own speech.`
     : "speechSynthesis" in window
@@ -315,8 +315,8 @@ export async function grownSettings() {
       toggle("autoRead", "Read each screen out when it opens", "Turn off if your child prefers to tap the speaker button."),
       h("div", { class: "setting" }, h("div", {}, h("label", {}, "Test the voice"), voiceNote), h("button", { type: "button", class: "btn small", onclick: () => speak("G'day! Let's read together.") }, "Play")),
       toggle("save", "Save on this device", "Off by default. When on, the level, settings, finished lessons and writing-pad drawings are kept in this browser's storage on this device only. Turning it off deletes them.")),
-    h("div", { class: "g-card" }, h("h2", {}, "Clear"), h("p", {}, "Forget finished lessons and settings on this device."),
-      h("button", { type: "button", class: "btn small", onclick: () => { store.clear(); grownSettings(); } }, "Clear everything"))];
+    h("div", { class: "g-card" }, h("h2", {}, "Clear"), h("p", {}, "Forget finished lessons and settings on this device. VicEnglish goes back to the welcome page, where your child picks a level."),
+      h("button", { type: "button", class: "btn small", onclick: () => { store.clear(); location.hash = "#/"; } }, "Clear everything"))];
   grownShell("#/g/settings", body);
 }
 

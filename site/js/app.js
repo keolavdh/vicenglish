@@ -1,5 +1,5 @@
 import { h } from "./util.js";
-import { childHome, childSequence, childPlayer } from "./child.js";
+import { childHome, childSequence, childPlayer, childWelcome } from "./child.js";
 import { grownLevel, grownSequence, grownLesson, grownCurriculum, grownSearch, grownReview, grownSettings, grownAbout } from "./grown.js";
 import { parentGate } from "./gate.js";
 import { stop } from "./speech.js";
@@ -35,6 +35,7 @@ async function route() {
     lastChildHash = hash;
     const [view, a, b] = parts;
     if (!view || view === "home") return childHome(Number(a) || 0);
+    if (view === "welcome") return childWelcome();
     if (view === "seq") return childSequence(a, Number(b) || 0);
     if (view === "play") return childPlayer({ seqId: a, lessonId: `${a}/${b}` });
     if (view === "quiz") return childPlayer({ seqId: a, quiz: true });

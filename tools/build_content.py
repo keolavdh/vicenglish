@@ -402,7 +402,9 @@ def summary(p):
     if p["kind"] == "phonics":
         g = p["overview"].get("gpcs")
         if g:
-            return "New sounds: " + ", ".join(g)
+            # The overview table sometimes runs on into the next headings ("… Lesson overview Activation of …"): cut them off.
+            text = re.split(r"\s+Lesson overview\b", ", ".join(g))[0].strip(" ,;")
+            return "New sounds: " + text
         wc = p["overview"].get("wordComposition")
         if wc:
             return "Words: " + wc

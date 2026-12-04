@@ -2,6 +2,7 @@
 
 A free, static English lesson app for children, made from the Victorian Department of Education's English sequence packs. Sister app to VicMath: same look, same rules.
 
+- **Welcome page**: on first load (nothing saved on the device) and after "Clear everything" the app opens on a welcome page where the child picks a level. "Change level" on the home screen goes back to it.
 - **Child mode** (the default): one calm screen at a time, never scrolls. Big tiles, big buttons, read-aloud with an Australian English voice.
 - **Writing pad**: writing screens (sentence and paragraph tasks, spelling and grammar practice, dictation) have a "Write here" button that opens a full-screen pad with handwriting lines (dotted midline for Foundation to Level 2, ruled lines from Level 3), Undo, Clear and four pen colours. Works with a finger, mouse or Apple Pencil (pressure changes the line width; the palm is ignored once a pen is used). No marking: the child still taps "I did it".
 - **Grown-up mode**: the department's full lesson plans, success criteria, vocabulary, answers and where each answer came from. Behind a parental gate (a multiplication question written in words).

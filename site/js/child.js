@@ -77,7 +77,43 @@ function pagedTiles(tiles, page, hrefFor) {
   return [grid, pager];
 }
 
+const LEVEL_SUB = { F: "Prep", L1: "Year 1", L2: "Year 2", L3: "Year 3", L4: "Year 4", L5: "Year 5", L6: "Year 6" };
+
+// The welcome page: shown on first load (nothing saved) and after "Clear everything".
+export async function childWelcome() {
+  const cat = await catalogue();
+  const have = new Set(cat.sequences.flatMap((s) => s.levels));
+  const current = store.get("chosen") ? store.get("level") : null;
+  const levels = cat.levels.filter((l) => have.has(l.id));
+  const tiles = levels.map((l) => {
+    const a = h("a", { class: "tile level-tile", href: "#/home", "data-level": l.id, "aria-current": l.id === current ? "true" : null },
+      h("span", { class: "name" }, l.label), LEVEL_SUB[l.id] ? h("span", { class: "sub" }, LEVEL_SUB[l.id]) : null);
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      store.set("level", l.id);
+      store.set("chosen", true);
+      // "#/" may already be the address (first load), so go via "#/home" to be sure the page changes.
+      if (location.hash === "#/home") childHome(); else location.hash = "#/home";
+    });
+    return a;
+  });
+  const cols = window.innerWidth >= 1000 ? 4 : window.innerWidth >= 640 ? 3 : 2;
+  const grid = h("div", { class: "tiles levels" }, tiles);
+  grid.style.setProperty("--cols", String(cols));
+  const say = "Welcome to VicEnglish! Pick your level.";
+  childShell({
+    title: "Welcome",
+    body: h("div", { class: "welcome" },
+      h("div", { class: "home-head" }, h("img", { class: "welcome-logo", src: "img/logo.svg", alt: "" }), h("h1", {}, "Welcome to VicEnglish!"),
+        h("p", { class: "welcome-ask" }, "Pick your level.", hearBtn(say, "Hear it"))),
+      grid,
+      h("p", { class: "made-by" }, "Grown-ups: you can change the level any time in Grown-up mode, Settings.")),
+  });
+  if (store.get("autoRead") && !current) speak(say);
+}
+
 export async function childHome(page = 0) {
+  if (!store.get("chosen")) return childWelcome();
   const cat = await catalogue();
   const level = knownLevel(cat, store.get("level"));
   const seqs = cat.sequences.filter((s) => s.levels.includes(level));
@@ -93,6 +129,7 @@ export async function childHome(page = 0) {
   childShell({
     title,
     body: [h("div", { class: "home-head" }, h("h1", {}, "What will we learn?")), ...pagedTiles(tiles, page, (p) => `#/home/${p}`)],
+    foot: [h("a", { class: "btn", href: "#/welcome" }, "Change level")],
   });
 }
 

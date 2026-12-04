@@ -1,5 +1,5 @@
 // Service worker: caches the app shell for offline use. Bump VERSION every release.
-const VERSION = "2026-12-03-4";
+const VERSION = "2026-12-04-5";
 const SHELL = [
   "./",
   "index.html",

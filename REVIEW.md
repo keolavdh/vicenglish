@@ -1,6 +1,6 @@
 # VicEnglish review list
 
-Release built 2026-12-03. This lists everything VicEnglish wrote or chose for the app, so a grown-up can check it. Anything written for the app shows as "not yet checked" in grown-up mode until it is confirmed in `content/child-wording.json`.
+Release built 2026-12-04. This lists everything VicEnglish wrote or chose for the app, so a grown-up can check it. Anything written for the app shows as "not yet checked" in grown-up mode until it is confirmed in `content/child-wording.json`.
 
 ## What arrived
 

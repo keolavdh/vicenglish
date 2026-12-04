@@ -5,6 +5,7 @@ const KEY = "vicenglish.v1";
 const defaults = {
   save: false,
   level: "F",
+  chosen: false, // false until a level is picked: the app opens on the welcome page
   readAloud: true,
   autoRead: true,
   rate: 0.9,
@@ -17,7 +18,8 @@ try {
   const raw = localStorage.getItem(KEY);
   if (raw) {
     const saved = JSON.parse(raw);
-    if (saved && saved.save) state = { ...defaults, ...saved };
+    // Saved before the welcome page existed: the level was already picked.
+    if (saved && saved.save) state = { ...defaults, chosen: Boolean(saved.level), ...saved };
   }
 } catch (_) { /* storage blocked: stay in memory */ }
 
