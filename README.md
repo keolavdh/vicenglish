@@ -27,12 +27,12 @@ A free, static English lesson app for children, made from the Victorian Departme
 
 1. In the Azure portal create a **Speech** resource (Create a resource → search "Speech" → Speech service), region **Australia East**, pricing tier **Free F0**. Under **Keys and Endpoint** copy **KEY 1**.
 2. In the GitHub repository: **Settings → Secrets and variables → Actions → New repository secret**: `AZURE_SPEECH_KEY` (the key) and `AZURE_SPEECH_REGION` (`australiaeast`).
-3. That's all. Each deploy, and once a day, the workflow runs `tools/make_audio.py`, which:
+3. That's all. Deploys (`.github/workflows/pages.yml`) take about a minute and don't wait for audio. Once a night, and whenever you press **Run workflow** under **Actions → Make read-aloud audio**, `.github/workflows/audio.yml` runs `tools/make_audio.py`, saves any new clips and redeploys the site. `make_audio.py`:
    - lists every line the app can read aloud (`tools/speech_texts.py`) and makes an MP3 only for lines that don't have one yet (files are named after a hash of the voice and the text, so changed text gets new audio and nothing is made twice);
    - stays inside the free tier: at most 480,000 characters a calendar month (the free allowance is 500,000) and about 18 requests a minute, for up to 40 minutes a run;
    - saves the new files to `site/audio/` in the repository (commit "Add read-aloud audio [skip ci]") and updates `site/audio/index.json`.
 
-All the current lessons need about 8,900 lines (about 580,000 characters), so full audio takes a couple of weeks of daily runs and spills into a second month; the youngest levels are done first. Until a line has audio, the device's own speech reads it. If the secrets are missing the step is skipped and the site still deploys. Tune with the environment variables `AUDIO_MONTHLY_CHARS`, `AUDIO_PER_MINUTE`, `AUDIO_MINUTES`.
+All the current lessons need about 8,900 lines (about 580,000 characters), so full audio takes a couple of weeks of daily runs and spills into a second month; the youngest levels are done first. Until a line has audio, the device's own speech reads it. If the secrets are missing no audio is made and the site still deploys. Tune with the environment variables `AUDIO_MONTHLY_CHARS`, `AUDIO_PER_MINUTE`, `AUDIO_MINUTES`.
 
 ## Adding new packs
 
