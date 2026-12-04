@@ -2,8 +2,10 @@
 Writes MP3s to the folder given (default phoneme-test/). Build-time only, never shipped."""
 import os, sys, urllib.request
 
-KEY = os.environ["AZURE_SPEECH_KEY"]
-REGION = os.environ.get("AZURE_SPEECH_REGION", "australiaeast")
+KEY = os.environ.get("AZURE_SPEECH_KEY", "")
+REGION = os.environ.get("AZURE_SPEECH_REGION") or "australiaeast"
+if not KEY:
+    sys.exit("AZURE_SPEECH_KEY is empty in this job: the secret is not available here.")
 VOICE = "en-AU-NatashaNeural"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "phoneme-test"
 

@@ -8,6 +8,8 @@ permissions:
 jobs:
   clips:
     runs-on: ubuntu-latest
+    # The Azure secrets may be stored on the Pages environment rather than the repository.
+    environment: github-pages
     env:
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
