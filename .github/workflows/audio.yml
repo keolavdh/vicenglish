@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read     # the called Pages workflow checks its artifact is listed
   contents: write   # to save new audio files back to the repository
   pages: write
   id-token: write

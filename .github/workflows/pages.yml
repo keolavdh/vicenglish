@@ -9,6 +9,7 @@ on:
   workflow_call:
 
 permissions:
+  actions: read     # to see the uploaded artifact before deploying
   contents: read
   pages: write
   id-token: write
@@ -42,6 +43,20 @@ jobs:
         with:
           path: site
           name: github-pages-${{ github.run_attempt }}
+      # GitHub can take a few seconds to list a fresh artifact. deploy-pages looks only once
+      # and fails with "No artifacts named ... were found", so wait until it is listed.
+      - name: Wait for the artifact to be listed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT: github-pages-${{ github.run_attempt }}
+        run: |
+          for i in $(seq 1 30); do
+            n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=${ARTIFACT}" --jq '.total_count' || echo 0)
+            if [ "${n}" -ge 1 ]; then echo "Artifact listed after ${i} check(s)."; exit 0; fi
+            sleep 5
+          done
+          echo "::error::Artifact ${ARTIFACT} was not listed after 150 seconds."
+          exit 1
       - id: deployment
         uses: actions/deploy-pages@v4
         with:
