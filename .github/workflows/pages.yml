@@ -36,8 +36,13 @@ jobs:
       - name: Validate content
         run: python3 -I tools/validate.py site
       - uses: actions/configure-pages@v5
+      # Name the artifact per attempt. A re-run keeps the same run id and its earlier
+      # "github-pages" artifact, so a fixed name makes deploy-pages find two and fail.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
+          name: github-pages-${{ github.run_attempt }}
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
