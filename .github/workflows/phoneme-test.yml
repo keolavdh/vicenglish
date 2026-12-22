@@ -18,15 +18,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 -I tools/phoneme_test.py phoneme-test
+      - run: python3 -I tools/make_sounds.py fetch sounds-raw
       - uses: actions/upload-artifact@v4
         with:
-          name: phoneme-test
-          path: phoneme-test/
+          name: sounds-raw
+          path: sounds-raw/
       - name: Save the clips to this test branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898728+github-actions[bot]@users.noreply.github.com"
-          git add phoneme-test
-          git commit -m "Phoneme test clips [skip ci]"
+          git add sounds-raw
+          git commit -m "Letter sounds: raw Azure recordings [skip ci]"
           git push origin "HEAD:${GITHUB_REF_NAME}"
