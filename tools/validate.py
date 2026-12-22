@@ -129,6 +129,28 @@ sp = open(os.path.join(SITE, "js", "speech.js"), encoding="utf-8").read()
 if 'u.lang = "en-AU"' not in sp:
     err("speech.js: utterances must set lang en-AU")
 
+# every phonics letter tile has its sound clip ("sss… sun"), made by tools/make_sounds.py
+snd_dir = os.path.join(SITE, "audio", "sounds")
+if os.path.exists(os.path.join(snd_dir, "index.json")):
+    clips = load(os.path.join(snd_dir, "index.json")).get("clips", {})
+    missing = set()
+    for f in glob.glob(os.path.join(SITE, "data", "sequences", "*.json")):
+        for lesson in load(f)["lessons"]:
+            for st in lesson.get("child", []):
+                pairs = []
+                if st["type"] == "gpcs":
+                    pairs = list(zip(st["gpcs"], st["sounds"]))
+                elif st["type"] == "newGpc":
+                    pairs = [(st["gpc"], s) for s in st.get("sounds", [])[:1]]
+                for g, s in pairs:
+                    k = f"{g}-{s.strip('/')}"
+                    if k not in clips or not os.path.exists(os.path.join(snd_dir, f"{k}.mp3")):
+                        missing.add(k)
+    if missing:
+        err(f"letter sounds: no clip for {', '.join(sorted(missing))} (add them to tools/sounds_table.py and run tools/make_sounds.py)")
+else:
+    warnings.append("no letter-sound clips (site/audio/sounds/index.json)")
+
 # service worker version present
 sw = open(os.path.join(SITE, "sw.js"), encoding="utf-8").read()
 if not re.search(r'const VERSION = "[^"]+"', sw):

@@ -27,6 +27,31 @@ const ready = fetch("audio/index.json", { credentials: "same-origin" })
   .then((j) => { if (j && Array.isArray(j.files)) audioIndex = { voice: j.voice, files: new Set(j.files) }; })
   .catch(() => {});
 
+// Letter sounds for the phonics tiles ("sss… sun"), made by tools/make_sounds.py.
+let soundClips = null; // Set of "<gpc>-<sound>" keys
+const soundsReady = fetch("audio/sounds/index.json", { credentials: "same-origin" })
+  .then((r) => (r.ok ? r.json() : null))
+  .then((j) => { if (j && j.clips) soundClips = new Set(Object.keys(j.clips)); })
+  .catch(() => {});
+
+export function soundKey(gpc, sound) {
+  return `${gpc}-${String(sound || "").replace(/\//g, "")}`;
+}
+
+// Play the sound for a letter tile, then its example word. Returns false if there is no clip.
+export async function playSound(gpc, sound) {
+  if (!store.get("readAloud")) return false;
+  stop();
+  const my = ++seq;
+  await soundsReady;
+  if (my !== seq) return false;
+  const k = soundKey(gpc, sound);
+  if (!soundClips || !soundClips.has(k)) return false;
+  player = new Audio(`audio/sounds/${encodeURIComponent(k)}.mp3`);
+  player.play().catch(() => {});
+  return true;
+}
+
 export function canSpeak() {
   return store.get("readAloud") && (Boolean(synth) || Boolean(audioIndex && audioIndex.files.size));
 }

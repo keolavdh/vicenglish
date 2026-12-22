@@ -1,7 +1,7 @@
 // Child mode: one calm screen at a time, never scrolls.
 import { h, svg, catalogue, sequence, announce, levelLabel, knownLevel } from "./util.js";
 import { store } from "./store.js";
-import { speak, stop, canSpeak } from "./speech.js";
+import { speak, stop, canSpeak, playSound } from "./speech.js";
 import { openPad, loadDrawing, hasDrawing } from "./pad.js";
 
 let resizeBound = false;
@@ -207,6 +207,13 @@ function promptFor(step) {
   }
 }
 
+// A letter tile. With read-aloud on it is a button that plays the sound, then an example word.
+function soundTile(gpc, sound, cls = "gp") {
+  if (!store.get("readAloud") || !sound) return h("span", { class: cls }, gpc);
+  return h("button", { type: "button", class: `${cls} gp-sound`, "aria-label": `${gpc}. Tap to hear the sound.`, onclick: () => playSound(gpc, sound) },
+    h("span", {}, gpc), h("span", { class: "gp-ear", "aria-hidden": "true" }, svg("speaker")));
+}
+
 function padButton(st, ctx, prompt) {
   loadDrawing(st, ctx.padKey);
   const b = h("button", { type: "button", class: "btn write" }, svg("pencil"), hasDrawing(st) ? "Keep writing" : "Write here");
@@ -248,12 +255,13 @@ function renderStep(step, st, ctx) {
         h("div", { class: "row" }, hearBtn(step.def ? `${step.word}. ${step.def}` : step.word)), selfCheck(st, ["I know it", null]));
       break;
     case "gpcs":
-      add(kick("Say the sounds"), h("div", { class: "gp-tiles" }, step.gpcs.map((g) => h("span", { class: "gp" }, g))),
+      add(kick("Say the sounds"), h("div", { class: "gp-tiles" }, step.gpcs.map((g, k) => soundTile(g, step.sounds[k]))),
+        store.get("readAloud") ? h("p", { class: "def" }, "Tap a letter to hear its sound.") : null,
         selfCheck(st, ["I did it", null]),
         h("p", { class: "hint" }, `For grown-ups: the sounds are ${step.sounds.filter(Boolean).join(" ")}`));
       break;
     case "newGpc":
-      add(kick("New sound"), h("div", { class: "big" }, step.gpc), h("p", { class: "say" }, "Say the sound. Write it in the air."),
+      add(kick("New sound"), soundTile(step.gpc, step.sounds[0], "big"), h("p", { class: "say" }, "Say the sound. Write it in the air."),
         selfCheck(st, ["I did it", null]),
         step.sounds.length ? h("p", { class: "hint" }, `For grown-ups: the sound is ${step.sounds.join(" ")}`) : null);
       break;

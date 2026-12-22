@@ -1,5 +1,5 @@
 // Service worker: caches the app shell for offline use. Bump VERSION every release.
-const VERSION = "2026-12-04-5";
+const VERSION = "2026-12-22-6";
 const SHELL = [
   "./",
   "index.html",
@@ -37,7 +37,7 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== self.location.origin) return;
   // Network first for data (so new packs show up), cache first for everything else.
-  if (url.pathname.includes("/data/") || url.pathname.endsWith("/audio/index.json")) {
+  if (url.pathname.includes("/data/") || url.pathname.endsWith("/audio/index.json") || url.pathname.endsWith("/audio/sounds/index.json")) {
     e.respondWith(fetch(e.request).then((r) => {
       const copy = r.clone();
       if (r.ok) caches.open(CACHE).then((c) => c.put(e.request, copy));

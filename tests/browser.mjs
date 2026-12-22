@@ -248,6 +248,34 @@ async function testSpeech(browser) {
     if (/\/[a-z]{1,4}\//.test(u.text)) fail(`speech: phoneme notation spoken: ${u.text}`);
   }
   await page.close();
+  // Letter tiles play their sound clip ("sss... sun") from this site.
+  const p2 = await newPage(browser, "phone");
+  await p2.addInitScript(() => {
+    window.__played = [];
+    window.Audio = class { constructor(src) { this.src = src; } play() { window.__played.push(this.src); return Promise.resolve(); } pause() {} };
+  });
+  const full = JSON.parse(readFileSync(path.join(here, `../site/data/sequences/${s.id}.json`), "utf8"));
+  const lesson = full.lessons.find((l) => l.child && l.child.some((c) => c.type === "gpcs"));
+  const at = lesson.child.findIndex((c) => c.type === "gpcs");
+  await p2.goto(base + `#/play/${lesson.id}`);
+  await p2.waitForSelector(".card");
+  for (let n = 0; n < at; n++) {
+    if ((await p2.textContent(".c-foot .btn.primary")).trim() === "Check") { await p2.click(".card .choice"); await p2.click(".c-foot .btn.primary"); }
+    await p2.click(".c-foot .btn.primary");
+  }
+  await p2.waitForSelector(".card .gp-sound");
+  const tiles = await p2.$$(".card .gp-sound");
+  const step = lesson.child[at];
+  if (tiles.length !== step.gpcs.length) fail(`letter sounds: ${tiles.length} tappable tiles for ${step.gpcs.length} letters`);
+  await p2.evaluate(() => { window.__played = []; });
+  await tiles[0].click();
+  await p2.waitForFunction(() => window.__played.length > 0, null, { timeout: 3000 }).catch(() => {});
+  const played = await p2.evaluate(() => window.__played);
+  const want = `audio/sounds/${step.gpcs[0]}-${step.sounds[0].split("/").join("")}.mp3`;
+  if (played[0] !== want) fail(`letter sounds: tapping ${step.gpcs[0]} played ${played[0]}, expected ${want}`);
+  await checkScreen(p2, "phone letter-sound tiles");
+  await p2.close();
+
 }
 
 // Writing pad: opens full screen, fits with no overflow, draws, Undo/Clear work, keyboard
