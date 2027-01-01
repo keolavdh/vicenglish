@@ -241,3 +241,11 @@ body.pad-open { overflow: hidden; }
 .level-tile[aria-current="true"] { box-shadow: 0 0 0 4px var(--primary) inset; }
 .welcome .made-by { text-align: center; margin-top: 14px; }
 .c-foot a.btn { text-decoration: none; }
+
+/* letter tiles that play their sound */
+button.gp-sound { position: relative; cursor: pointer; font-family: "Lexend", sans-serif; }
+button.gp-sound .gp-ear { position: absolute; right: 4px; bottom: 2px; line-height: 0; opacity: .65; }
+button.gp-sound .gp-ear svg { width: 16px; height: 16px; }
+.card button.big.gp-sound { display: inline-flex; align-items: center; justify-content: center; min-width: 160px; padding: 0 28px; border-radius: var(--radius); border: 3px solid var(--s-main); background: var(--s-tint); }
+.card button.big.gp-sound .gp-ear svg { width: 26px; height: 26px; }
+button.gp-sound:active { transform: scale(.96); }
