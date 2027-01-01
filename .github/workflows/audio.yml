@@ -29,7 +29,12 @@ jobs:
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
     steps:
+      # Check out the branch tip, not the commit the run started on. A re-run keeps the
+      # original commit, so it would miss clips an earlier attempt saved, make them again,
+      # and then fail to push them (add/add conflicts on the same files).
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
