@@ -15,6 +15,7 @@ Usage (in the GitHub Action):
 Devices never contact Azure: only this build step does.
 """
 import datetime
+import http.client
 import json
 import os
 import sys
@@ -80,51 +81,56 @@ def main():
     gap = 60.0 / max(1, PER_MIN)
     made = 0
     failures = 0
-    for t in todo:
-        if time.time() - start > MINUTES * 60:
-            print("Time budget reached; the rest will be made on the next run.")
-            break
-        if used + len(t) > MONTHLY:
-            print(f"Monthly character budget reached ({used}); the rest will be made next month.")
-            break
-        t0 = time.time()
-        for attempt in range(4):
-            try:
-                audio = synth(t)
+    try:
+        for t in todo:
+            if time.time() - start > MINUTES * 60:
+                print("Time budget reached; the rest will be made on the next run.")
                 break
-            except urllib.error.HTTPError as e:
-                if e.code in (429, 503):
-                    wait = int(e.headers.get("Retry-After") or 30)
-                    time.sleep(min(120, wait * (attempt + 1)))
-                    continue
-                if e.code in (401, 403):
-                    print(f"Azure refused the key (HTTP {e.code}); check AZURE_SPEECH_KEY and AZURE_SPEECH_REGION.")
-                    write_index(texts)
-                    return
-                print(f"HTTP {e.code} for a text of {len(t)} characters; skipped.")
+            if used + len(t) > MONTHLY:
+                print(f"Monthly character budget reached ({used}); the rest will be made next month.")
+                break
+            t0 = time.time()
+            for attempt in range(4):
+                try:
+                    audio = synth(t)
+                    break
+                except urllib.error.HTTPError as e:
+                    if e.code in (429, 503):
+                        wait = int(e.headers.get("Retry-After") or 30)
+                        time.sleep(min(120, wait * (attempt + 1)))
+                        continue
+                    if e.code in (401, 403):
+                        print(f"Azure refused the key (HTTP {e.code}); check AZURE_SPEECH_KEY and AZURE_SPEECH_REGION.")
+                        write_index(texts)
+                        return
+                    print(f"HTTP {e.code} for a text of {len(t)} characters; skipped.")
+                    audio = None
+                    break
+                # A dropped connection mid-download (IncompleteRead, reset) is retried like a timeout.
+                except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError):
+                    time.sleep(10)
+                    audio = None
+            else:
                 audio = None
-                break
-            except (urllib.error.URLError, TimeoutError) as e:
-                time.sleep(10)
-                audio = None
-        else:
-            audio = None
-        if audio:
-            with open(os.path.join(OUT, f"{audio_name(t)}.mp3"), "wb") as f:
-                f.write(audio)
-            used += len(t)
-            made += 1
-        else:
-            failures += 1
-            if failures > 20:
-                print("Too many failures; stopping.")
-                break
-        usage[month] = used
-        if made % 50 == 0:
-            json.dump(usage, open(usage_path, "w"), indent=1)
-        time.sleep(max(0.0, gap - (time.time() - t0)))
-    json.dump(usage, open(usage_path, "w"), indent=1)
-    n, total = write_index(texts)
+            if audio:
+                with open(os.path.join(OUT, f"{audio_name(t)}.mp3"), "wb") as f:
+                    f.write(audio)
+                used += len(t)
+                made += 1
+            else:
+                failures += 1
+                if failures > 20:
+                    print("Too many failures; stopping.")
+                    break
+            usage[month] = used
+            if made % 50 == 0:
+                json.dump(usage, open(usage_path, "w"), indent=1)
+            time.sleep(max(0.0, gap - (time.time() - t0)))
+    finally:
+        # Save progress and the clip list even if the run stops on an unexpected error,
+        # so the clips already made are played by the app.
+        json.dump(usage, open(usage_path, "w"), indent=1)
+        n, total = write_index(texts)
     print(f"Made {made} files this run. {n} of {total} texts now have audio. {used} characters used in {month}.")
 
 
