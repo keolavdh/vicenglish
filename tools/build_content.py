@@ -114,6 +114,23 @@ def guess_graphemes(word, pool):
     return out
 
 
+# The department's slides list every sound a grapheme has had so far, older sound first, and write
+# both the short oo (book) and the long oo (moon) as /oo/. Taking the first sound is right except
+# where a set teaches a second sound. (grapheme, first set, last set) -> the sound in those sets.
+# "oo" is short from Set 18 until Set 23 teaches the long sound.
+SET_SOUNDS = {("ie", 16, 16): "/ie/", ("ow", 21, 21): "/ou/", ("oo", 18, 22): "/uu/"}
+
+
+def tile_sounds(seq, act):
+    """The one sound a letter tile plays in this set, as a list (empty if the slide gives none)."""
+    m = re.search(r"Set (\d+)$", seq["title"])
+    n = int(m.group(1)) if m else 0
+    for (gpc, first, last), sound in SET_SOUNDS.items():
+        if act["gpc"] == gpc and first <= n <= last:
+            return [sound]
+    return act["sounds"][:1]
+
+
 def phonics_steps(seq, lesson, gpc_pool, set_pool, issues):
     sid = seq["id"]
     lid = lesson["id"]
@@ -135,9 +152,9 @@ def phonics_steps(seq, lesson, gpc_pool, set_pool, issues):
         for a in read_g:
             if a["gpc"] not in gp:
                 gp.append(a["gpc"])
-        steps.append({"type": "gpcs", "gpcs": gp, "sounds": [" ".join(a["sounds"][:1]) for a in read_g]})
+        steps.append({"type": "gpcs", "gpcs": gp, "sounds": [" ".join(tile_sounds(seq, a)) for a in read_g]})
     for a in [a for a in acts if a["kind"] == "newGpc"]:
-        steps.append({"type": "newGpc", "gpc": a["gpc"], "sounds": a["sounds"][:1]})
+        steps.append({"type": "newGpc", "gpc": a["gpc"], "sounds": tile_sounds(seq, a)})
 
     for mode in ("rhyme", "alliteration"):
         allp = [a for a in acts if a["kind"] == f"{mode}Pair"]

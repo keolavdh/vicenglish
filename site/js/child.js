@@ -208,6 +208,9 @@ function promptFor(step) {
 }
 
 // A letter tile. With read-aloud on it is a button that plays the sound, then an example word.
+// How a sound is written for grown-ups. The data's /uu/ is the short oo, which the department writes /oo/.
+const soundLabel = (s) => (s === "/uu/" ? "/oo/ (as in book)" : s);
+
 function soundTile(gpc, sound, cls = "gp") {
   if (!store.get("readAloud") || !sound) return h("span", { class: cls }, gpc);
   return h("button", { type: "button", class: `${cls} gp-sound`, "aria-label": `${gpc}. Tap to hear the sound.`, onclick: () => playSound(gpc, sound) },
@@ -258,12 +261,12 @@ function renderStep(step, st, ctx) {
       add(kick("Say the sounds"), h("div", { class: "gp-tiles" }, step.gpcs.map((g, k) => soundTile(g, step.sounds[k]))),
         store.get("readAloud") ? h("p", { class: "def" }, "Tap a letter to hear its sound.") : null,
         selfCheck(st, ["I did it", null]),
-        h("p", { class: "hint" }, `For grown-ups: the sounds are ${step.sounds.filter(Boolean).join(" ")}`));
+        h("p", { class: "hint" }, `For grown-ups: the sounds are ${step.sounds.filter(Boolean).map(soundLabel).join(" ")}`));
       break;
     case "newGpc":
       add(kick("New sound"), soundTile(step.gpc, step.sounds[0], "big"), h("p", { class: "say" }, "Say the sound. Write it in the air."),
         selfCheck(st, ["I did it", null]),
-        step.sounds.length ? h("p", { class: "hint" }, `For grown-ups: the sound is ${step.sounds.join(" ")}`) : null);
+        step.sounds.length ? h("p", { class: "hint" }, `For grown-ups: the sound is ${step.sounds.map(soundLabel).join(" ")}`) : null);
       break;
     case "yesno": {
       const words = h("div", { class: "row" }, step.words.map((w) => h("span", { class: "gp" }, w)), hearBtn(step.words.join(". "), "Hear them"));
