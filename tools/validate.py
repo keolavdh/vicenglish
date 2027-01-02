@@ -151,6 +151,18 @@ if os.path.exists(os.path.join(snd_dir, "index.json")):
 else:
     warnings.append("no letter-sound clips (site/audio/sounds/index.json)")
 
+# each "New sound" screen teaches something new: the same letters with the same sound twice means a
+# later set is playing an earlier set's sound (ie in chief for ie in tie)
+taught = {}
+for s in cat["sequences"]:
+    for lesson in load(os.path.join(SITE, "data", "sequences", f"{s['id']}.json"))["lessons"]:
+        for st in lesson.get("child", []):
+            if st["type"] == "newGpc":
+                k = (st["gpc"], *st["sounds"][:1])
+                if k in taught:
+                    err(f"{lesson['id']}: teaches {' '.join(k)} as new, but {taught[k]} already did (see SET_SOUNDS in tools/build_content.py)")
+                taught.setdefault(k, lesson["id"])
+
 # service worker version present
 sw = open(os.path.join(SITE, "sw.js"), encoding="utf-8").read()
 if not re.search(r'const VERSION = "[^"]+"', sw):

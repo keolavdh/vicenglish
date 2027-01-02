@@ -2,12 +2,13 @@
 Azure voice is given for the sound, and an example word that is spelt with that grapheme.
 A tile plays "<sound> … <word>", e.g. "sss… sun". Keys match the lesson data: (gpc, "/sound/")."""
 
-# sound label in the lesson data -> IPA for Azure (en-AU voice)
+# sound label in the lesson data -> IPA ("uu" is the short oo in "book", which the department
+# also writes as /oo/; tools/build_content.py tells the two apart) for Azure (en-AU voice)
 PHONEMES = {
     "s": "s", "a": "æ", "th": "θ", "ch": "tʃ", "b": "b", "f": "f", "l": "l", "z": "z", "kw": "kw",
     "sh": "ʃ", "t": "t", "ng": "ŋ", "p": "p", "h": "h", "w": "w", "ks": "ks", "k": "k", "ae": "eɪ",
     "n": "n", "v": "v", "i": "ɪ", "y": "j", "m": "m", "d": "d", "ee": "iː", "g": "ɡ", "j": "dʒ",
-    "e": "e", "o": "ɒ", "ie": "aɪ", "r": "ɹ", "u": "ʌ", "oe": "əʊ", "oo": "uː", "or": "ɔː",
+    "e": "e", "o": "ɒ", "ie": "aɪ", "r": "ɹ", "u": "ʌ", "oe": "əʊ", "oo": "uː", "uu": "ʊ", "or": "ɔː",
     "ar": "ɑː", "oi": "ɔɪ", "ou": "aʊ", "er": "ɜː", "ear": "ɪə", "air": "eə",
 }
 
@@ -46,11 +47,11 @@ WORDS = {
     ("r", "r"): "red", ("wr", "r"): "wrap",
     ("u", "u"): "cup",
     ("oa", "oe"): "boat", ("ow", "oe"): "snow",
-    ("oo", "oo"): "moon", ("ew", "oo"): "flew", ("ue", "oo"): "blue",
+    ("oo", "oo"): "moon", ("oo", "uu"): "book", ("ew", "oo"): "flew", ("ue", "oo"): "blue",
     ("or", "or"): "fork", ("ore", "or"): "more", ("aw", "or"): "saw", ("au", "or"): "sauce",
     ("ar", "ar"): "car",
     ("oi", "oi"): "coin", ("oy", "oi"): "toy",
-    ("ou", "ou"): "cloud",
+    ("ou", "ou"): "cloud", ("ow", "ou"): "cow",
     ("er", "er"): "her", ("ir", "er"): "bird", ("ur", "er"): "hurt",
     ("ear", "ear"): "ear", ("eer", "ear"): "deer",
     ("air", "air"): "hair", ("are", "air"): "care",

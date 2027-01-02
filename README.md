@@ -36,11 +36,14 @@ All the current lessons need about 8,900 lines (about 580,000 characters), so fu
 
 ## Letter sounds (phonics tiles)
 
-On "Say the sounds" and "New sound" screens each letter tile is a button: a tap plays the sound and then an example word spelt with those letters ("sss… sun", "ai… rain"). The 81 clips are in `site/audio/sounds/` and are made once, not nightly:
+On "Say the sounds" and "New sound" screens each letter tile is a button: a tap plays the sound and then an example word spelt with those letters ("sss… sun", "ai… rain"). The 83 clips are in `site/audio/sounds/` and are made once, not nightly:
 
 - `tools/sounds_table.py` lists every letter-and-sound pair the lessons use, the IPA code the Azure voice is given, and the example word. `tools/validate.py` fails if a lesson uses a pair with no clip.
 - `python3 -I tools/make_sounds.py fetch RAW_DIR` asks Azure for all the sounds in one request and all the words in another (about 5,000 characters in all).
 - `python3 -I tools/make_sounds.py build RAW_DIR site` (needs numpy and ffmpeg) cuts those recordings apart, evens out the loudness, takes p, t and k from the start of "pin", "tap" and "kid" (on their own they come out near silent), replaces f and th with a clean generated hiss, and writes the clips.
+- `python3 -I tools/make_sounds.py add site` makes only the missing clips, offline, from recordings already in the site. It made "ow… cow" and "oo… book"; the short "oo" on its own is the vowel cut from "hood" and lengthened.
+
+Some letters get a second sound in a later set ("ie" is *chief* in Set 15 and *tie* in Set 16). `SET_SOUNDS` in `tools/build_content.py` says which sound a tile plays there, and `tools/validate.py` fails if two sets teach the same letters with the same sound as new.
 
 ## Adding new packs
 
